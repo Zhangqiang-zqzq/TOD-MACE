@@ -173,8 +173,7 @@ class AtomicData(torch_geometric.data.Data):
             "volume": volume,
             "fermi_level": fermi_level,
             "external_field": external_field,
-            # Add multipole data to the attribute dictionary.
-            "mbis_charge": mbis_charge,
+            "mbis_charge": mbis_charge,              # Add multipole data to the attribute dictionary.
             "mbis_dipole": mbis_dipole,
             "mbis_quadrupole": mbis_quadrupole,
         }

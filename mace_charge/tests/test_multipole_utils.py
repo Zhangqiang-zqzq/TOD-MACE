@@ -16,7 +16,7 @@ def test_enforce_charge_conservation_for_batched_molecules():
     assert corrected.shape == charges.shape
     assert torch.allclose(corrected[:2].sum(), total_charge[0])
     assert torch.allclose(corrected[2:].sum(), total_charge[1])
-    # AP-Net distributes one constant correction over all atoms in a molecule.
+    # The correction is distributed uniformly over all atoms in a molecule.
     assert torch.allclose(
         corrected[:2] - charges[:2],
         torch.full((2, 1), 0.25),

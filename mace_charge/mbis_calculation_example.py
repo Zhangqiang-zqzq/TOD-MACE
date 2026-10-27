@@ -21,17 +21,13 @@ symmetry c1
 no_reorient
 no_com
 """)
-
-# AP-Net atomic-property training level.
 energy, wfn = psi4.energy("b3lyp/def2-tzvp", return_wfn=True)
 
-# Requesting MBIS_CHARGES also generates atomic MBIS dipoles and quadrupoles.
 psi4.oeprop(wfn, "MBIS_CHARGES")
 
 natoms = mol.natom()
 symbols = [mol.symbol(i) for i in range(natoms)]
 
-# Psi4 stores molecular coordinates internally in bohr; write Angstrom here.
 coordinates = (
     np.asarray(mol.geometry().to_array())
     * psi4.constants.bohr2angstroms
@@ -42,8 +38,6 @@ charges = np.asarray(
 dipoles = np.asarray(
     wfn.array_variable("MBIS DIPOLES")
 ).reshape(natoms, 3)
-# Psi4 versions expose MBIS quadrupoles either as the six unique
-# components (xx, xy, xz, yy, yz, zz) or as flattened 3x3 tensors.
 quadrupoles_raw = np.asarray(
     wfn.array_variable("MBIS QUADRUPOLES")
 ).reshape(natoms, -1)

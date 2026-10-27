@@ -1,58 +1,27 @@
-#!/usr/bin/env python3
-"""Example: predict a water-dimer DM-EDA energy with MACE multipoles + TOD-MACE."""
-
-from pathlib import Path
-import sys
-
-
-WORK_ROOT = Path(__file__).resolve().parent
-TODMACE_REPO = WORK_ROOT / "tod-mace"
-if not TODMACE_REPO.is_dir():
-    raise FileNotFoundError(
-        "Expected the TOD-MACE checkout beside this script at "
-        f"{TODMACE_REPO}"
-    )
-
-# The workflow helpers and the importable `todmace` package live in this checkout.
-sys.path.insert(0, str(TODMACE_REPO))
-
-from todmace_eda_api import TODMACEInteractionPredictor  # noqa: E402
-from todmace_model_config import MACE_MULTIPOLE_ROOT, MODELS  # noqa: E402
+import todmace
 
 
 dimer = """
 0 1
-O  0.000000  0.000000  0.000000
-H  0.758602  0.000000  0.504284
-H  0.260455  0.000000 -0.872893
+ C                  2.31456660    1.02323502    0.00000000
+ C                  3.70972660    1.02323502    0.00000000
+ C                  4.40726460    2.23098602    0.00000000
+ C                  3.70961060    3.43949502   -0.00119900
+ C                  2.31478560    3.43941702   -0.00167800
+ C                  1.61718460    2.23121102   -0.00068200
+ H                  1.76480760    0.07091802    0.00045000
+ H                  4.25923460    0.07072202    0.00131500
+ H                  5.50694460    2.23106602    0.00063400
+ H                  4.25981060    4.39163802   -0.00125800
+ H                  1.76466360    4.39169802   -0.00263100
+ H                  0.51758060    2.23139402   -0.00086200
 --
 0 1
-O  3.000000  0.500000  0.000000
-H  3.758602  0.500000  0.504284
-H  3.260455  0.500000 -0.872893
+ O                  7.43030264   -0.29394665    0.00075698
+ H                  8.39030264   -0.29394665    0.00075698
+ H                  7.10984805    0.61098918    0.00075698
 units angstrom
 """
 
-
-predictor = TODMACEInteractionPredictor(
-    MODELS,
-    mace_root=MACE_MULTIPOLE_ROOT,
-    device="auto",  # auto, cpu, or cuda
-    d3_method="b3lyp-d3bj",
-)
-
-prediction = predictor.predict(
-    dimer,
-    required_monomer_states=((0, 1), (0, 1)),
-    print_atomic_multipoles=True,
-    print_multipole_terms=True,
-    print_multipole_uncertainty=False,
-    multipole_terms=("qq", "qmu", "qQ", "mumu", "muQ", "QQ"),
-    return_atomic_multipoles=False,
-    return_uncertainty=False,
-    return_details=False,
-)
-
-print("\nPrediction (kcal/mol):")
-for component, energy in prediction.items():
-    print(f"  {component:>6s}: {energy: .8f}")
+results = todmace.TODMACEInteractionPredictor(dimer, method="SAPT0")
+prediction, uncertainty, atomic_multipoles, multipolar_electrostatic = results

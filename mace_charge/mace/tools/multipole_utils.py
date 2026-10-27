@@ -12,7 +12,7 @@ def enforce_charge_conservation(
 ) -> torch.Tensor:
     """Project atomic charges so every graph has the requested net charge.
 
-    This is the PyTorch equivalent of the correction used by AP-Net:
+    Apply a uniform correction to all atomic charges in each graph:
     q_i <- q_i - (sum_j(q_j) - Q) / N.
     """
     original_shape = charges.shape

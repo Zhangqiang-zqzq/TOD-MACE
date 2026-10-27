@@ -46,8 +46,6 @@ class SWAContainer:
     start: int
     loss_fn: torch.nn.Module
 
-print(">>> Confirmation: Currently using the modified kcal/mol code (clean EDA Total Energy prediction version) <<<")
-
 
 def valid_err_log(
         valid_loss,

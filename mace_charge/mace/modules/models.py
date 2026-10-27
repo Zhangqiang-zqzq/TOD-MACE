@@ -1572,7 +1572,6 @@ class Atomic_Charge_Multipoles_MACE(torch.nn.Module):
             lengths, data["node_attrs"], data["edge_index"], self.atomic_numbers
         )
 
-        # Alternate interaction and product blocks in the MACE forward pass.
         for interaction, product in zip(self.interactions, self.products):
             node_feats, sc = interaction(
                 node_attrs=data["node_attrs"],
@@ -1596,7 +1595,7 @@ class Atomic_Charge_Multipoles_MACE(torch.nn.Module):
         mbis_dipole = pred_irreps[:, 1:4]  # [N, 3] vector dipoles
         quad_5d = pred_irreps[:, 4:9]  # [N, 5] spherical traceless quadrupoles
 
-        # As in AP-Net, project each graph's charges onto its total-charge constraint.
+        # Project each graph's charges onto its total-charge constraint.
         mbis_charge = enforce_charge_conservation(
             mbis_charge, data["total_charge"], data["batch"]
         )
@@ -1631,7 +1630,5 @@ class Atomic_Charge_Multipoles_MACE(torch.nn.Module):
             "energy": torch.zeros(data["ptr"].numel() - 1, device=node_feats.device),
             "forces": torch.zeros_like(data["positions"])
         }
-
-
 # Backward-compatible symbol for loading models saved with the previous class name.
 AtomicMultipolesMACE = Atomic_Charge_Multipoles_MACE

@@ -1402,8 +1402,6 @@ class LinearAtomicMultipoleReadoutBlock(torch.nn.Module):
     """
     Linear equivariant readout for atomic multipoles: scalar charge (1x0e),
     vector dipole (1x1o), and traceless quadrupole (1x2e).
-    To retain the tensor trace in a 10-dimensional representation, set
-    ``self.irreps_out`` to ``"2x0e + 1x1o + 1x2e"``.
     """
 
     def __init__(
