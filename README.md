@@ -107,7 +107,7 @@ units angstrom
 
 results = todmace.TODMACEInteractionPredictor(
     dimer,
-    method="SAPT0",  # or "DM-EDA"
+    method="DM-EDA",  # or "SAPT0"
 )
 prediction, uncertainty, atomic_multipoles, multipolar_electrostatic = results
 print(prediction)
