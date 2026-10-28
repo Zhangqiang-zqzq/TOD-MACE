@@ -1,0 +1,1072 @@
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-33.1641368297 EX=-81.3064063854 REP=152.9977855463 EXREP=71.6913791609 POL=-17.5274926681 DISP=-3.5207762278 CORR=-10.2163712807 CORR-DISP=-6.6955950529 Total=10.7833783824 charge="0 0" scan_type=dissociation scan_point=1 dissociation_point=1 dissociation_distance_angstrom=1.5 pred_charge_A=4.163336342344337e-17 pred_charge_B=-5.551115123125783e-17 pred_elst_qq_kcal_mol=-7.303290335087596 pred_elst_qmu_kcal_mol=-0.559758107211442 pred_elst_qQ_kcal_mol=-1.533418409047694 pred_elst_mumu_kcal_mol=0.04080827113183128 pred_elst_muQ_kcal_mol=-0.18275335132818768 pred_elst_QQ_kcal_mol=-0.019321854773193606 pred_elst_charge_order_kcal_mol=-7.303290335087596 pred_elst_dipole_order_kcal_mol=-0.5189498360796108 pred_elst_quadrupole_order_kcal_mol=-1.7354936151490754 pred_elst_total_kcal_mol=-9.557733786316282 pred_POL_todmace=-18.19019953409831 pred_POL_todmace_std=0.06138118015897373 pred_EXREP_todmace=72.38586934407552 pred_EXREP_todmace_std=0.47459566169998463 pred_deta_pred_elst_todmace=-23.349224090576172 pred_deta_pred_elst_todmace_std=0.32998602938315597 pred_CORR_minus_DISP_todmace=-6.716296831766765 pred_CORR_minus_DISP_todmace_std=0.0260549837171867 pred_total=11.051638873517984 pred_total_std=0.5818748431980185 pred_total_residual_reference_minus_prediction=-0.26826049111798334 pred_ES_todmace=-32.906957876892456 pred_ES_todmace_std=0.32998602938315597 pred_CORR_todmace=-10.237073059566764 pred_CORR_todmace_std=0.0260549837171867 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023227
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412285
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464427
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655146
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990188
+H       -2.75063422       0.86921553       0.98679753        0       0.04882861
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928612
+H        1.41438956      -1.87367881      -0.99393720        1       0.17236351
+H        0.83090598      -1.96655691       0.65149926        1       0.17284663
+H       -0.30068390      -1.48598942      -0.65227179        1       0.18510106
+H        2.15942022       0.15780785       0.30538827        1       0.00085862
+C        0.72053525      -1.41478574      -0.28540459        1      -0.58513751
+C        1.12365789       0.00940417      -0.06135880        1       0.52661531
+O        0.41588668       0.96779420      -0.24778377        1      -0.47264762
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-26.9923951733 EX=-65.120164414 REP=120.2994857491 EXREP=55.1793213351 POL=-13.299578674 DISP=-3.3619465725 CORR=-9.1230110675 CORR-DISP=-5.761064495 Total=5.7643364203 charge="0 0" scan_type=dissociation scan_point=2 dissociation_point=2 dissociation_distance_angstrom=1.586207 pred_charge_A=-1.3877787807814457e-17 pred_charge_B=-5.551115123125783e-17 pred_elst_qq_kcal_mol=-6.55705193026056 pred_elst_qmu_kcal_mol=-0.5444690960881967 pred_elst_qQ_kcal_mol=-1.267799167718058 pred_elst_mumu_kcal_mol=0.032766006514672305 pred_elst_muQ_kcal_mol=-0.14987391490512036 pred_elst_QQ_kcal_mol=-0.017216304155231954 pred_elst_charge_order_kcal_mol=-6.55705193026056 pred_elst_dipole_order_kcal_mol=-0.5117030895735244 pred_elst_quadrupole_order_kcal_mol=-1.4348893867784103 pred_elst_total_kcal_mol=-8.503644406612494 pred_POL_todmace=-13.835945129394531 pred_POL_todmace_std=0.06043080318082557 pred_EXREP_todmace=55.663472493489586 pred_EXREP_todmace_std=0.3629568478969045 pred_deta_pred_elst_todmace=-18.20293617248535 pred_deta_pred_elst_todmace_std=0.2617542055647583 pred_CORR_minus_DISP_todmace=-5.753966172536214 pred_CORR_minus_DISP_todmace_std=0.009099840228667189 pred_total=6.005034039960996 pred_total_std=0.451649893868427 pred_total_residual_reference_minus_prediction=-0.24069761966099534 pred_ES_todmace=-26.706580579097846 pred_ES_todmace_std=0.2617542055647583 pred_CORR_todmace=-9.115912745036214 pred_CORR_todmace_std=0.009099840228667189 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023227
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412287
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464425
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655145
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990190
+H       -2.75063422       0.86921553       0.98679753        0       0.04882862
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928608
+H        1.49398946      -1.85387711      -0.96741593        1       0.17236348
+H        0.91050588      -1.94675520       0.67802053        1       0.17284659
+H       -0.22108401      -1.46618771      -0.62575052        1       0.18510107
+H        2.23902012       0.17760956       0.33190954        1       0.00085858
+C        0.80013515      -1.39498404      -0.25888332        1      -0.58513751
+C        1.20325779       0.02920588      -0.03483752        1       0.52661546
+O        0.49548658       0.98759590      -0.22126250        1      -0.47264768
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-22.055198284 EX=-52.104986275 REP=94.5966334408 EXREP=42.4916471658 POL=-10.1421907129 DISP=-3.1989071423 CORR=-8.1410286349 CORR-DISP=-4.9421214926 Total=2.153229534 charge="0 0" scan_type=dissociation scan_point=3 dissociation_point=3 dissociation_distance_angstrom=1.672414 pred_charge_A=0.0 pred_charge_B=0.0 pred_elst_qq_kcal_mol=-5.907866504852055 pred_elst_qmu_kcal_mol=-0.5229475608008433 pred_elst_qQ_kcal_mol=-1.0532457651762626 pred_elst_mumu_kcal_mol=0.026808419858914415 pred_elst_muQ_kcal_mol=-0.12339276068765126 pred_elst_QQ_kcal_mol=-0.015224189071448036 pred_elst_charge_order_kcal_mol=-5.907866504852055 pred_elst_dipole_order_kcal_mol=-0.49613914094192885 pred_elst_quadrupole_order_kcal_mol=-1.1918627149353618 pred_elst_total_kcal_mol=-7.595868360729345 pred_POL_todmace=-10.582590421040853 pred_POL_todmace_std=0.05984398668817193 pred_EXREP_todmace=42.81139119466146 pred_EXREP_todmace_std=0.2717329449750558 pred_deta_pred_elst_todmace=-14.157704671223959 pred_deta_pred_elst_todmace_std=0.20685020721619454 pred_CORR_minus_DISP_todmace=-4.922755718231201 pred_CORR_minus_DISP_todmace_std=0.01139473021564268 pred_total=2.3535648811360983 pred_total_std=0.3468961577037438 pred_total_residual_reference_minus_prediction=-0.20033534713609846 pred_ES_todmace=-21.753573031953305 pred_ES_todmace_std=0.20685020721619454 pred_CORR_todmace=-8.1216628605312 pred_CORR_todmace_std=0.01139473021564268 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023233
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412285
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464431
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655143
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990185
+H       -2.75063422       0.86921553       0.98679753        0       0.04882863
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928612
+H        1.57358935      -1.83407540      -0.94089466        1       0.17236341
+H        0.99010577      -1.92695350       0.70454180        1       0.17284660
+H       -0.14148411      -1.44638601      -0.59922924        1       0.18510102
+H        2.31862002       0.19741126       0.35843081        1       0.00085857
+C        0.87973505      -1.37518233      -0.23236205        1      -0.58513752
+C        1.28285768       0.04900758      -0.00831625        1       0.52661549
+O        0.57508648       1.00739761      -0.19474123        1      -0.47264758
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-18.1065237701 EX=-41.6575570167 REP=74.3903080417 EXREP=32.732751025 POL=-7.7648085103 DISP=-3.0341920837 CORR=-7.2608023175 CORR-DISP=-4.2266102338 Total=-0.399383573 charge="0 0" scan_type=dissociation scan_point=4 dissociation_point=4 dissociation_distance_angstrom=1.758621 pred_charge_A=2.7755575615628914e-17 pred_charge_B=0.0 pred_elst_qq_kcal_mol=-5.338457482858594 pred_elst_qmu_kcal_mol=-0.49682956231966807 pred_elst_qQ_kcal_mol=-0.878515413747576 pred_elst_mumu_kcal_mol=0.022433314451369986 pred_elst_muQ_kcal_mol=-0.1017716872097638 pred_elst_QQ_kcal_mol=-0.013484983678059191 pred_elst_charge_order_kcal_mol=-5.338457482858594 pred_elst_dipole_order_kcal_mol=-0.4743962478682981 pred_elst_quadrupole_order_kcal_mol=-0.993772084635399 pred_elst_total_kcal_mol=-6.806625815362291 pred_POL_todmace=-8.137446721394857 pred_POL_todmace_std=0.05374097007787988 pred_EXREP_todmace=32.94915008544922 pred_EXREP_todmace_std=0.21448969413040692 pred_deta_pred_elst_todmace=-11.000914573669434 pred_deta_pred_elst_todmace_std=0.16387817503454974 pred_CORR_minus_DISP_todmace=-4.200911521911621 pred_CORR_minus_DISP_todmace_std=0.015320137085520422 pred_total=-0.23094063058898584 pred_total_std=0.27565319444193054 pred_total_residual_reference_minus_prediction=-0.16844294241101415 pred_ES_todmace=-17.807540389031725 pred_ES_todmace_std=0.16387817503454974 pred_CORR_todmace=-7.235103605611621 pred_CORR_todmace_std=0.015320137085520422 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023227
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412285
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464427
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655142
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990186
+H       -2.75063422       0.86921553       0.98679753        0       0.04882862
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928608
+H        1.65318925      -1.81427370      -0.91437338        1       0.17236342
+H        1.06970567      -1.90715179       0.73106308        1       0.17284661
+H       -0.06188421      -1.42658430      -0.57270797        1       0.18510101
+H        2.39821992       0.21721297       0.38495209        1       0.00085873
+C        0.95933494      -1.35538063      -0.20584078        1      -0.58513761
+C        1.36245758       0.06880929       0.01820502        1       0.52661552
+O        0.65468638       1.02719931      -0.16821996        1      -0.47264767
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-14.9436391708 EX=-33.2826996985 REP=58.5123918239 EXREP=25.2296921254 POL=-5.9729046308 DISP=-2.8693740133 CORR=-6.4734672423 CORR-DISP=-3.604093229 Total=-2.1603189185 charge="0 0" scan_type=dissociation scan_point=5 dissociation_point=5 dissociation_distance_angstrom=1.844828 pred_charge_A=0.0 pred_charge_B=-5.551115123125783e-17 pred_elst_qq_kcal_mol=-4.835648171884252 pred_elst_qmu_kcal_mol=-0.4675510174826152 pred_elst_qQ_kcal_mol=-0.7352952454821178 pred_elst_mumu_kcal_mol=0.019260074662836017 pred_elst_muQ_kcal_mol=-0.0839590439935332 pred_elst_QQ_kcal_mol=-0.012028996302791665 pred_elst_charge_order_kcal_mol=-4.835648171884252 pred_elst_dipole_order_kcal_mol=-0.44829094281977916 pred_elst_quadrupole_order_kcal_mol=-0.8312832857784426 pred_elst_total_kcal_mol=-6.115222400482473 pred_POL_todmace=-6.2864580154418945 pred_POL_todmace_std=0.05238748324108905 pred_EXREP_todmace=25.369821548461914 pred_EXREP_todmace_std=0.18052311825732328 pred_deta_pred_elst_todmace=-8.539472262064615 pred_deta_pred_elst_todmace_std=0.12812154059670244 pred_CORR_minus_DISP_todmace=-3.575669447580973 pred_CORR_minus_DISP_todmace_std=0.019264649176853083 pred_total=-2.0163745904080415 pred_total_std=0.22829651880495816 pred_total_residual_reference_minus_prediction=-0.14394432809195834 pred_ES_todmace=-14.654694662547088 pred_ES_todmace_std=0.12812154059670244 pred_CORR_todmace=-6.445043460880973 pred_CORR_todmace_std=0.019264649176853083 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023230
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412284
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464428
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655143
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990190
+H       -2.75063422       0.86921553       0.98679753        0       0.04882860
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928611
+H        1.73278915      -1.79447199      -0.88785211        1       0.17236341
+H        1.14930557      -1.88735009       0.75758435        1       0.17284665
+H        0.01771568      -1.40678260      -0.54618670        1       0.18510107
+H        2.47781981       0.23701467       0.41147336        1       0.00085848
+C        1.03893484      -1.33557892      -0.17931950        1      -0.58513748
+C        1.44205748       0.08861099       0.04472629        1       0.52661546
+O        0.73428627       1.04700102      -0.14169868        1      -0.47264759
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-12.4030463512 EX=-26.5757246493 REP=46.0316695118 EXREP=19.4559448625 POL=-4.6164003239 DISP=-2.7056430895 CORR=-5.7714075362 CORR-DISP=-3.0657644467 Total=-3.3349093487 charge="0 0" scan_type=dissociation scan_point=6 dissociation_point=6 dissociation_distance_angstrom=1.931034 pred_charge_A=-2.7755575615628914e-17 pred_charge_B=0.0 pred_elst_qq_kcal_mol=-4.389237321060814 pred_elst_qmu_kcal_mol=-0.4363401608408683 pred_elst_qQ_kcal_mol=-0.617306915735484 pred_elst_mumu_kcal_mol=0.01699614059309317 pred_elst_muQ_kcal_mol=-0.06920547502812205 pred_elst_QQ_kcal_mol=-0.010835400790557483 pred_elst_charge_order_kcal_mol=-4.389237321060814 pred_elst_dipole_order_kcal_mol=-0.4193440202477751 pred_elst_quadrupole_order_kcal_mol=-0.6973477915541635 pred_elst_total_kcal_mol=-5.505929132862752 pred_POL_todmace=-4.880936781565349 pred_POL_todmace_std=0.05139270603185707 pred_EXREP_todmace=19.528871536254883 pred_EXREP_todmace_std=0.15536792731495191 pred_deta_pred_elst_todmace=-6.620182355244954 pred_deta_pred_elst_todmace_std=0.09964537284580019 pred_CORR_minus_DISP_todmace=-3.0348718961079917 pred_CORR_minus_DISP_todmace_std=0.024467401792888182 pred_total=-3.218691719026164 pred_total_std=0.19315345493025546 pred_total_residual_reference_minus_prediction=-0.11621762967383598 pred_ES_todmace=-12.126111488107707 pred_ES_todmace_std=0.09964537284580019 pred_CORR_todmace=-5.740514985607992 pred_CORR_todmace_std=0.024467401792888182 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023230
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412284
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464428
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655140
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990185
+H       -2.75063422       0.86921553       0.98679753        0       0.04882863
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928609
+H        1.81238904      -1.77467029      -0.86133084        1       0.17236348
+H        1.22890546      -1.86754838       0.78410562        1       0.17284670
+H        0.09731558      -1.38698089      -0.51966543        1       0.18510103
+H        2.55741971       0.25681637       0.43799463        1       0.00085849
+C        1.11853474      -1.31577722      -0.15279823        1      -0.58513750
+C        1.52165738       0.10841270       0.07124756        1       0.52661550
+O        0.81388617       1.06680272      -0.11517741        1      -0.47264770
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-10.355488781 EX=-21.2075641067 REP=36.2155160672 EXREP=15.0079519605 POL=-3.5827005408 DISP=-2.5440059831 CORR=-5.1418174063 CORR-DISP=-2.5978114232 Total=-4.0720547676 charge="0 0" scan_type=dissociation scan_point=7 dissociation_point=7 dissociation_distance_angstrom=2.017241 pred_charge_A=1.3877787807814457e-17 pred_charge_B=0.0 pred_elst_qq_kcal_mol=-3.991191144885875 pred_elst_qmu_kcal_mol=-0.4042232795835366 pred_elst_qQ_kcal_mol=-0.5197133103479652 pred_elst_mumu_kcal_mol=0.01541420409379328 pred_elst_muQ_kcal_mol=-0.05695349336511451 pred_elst_QQ_kcal_mol=-0.009863249322538663 pred_elst_charge_order_kcal_mol=-3.991191144885875 pred_elst_dipole_order_kcal_mol=-0.3888090754897433 pred_elst_quadrupole_order_kcal_mol=-0.5865300530356183 pred_elst_total_kcal_mol=-4.966530273411236 pred_POL_todmace=-3.8111711343129477 pred_POL_todmace_std=0.04741898486468126 pred_EXREP_todmace=15.026851971944174 pred_EXREP_todmace_std=0.1381289848072555 pred_deta_pred_elst_todmace=-5.12598975499471 pred_deta_pred_elst_todmace_std=0.07664688289439218 pred_CORR_minus_DISP_todmace=-2.5674370924631753 pred_CORR_minus_DISP_todmace_std=0.02976779631818078 pred_total=-3.988282266337896 pred_total_std=0.16759786073976976 pred_total_residual_reference_minus_prediction=-0.083772501262104 pred_ES_todmace=-10.092520028405946 pred_ES_todmace_std=0.07664688289439218 pred_CORR_todmace=-5.111443075563175 pred_CORR_todmace_std=0.02976779631818078 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023228
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412284
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464428
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655142
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990187
+H       -2.75063422       0.86921553       0.98679753        0       0.04882863
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928607
+H        1.89198894      -1.75486859      -0.83480957        1       0.17236348
+H        1.30850536      -1.84774668       0.81062689        1       0.17284661
+H        0.17691548      -1.36717919      -0.49314415        1       0.18510099
+H        2.63701961       0.27661808       0.46451590        1       0.00085863
+C        1.19813463      -1.29597552      -0.12627696        1      -0.58513743
+C        1.60125727       0.12821440       0.09776884        1       0.52661526
+O        0.89348607       1.08660442      -0.08865614        1      -0.47264755
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-8.6991375462 EX=-16.9129265435 REP=28.4860521389 EXREP=11.5731255954 POL=-2.7874879986 DISP=-2.3853596735 CORR=-4.5792079793 CORR-DISP=-2.1938483058 Total=-4.4927079287 charge="0 0" scan_type=dissociation scan_point=8 dissociation_point=8 dissociation_distance_angstrom=2.103448 pred_charge_A=-1.3877787807814457e-17 pred_charge_B=5.551115123125783e-17 pred_elst_qq_kcal_mol=-3.635074602292903 pred_elst_qmu_kcal_mol=-0.3720360986915046 pred_elst_qQ_kcal_mol=-0.4387266040002762 pred_elst_mumu_kcal_mol=0.01433730253288555 pred_elst_muQ_kcal_mol=-0.04677224644474966 pred_elst_QQ_kcal_mol=-0.009067843895548931 pred_elst_charge_order_kcal_mol=-3.635074602292903 pred_elst_dipole_order_kcal_mol=-0.35769879615861905 pred_elst_quadrupole_order_kcal_mol=-0.49456669434057476 pred_elst_total_kcal_mol=-4.487340092792097 pred_POL_todmace=-2.9936789671579995 pred_POL_todmace_std=0.04260502178954801 pred_EXREP_todmace=11.559253056844076 pred_EXREP_todmace_std=0.12205218072264876 pred_deta_pred_elst_todmace=-3.963998635609945 pred_deta_pred_elst_todmace_std=0.05869429340006322 pred_CORR_minus_DISP_todmace=-2.1598525842030845 pred_CORR_minus_DISP_todmace_std=0.03411736248554781 pred_total=-4.43097689641905 pred_total_std=0.14601690724551367 pred_total_residual_reference_minus_prediction=-0.06173103228094945 pred_ES_todmace=-8.451338728402042 pred_ES_todmace_std=0.05869429340006322 pred_CORR_todmace=-4.545212257703085 pred_CORR_todmace_std=0.03411736248554781 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023224
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412280
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464428
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655142
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990187
+H       -2.75063422       0.86921553       0.98679753        0       0.04882864
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928607
+H        1.97158884      -1.73506688      -0.80828830        1       0.17236346
+H        1.38810526      -1.82794497       0.83714816        1       0.17284662
+H        0.25651538      -1.34737748      -0.46662288        1       0.18510101
+H        2.71661951       0.29641978       0.49103717        1       0.00085857
+C        1.27773453      -1.27617381      -0.09975569        1      -0.58513749
+C        1.68085717       0.14801611       0.12429011        1       0.52661550
+O        0.97308596       1.10640613      -0.06213487        1      -0.47264768
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-7.3537878376 EX=-13.4778979773 REP=22.4059134467 EXREP=8.9280154694 POL=-2.1805939521 DISP=-2.2305131809 CORR=-4.0710008314 CORR-DISP=-1.8404876505 Total=-4.6773671516 charge="0 0" scan_type=dissociation scan_point=9 dissociation_point=9 dissociation_distance_angstrom=2.189655 pred_charge_A=1.3877787807814457e-17 pred_charge_B=0.0 pred_elst_qq_kcal_mol=-3.315628581189019 pred_elst_qmu_kcal_mol=-0.3404358591920954 pred_elst_qQ_kcal_mol=-0.3713393960640787 pred_elst_mumu_kcal_mol=0.013626908424716075 pred_elst_muQ_kcal_mol=-0.0383175202601348 pred_elst_QQ_kcal_mol=-0.008408199024733607 pred_elst_charge_order_kcal_mol=-3.315628581189019 pred_elst_dipole_order_kcal_mol=-0.3268089507673793 pred_elst_quadrupole_order_kcal_mol=-0.4180651153489471 pred_elst_total_kcal_mol=-4.060502647305345 pred_POL_todmace=-2.3655828634897866 pred_POL_todmace_std=0.03806741304875487 pred_EXREP_todmace=8.892900784810385 pred_EXREP_todmace_std=0.10247986927678168 pred_deta_pred_elst_todmace=-3.0613306363423667 pred_deta_pred_elst_todmace_std=0.04615794880987976 pred_CORR_minus_DISP_todmace=-1.8024050792058308 pred_CORR_minus_DISP_todmace_std=0.03722117800646985 pred_total=-4.627433622432944 pred_total_std=0.12436729422856947 pred_total_residual_reference_minus_prediction=-0.04993352916705618 pred_ES_todmace=-7.121833283647712 pred_ES_todmace_std=0.04615794880987976 pred_CORR_todmace=-4.032918260105831 pred_CORR_todmace_std=0.03722117800646985 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023226
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412286
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464428
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655142
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990184
+H       -2.75063422       0.86921553       0.98679753        0       0.04882862
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928609
+H        2.05118874      -1.71526518      -0.78176703        1       0.17236348
+H        1.46770516      -1.80814327       0.86366944        1       0.17284659
+H        0.33611527      -1.32757578      -0.44010161        1       0.18510105
+H        2.79621940       0.31622149       0.51755845        1       0.00085861
+C        1.35733443      -1.25637211      -0.07323442        1      -0.58513756
+C        1.76045707       0.16781781       0.15081138        1       0.52661545
+O        1.05268586       1.12620783      -0.03561360        1      -0.47264762
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-6.2562249593 EX=-10.7316511401 REP=17.6183765062 EXREP=6.8867253661 POL=-1.7144512838 DISP=-2.0801873123 CORR=-3.6158229648 CORR-DISP=-1.5356356525 Total=-4.6997738418 charge="0 0" scan_type=dissociation scan_point=10 dissociation_point=10 dissociation_distance_angstrom=2.275862 pred_charge_A=-4.163336342344337e-17 pred_charge_B=-5.551115123125783e-17 pred_elst_qq_kcal_mol=-3.028482291482385 pred_elst_qmu_kcal_mol=-0.3099233305378231 pred_elst_qQ_kcal_mol=-0.31513681063366866 pred_elst_mumu_kcal_mol=0.013175522530643406 pred_elst_muQ_kcal_mol=-0.03130778648864397 pred_elst_QQ_kcal_mol=-0.00785014919326762 pred_elst_charge_order_kcal_mol=-3.028482291482385 pred_elst_dipole_order_kcal_mol=-0.2967478080071797 pred_elst_quadrupole_order_kcal_mol=-0.3542947463155802 pred_elst_total_kcal_mol=-3.679524845805145 pred_POL_todmace=-1.8805493116378784 pred_POL_todmace_std=0.03338065702387754 pred_EXREP_todmace=6.847395579020183 pred_EXREP_todmace_std=0.08326085138143231 pred_deta_pred_elst_todmace=-2.3617966175079346 pred_deta_pred_elst_todmace_std=0.037949686715103785 pred_CORR_minus_DISP_todmace=-1.489902178446452 pred_CORR_minus_DISP_todmace_std=0.03892585740031595 pred_total=-4.644564686677228 pred_total_std=0.10489060364127456 pred_total_residual_reference_minus_prediction=-0.055209155122772025 pred_ES_todmace=-6.041321463313079 pred_ES_todmace_std=0.037949686715103785 pred_CORR_todmace=-3.5700894907464518 pred_CORR_todmace_std=0.03892585740031595 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023228
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412286
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464426
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655145
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990191
+H       -2.75063422       0.86921553       0.98679753        0       0.04882863
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928607
+H        2.13078863      -1.69546347      -0.75524575        1       0.17236341
+H        1.54730505      -1.78834156       0.89019071        1       0.17284662
+H        0.41571517      -1.30777407      -0.41358034        1       0.18510102
+H        2.87581930       0.33602319       0.54407972        1       0.00085878
+C        1.43693433      -1.23657040      -0.04671314        1      -0.58513760
+C        1.84005697       0.18761951       0.17733265        1       0.52661541
+O        1.13228576       1.14600954      -0.00909232        1      -0.47264765
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-5.356566335 EX=-8.537215783 REP=13.8478108554 EXREP=5.3105950724 POL=-1.3546442187 DISP=-1.9350065482 CORR=-3.2067532055 CORR-DISP=-1.2717466573 Total=-4.6073686868 charge="0 0" scan_type=dissociation scan_point=11 dissociation_point=11 dissociation_distance_angstrom=2.362069 pred_charge_A=4.163336342344337e-17 pred_charge_B=5.551115123125783e-17 pred_elst_qq_kcal_mol=-2.769948984625259 pred_elst_qmu_kcal_mol=-0.28086135299574994 pred_elst_qQ_kcal_mol=-0.2681638453496703 pred_elst_mumu_kcal_mol=0.012900218083785844 pred_elst_muQ_kcal_mol=-0.025508748134046112 pred_elst_QQ_kcal_mol=-0.007366728503680581 pred_elst_charge_order_kcal_mol=-2.769948984625259 pred_elst_dipole_order_kcal_mol=-0.2679611349119641 pred_elst_quadrupole_order_kcal_mol=-0.301039321987397 pred_elst_total_kcal_mol=-3.33894944152462 pred_POL_todmace=-1.5048089027404785 pred_POL_todmace_std=0.028355311778108797 pred_EXREP_todmace=5.278274059295654 pred_EXREP_todmace_std=0.06775592206995543 pred_deta_pred_elst_todmace=-1.820858319600423 pred_deta_pred_elst_todmace_std=0.03232572309752614 pred_CORR_minus_DISP_todmace=-1.218525727589925 pred_CORR_minus_DISP_todmace_std=0.03895460851145451 pred_total=-4.539874880359792 pred_total_std=0.08920371393413083 pred_total_residual_reference_minus_prediction=-0.06749380644020775 pred_ES_todmace=-5.159807761125043 pred_ES_todmace_std=0.03232572309752614 pred_CORR_todmace=-3.1535322757899253 pred_CORR_todmace_std=0.03895460851145451 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023236
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412286
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464434
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655139
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990186
+H       -2.75063422       0.86921553       0.98679753        0       0.04882862
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928607
+H        2.21038853      -1.67566177      -0.72872448        1       0.17236345
+H        1.62690495      -1.76853986       0.91671198        1       0.17284665
+H        0.49531507      -1.28797237      -0.38705907        1       0.18510106
+H        2.95541920       0.35582490       0.57060099        1       0.00085851
+C        1.51653422      -1.21676870      -0.02019187        1      -0.58513749
+C        1.91965686       0.20742122       0.20385392        1       0.52661545
+O        1.21188566       1.16581124       0.01742895        1      -0.47264763
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-4.615159594 EX=-6.7848025041 REP=10.8775259647 EXREP=4.0927234606 POL=-1.0765405191 DISP=-1.7954905664 CORR=-2.838720821 CORR-DISP=-1.0432302546 Total=-4.4376974734 charge="0 0" scan_type=dissociation scan_point=12 dissociation_point=12 dissociation_distance_angstrom=2.448276 pred_charge_A=0.0 pred_charge_B=5.551115123125783e-17 pred_elst_qq_kcal_mol=-2.536863943214569 pred_elst_qmu_kcal_mol=-0.25349575479026143 pred_elst_qQ_kcal_mol=-0.22882707048735332 pred_elst_mumu_kcal_mol=0.012737681851446293 pred_elst_muQ_kcal_mol=-0.020723601270075477 pred_elst_QQ_kcal_mol=-0.006937691771474245 pred_elst_charge_order_kcal_mol=-2.536863943214569 pred_elst_dipole_order_kcal_mol=-0.24075807293881513 pred_elst_quadrupole_order_kcal_mol=-0.25648836352890303 pred_elst_total_kcal_mol=-3.034110379682287 pred_POL_todmace=-1.213461438814799 pred_POL_todmace_std=0.023549834972908343 pred_EXREP_todmace=4.070546309153239 pred_EXREP_todmace_std=0.05506872135450645 pred_deta_pred_elst_todmace=-1.4025098085403442 pred_deta_pred_elst_todmace_std=0.028062624566108713 pred_CORR_minus_DISP_todmace=-0.9848250945409139 pred_CORR_minus_DISP_todmace_std=0.037603396777709186 pred_total=-4.359850978825105 pred_total_std=0.07608340913518327 pred_total_residual_reference_minus_prediction=-0.0778464945748949 pred_ES_todmace=-4.436620188222632 pred_ES_todmace_std=0.028062624566108713 pred_CORR_todmace=-2.780315660940914 pred_CORR_todmace_std=0.037603396777709186 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023231
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412287
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464429
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655146
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990188
+H       -2.75063422       0.86921553       0.98679753        0       0.04882865
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928608
+H        2.28998843      -1.65586006      -0.70220321        1       0.17236348
+H        1.70650485      -1.74873815       0.94323325        1       0.17284660
+H        0.57491497      -1.26817066      -0.36053780        1       0.18510105
+H        3.03501909       0.37562660       0.59712226        1       0.00085848
+C        1.59613412      -1.19696699       0.00632940        1      -0.58513743
+C        1.99925676       0.22722292       0.23037520        1       0.52661545
+O        1.29148555       1.18561295       0.04395022        1      -0.47264763
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-4.0008500702 EX=-5.3864542086 REP=8.5337875119 EXREP=3.1473333033 POL=-0.8565746513 DISP=-1.6620497616 CORR=-2.5083753821 CORR-DISP=-0.8463256205 Total=-4.2184668003 charge="0 0" scan_type=dissociation scan_point=13 dissociation_point=13 dissociation_distance_angstrom=2.534483 pred_charge_A=1.3877787807814457e-17 pred_charge_B=0.0 pred_elst_qq_kcal_mol=-2.326485577314676 pred_elst_qmu_kcal_mol=-0.22797548650834698 pred_elst_qQ_kcal_mol=-0.1958210880031238 pred_elst_mumu_kcal_mol=0.012640370783556738 pred_elst_muQ_kcal_mol=-0.01678611302109974 pred_elst_QQ_kcal_mol=-0.0065483215297138485 pred_elst_charge_order_kcal_mol=-2.326485577314676 pred_elst_dipole_order_kcal_mol=-0.21533511572479025 pred_elst_quadrupole_order_kcal_mol=-0.2191555225539374 pred_elst_total_kcal_mol=-2.7609762155934034 pred_POL_todmace=-0.9875265757242838 pred_POL_todmace_std=0.019836683698216263 pred_EXREP_todmace=3.137198289235433 pred_EXREP_todmace_std=0.04385869013111163 pred_deta_pred_elst_todmace=-1.0781288941701253 pred_deta_pred_elst_todmace_std=0.02460796993984649 pred_CORR_minus_DISP_todmace=-0.7852097948392233 pred_CORR_minus_DISP_todmace_std=0.035622186874928685 pred_total=-4.136692952691602 pred_total_std=0.06474234396801429 pred_total_residual_reference_minus_prediction=-0.08177384760839779 pred_ES_todmace=-3.839105109763529 pred_ES_todmace_std=0.02460796993984649 pred_CORR_todmace=-2.4472595564392234 pred_CORR_todmace_std=0.035622186874928685 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023231
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412287
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464427
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655142
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990190
+H       -2.75063422       0.86921553       0.98679753        0       0.04882861
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928608
+H        2.36958833      -1.63605836      -0.67568194        1       0.17236347
+H        1.78610475      -1.72893645       0.96975452        1       0.17284666
+H        0.65451486      -1.24836896      -0.33401652        1       0.18510100
+H        3.11461899       0.39542831       0.62364353        1       0.00085860
+C        1.67573402      -1.17716529       0.03285067        1      -0.58513743
+C        2.07885666       0.24702463       0.25689647        1       0.52661530
+O        1.37108545       1.20541465       0.07047149        1      -0.47264762
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-3.4889470417 EX=-4.2717644352 REP=6.6932855376 EXREP=2.4215211024 POL=-0.6901489947 DISP=-1.5349868781 CORR=-2.2131886432 CORR-DISP=-0.6782017651 Total=-3.9707635772 charge="0 0" scan_type=dissociation scan_point=14 dissociation_point=14 dissociation_distance_angstrom=2.62069 pred_charge_A=1.3877787807814457e-17 pred_charge_B=0.0 pred_elst_qq_kcal_mol=-2.136415276667322 pred_elst_qmu_kcal_mol=-0.20437135971228504 pred_elst_qQ_kcal_mol=-0.1680730290591856 pred_elst_mumu_kcal_mol=0.01257343944163389 pred_elst_muQ_kcal_mol=-0.013555547187051993 pred_elst_QQ_kcal_mol=-0.006188267504854118 pred_elst_charge_order_kcal_mol=-2.136415276667322 pred_elst_dipole_order_kcal_mol=-0.19179792027065115 pred_elst_quadrupole_order_kcal_mol=-0.18781684375109173 pred_elst_total_kcal_mol=-2.5160300406890648 pred_POL_todmace=-0.8120246132214864 pred_POL_todmace_std=0.017703330510272553 pred_EXREP_todmace=2.414727767308553 pred_EXREP_todmace_std=0.03428578759134639 pred_deta_pred_elst_todmace=-0.8256100018819174 pred_deta_pred_elst_todmace_std=0.02181242486227507 pred_CORR_minus_DISP_todmace=-0.6159414052963257 pred_CORR_minus_DISP_todmace_std=0.03345526550418407 pred_total=-3.889865171880241 pred_total_std=0.055533411656791924 pred_total_residual_reference_minus_prediction=-0.080898405319759 pred_ES_todmace=-3.3416400425709822 pred_ES_todmace_std=0.02181242486227507 pred_CORR_todmace=-2.1509282833963255 pred_CORR_todmace_std=0.03345526550418407 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023232
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412288
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464426
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655138
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990183
+H       -2.75063422       0.86921553       0.98679753        0       0.04882864
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928609
+H        2.44918822      -1.61625665      -0.64916067        1       0.17236345
+H        1.86570464      -1.70913474       0.99627579        1       0.17284665
+H        0.73411476      -1.22856726      -0.30749525        1       0.18510106
+H        3.19421889       0.41523001       0.65016480        1       0.00085859
+C        1.75533392      -1.15736358       0.05937194        1      -0.58513752
+C        2.15845655       0.26682633       0.28341774        1       0.52661543
+O        1.45068535       1.22521636       0.09699276        1      -0.47264767
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-3.0598550694 EX=-3.3838860862 REP=5.2578055392 EXREP=1.873919453 POL=-0.5738937575 DISP=-1.4145048653 CORR=-1.9485703583 CORR-DISP=-0.534065493 Total=-3.7083997323 charge="0 0" scan_type=dissociation scan_point=15 dissociation_point=15 dissociation_distance_angstrom=2.706897 pred_charge_A=0.0 pred_charge_B=-5.551115123125783e-17 pred_elst_qq_kcal_mol=-1.964533030967358 pred_elst_qmu_kcal_mol=-0.18269368640354228 pred_elst_qQ_kcal_mol=-0.14469853575940844 pred_elst_mumu_kcal_mol=0.01251215772436538 pred_elst_muQ_kcal_mol=-0.010912923755309153 pred_elst_QQ_kcal_mol=-0.005850535231413988 pred_elst_charge_order_kcal_mol=-1.964533030967358 pred_elst_dipole_order_kcal_mol=-0.1701815286791769 pred_elst_quadrupole_order_kcal_mol=-0.1614619947461316 pred_elst_total_kcal_mol=-2.296176554392667 pred_POL_todmace=-0.6750359733899435 pred_POL_todmace_std=0.016832151644954694 pred_EXREP_todmace=1.8562254508336384 pred_EXREP_todmace_std=0.02688501492568538 pred_deta_pred_elst_todmace=-0.6281867027282715 pred_deta_pred_elst_todmace_std=0.019730216909091026 pred_CORR_minus_DISP_todmace=-0.47345562775929767 pred_CORR_minus_DISP_todmace_std=0.03106675735700219 pred_total=-3.631134272736541 pred_total_std=0.04858549401325161 pred_total_residual_reference_minus_prediction=-0.07726545956345898 pred_ES_todmace=-2.9243632571209384 pred_ES_todmace_std=0.019730216909091026 pred_CORR_todmace=-1.8879604930592977 pred_CORR_todmace_std=0.03106675735700219 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023227
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412287
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464423
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655140
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990188
+H       -2.75063422       0.86921553       0.98679753        0       0.04882860
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928608
+H        2.52878812      -1.59645495      -0.62263939        1       0.17236347
+H        1.94530454      -1.68933304       1.02279707        1       0.17284663
+H        0.81371466      -1.20876555      -0.28097398        1       0.18510104
+H        3.27381879       0.43503172       0.67668608        1       0.00085856
+C        1.83493381      -1.13756188       0.08589321        1      -0.58513750
+C        2.23805645       0.28662804       0.30993901        1       0.52661548
+O        1.53028525       1.24501806       0.12351403        1      -0.47264768
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-2.6981866929 EX=-2.6775267893 REP=4.1012319986 EXREP=1.4237052093 POL=-0.4571666514 DISP=-1.3007192919 CORR=-1.7149653457 CORR-DISP=-0.4142460538 Total=-3.4466134807 charge="0 0" scan_type=dissociation scan_point=16 dissociation_point=16 dissociation_distance_angstrom=2.793103 pred_charge_A=1.3877787807814457e-17 pred_charge_B=0.0 pred_elst_qq_kcal_mol=-1.8089613955887127 pred_elst_qmu_kcal_mol=-0.16290572548835872 pred_elst_qQ_kcal_mol=-0.12496721010173527 pred_elst_mumu_kcal_mol=0.012439548795484975 pred_elst_muQ_kcal_mol=-0.008757848887832546 pred_elst_QQ_kcal_mol=-0.005530544297656836 pred_elst_charge_order_kcal_mol=-1.8089613955887127 pred_elst_dipole_order_kcal_mol=-0.15046617669287374 pred_elst_quadrupole_order_kcal_mol=-0.13925560328722467 pred_elst_total_kcal_mol=-2.098683175568811 pred_POL_todmace=-0.5673377712567648 pred_POL_todmace_std=0.01646811090893197 pred_EXREP_todmace=1.425655722618103 pred_EXREP_todmace_std=0.02163771638248977 pred_deta_pred_elst_todmace=-0.47325225671132404 pred_deta_pred_elst_todmace_std=0.018299991724675484 pred_CORR_minus_DISP_todmace=-0.35451454917589825 pred_CORR_minus_DISP_todmace_std=0.02830392305892511 pred_total=-3.368851321994695 pred_total_std=0.04330578719763323 pred_total_residual_reference_minus_prediction=-0.07776215870530478 pred_ES_todmace=-2.571935432280135 pred_ES_todmace_std=0.018299991724675484 pred_CORR_todmace=-1.6552338410758982 pred_CORR_todmace_std=0.02830392305892511 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023230
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412290
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464428
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655143
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990186
+H       -2.75063422       0.86921553       0.98679753        0       0.04882862
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928607
+H        2.60838802      -1.57665324      -0.59611812        1       0.17236349
+H        2.02490444      -1.66953133       1.04931834        1       0.17284663
+H        0.89331456      -1.18896385      -0.25445271        1       0.18510101
+H        3.35341868       0.45483342       0.70320735        1       0.00085854
+C        1.91453371      -1.11776017       0.11241449        1      -0.58513750
+C        2.31765635       0.30642974       0.33646028        1       0.52661545
+O        1.60988514       1.26481977       0.15003531        1      -0.47264761
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-2.3916151122 EX=-2.1160755216 REP=3.2226179974 EXREP=1.1065424758 POL=-0.3962328637 DISP=-1.1936724031 CORR=-1.505114852 CORR-DISP=-0.3114424489 Total=-3.1864203522 charge="0 0" scan_type=dissociation scan_point=17 dissociation_point=17 dissociation_distance_angstrom=2.87931 pred_charge_A=-2.7755575615628914e-17 pred_charge_B=0.0 pred_elst_qq_kcal_mol=-1.6680278255202543 pred_elst_qmu_kcal_mol=-0.14493733678856252 pred_elst_qQ_kcal_mol=-0.10827494185775721 pred_elst_mumu_kcal_mol=0.012344882172345398 pred_elst_muQ_kcal_mol=-0.007005835567962532 pred_elst_QQ_kcal_mol=-0.0052254366955164335 pred_elst_charge_order_kcal_mol=-1.6680278255202543 pred_elst_dipole_order_kcal_mol=-0.13259245461621713 pred_elst_quadrupole_order_kcal_mol=-0.12050621412123617 pred_elst_total_kcal_mol=-1.9211264942577075 pred_POL_todmace=-0.48209551970163983 pred_POL_todmace_std=0.01602453995897581 pred_EXREP_todmace=1.09467609723409 pred_EXREP_todmace_std=0.01806094626512319 pred_deta_pred_elst_todmace=-0.3514270782470703 pred_deta_pred_elst_todmace_std=0.017201416993439477 pred_CORR_minus_DISP_todmace=-0.25613705317179364 pred_CORR_minus_DISP_todmace_std=0.02520348056597092 pred_total=-3.1097824512441212 pred_total_std=0.038911281655966336 pred_total_residual_reference_minus_prediction=-0.07663790095587864 pred_ES_todmace=-2.272553572504778 pred_ES_todmace_std=0.017201416993439477 pred_CORR_todmace=-1.4498094562717936 pred_CORR_todmace_std=0.02520348056597092 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023228
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412290
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464428
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655149
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990184
+H       -2.75063422       0.86921553       0.98679753        0       0.04882862
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928613
+H        2.68798791      -1.55685154      -0.56959685        1       0.17236345
+H        2.10450433      -1.64972963       1.07583961        1       0.17284669
+H        0.97291445      -1.16916214      -0.22793144        1       0.18510104
+H        3.43301858       0.47463513       0.72972862        1       0.00085848
+C        1.99413361      -1.09795847       0.13893576        1      -0.58513749
+C        2.39725625       0.32623145       0.36298155        1       0.52661546
+O        1.68948504       1.28462147       0.17655658        1      -0.47264764
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-2.1303400987 EX=-1.6702687101 REP=2.511599221 EXREP=0.8413305109 POL=-0.3274705283 DISP=-1.093345885 CORR=-1.3185229101 CORR-DISP=-0.2251770251 Total=-2.9350030262 charge="0 0" scan_type=dissociation scan_point=18 dissociation_point=18 dissociation_distance_angstrom=2.965517 pred_charge_A=2.7755575615628914e-17 pred_charge_B=-5.551115123125783e-17 pred_elst_qq_kcal_mol=-1.5402371793804583 pred_elst_qmu_kcal_mol=-0.12869479083855961 pred_elst_qQ_kcal_mol=-0.09412152960626637 pred_elst_mumu_kcal_mol=0.012221914824679724 pred_elst_muQ_kcal_mol=-0.005585966871846795 pred_elst_QQ_kcal_mol=-0.00493351903012529 pred_elst_charge_order_kcal_mol=-1.5402371793804583 pred_elst_dipole_order_kcal_mol=-0.11647287601387989 pred_elst_quadrupole_order_kcal_mol=-0.10464101550823846 pred_elst_total_kcal_mol=-1.7613510709025766 pred_POL_todmace=-0.41437414288520813 pred_POL_todmace_std=0.01526294081708927 pred_EXREP_todmace=0.8409508864084879 pred_EXREP_todmace_std=0.01554954021479899 pred_deta_pred_elst_todmace=-0.2557503879070282 pred_deta_pred_elst_todmace_std=0.01623735053674785 pred_CORR_minus_DISP_todmace=-0.1754851539929708 pred_CORR_minus_DISP_todmace_std=0.022049273841987533 pred_total=-2.859355754279296 pred_total_std=0.03499382220749545 pred_total_residual_reference_minus_prediction=-0.0756472719207042 pred_ES_todmace=-2.017101458809605 pred_ES_todmace_std=0.01623735053674785 pred_CORR_todmace=-1.2688310389929707 pred_CORR_todmace_std=0.022049273841987533 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023230
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412282
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464432
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655142
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990183
+H       -2.75063422       0.86921553       0.98679753        0       0.04882863
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928611
+H        2.76758781      -1.53704983      -0.54307558        1       0.17236347
+H        2.18410423      -1.62992793       1.10236088        1       0.17284664
+H        1.05251435      -1.14936044      -0.20141017        1       0.18510104
+H        3.51261848       0.49443683       0.75624989        1       0.00085862
+C        2.07373350      -1.07815676       0.16545703        1      -0.58513748
+C        2.47685614       0.34603315       0.38950283        1       0.52661543
+O        1.76908494       1.30442318       0.20307785        1      -0.47264771
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-1.9065029932 EX=-1.3167191661 REP=1.9602377524 EXREP=0.6435185863 POL=-0.2805834274 DISP=-0.9996703297 CORR=-1.1530467236 CORR-DISP=-0.1533763939 Total=-2.6966145579 charge="0 0" scan_type=dissociation scan_point=19 dissociation_point=19 dissociation_distance_angstrom=3.051724 pred_charge_A=4.163336342344337e-17 pred_charge_B=5.551115123125783e-17 pred_elst_qq_kcal_mol=-1.424254826811498 pred_elst_qmu_kcal_mol=-0.1140697388475655 pred_elst_qQ_kcal_mol=-0.08209230147932334 pred_elst_mumu_kcal_mol=0.01206789459717604 pred_elst_muQ_kcal_mol=-0.004439002100916144 pred_elst_QQ_kcal_mol=-0.004653863799270394 pred_elst_charge_order_kcal_mol=-1.424254826811498 pred_elst_dipole_order_kcal_mol=-0.10200184425038945 pred_elst_quadrupole_order_kcal_mol=-0.09118516737950988 pred_elst_total_kcal_mol=-1.6174418384413973 pred_POL_todmace=-0.3605504135290782 pred_POL_todmace_std=0.014185833143910401 pred_EXREP_todmace=0.6469249725341797 pred_EXREP_todmace_std=0.013582888091441737 pred_deta_pred_elst_todmace=-0.18089459339777628 pred_deta_pred_elst_todmace_std=0.015548196287177553 pred_CORR_minus_DISP_todmace=-0.10983620584011078 pred_CORR_minus_DISP_todmace_std=0.019270778746905328 pred_total=-2.6214684083741826 pred_total_std=0.03160446221957078 pred_total_residual_reference_minus_prediction=-0.07514614952581722 pred_ES_todmace=-1.7983364318391737 pred_ES_todmace_std=0.015548196287177553 pred_CORR_todmace=-1.1095065355401108 pred_CORR_todmace_std=0.019270778746905328 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023231
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412283
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464429
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655140
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990190
+H       -2.75063422       0.86921553       0.98679753        0       0.04882863
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928606
+H        2.84718771      -1.51724813      -0.51655431        1       0.17236351
+H        2.26370413      -1.61012622       1.12888215        1       0.17284660
+H        1.13211425      -1.12955873      -0.17488889        1       0.18510106
+H        3.59221837       0.51423854       0.78277116        1       0.00085862
+C        2.15333340      -1.05835506       0.19197830        1      -0.58513749
+C        2.55645604       0.36583486       0.41602410        1       0.52661538
+O        1.84868484       1.32422488       0.22959912        1      -0.47264767
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-1.7137643507 EX=-1.0366590547 REP=1.5245487879 EXREP=0.4878897332 POL=-0.2408817174 DISP=-0.912530936 CORR=-1.0072214398 CORR-DISP=-0.0946905038 Total=-2.4739777747 charge="0 0" scan_type=dissociation scan_point=20 dissociation_point=20 dissociation_distance_angstrom=3.137931 pred_charge_A=2.7755575615628914e-17 pred_charge_B=5.551115123125783e-17 pred_elst_qq_kcal_mol=-1.3188849936495768 pred_elst_qmu_kcal_mol=-0.10094487362204656 pred_elst_qQ_kcal_mol=-0.07184305808553537 pred_elst_mumu_kcal_mol=0.011882566259233198 pred_elst_muQ_kcal_mol=-0.003515598646256837 pred_elst_QQ_kcal_mol=-0.004386012417454407 pred_elst_charge_order_kcal_mol=-1.3188849936495768 pred_elst_dipole_order_kcal_mol=-0.08906230736281336 pred_elst_quadrupole_order_kcal_mol=-0.07974466914924662 pred_elst_total_kcal_mol=-1.487691970161637 pred_POL_todmace=-0.31782211860020954 pred_POL_todmace_std=0.012897659576882008 pred_EXREP_todmace=0.49881380796432495 pred_EXREP_todmace_std=0.011829513862331144 pred_deta_pred_elst_todmace=-0.12251630177100499 pred_deta_pred_elst_todmace_std=0.015298468503623574 pred_CORR_minus_DISP_todmace=-0.05666066954533259 pred_CORR_minus_DISP_todmace_std=0.017277643817771957 pred_total=-2.398408188113859 pred_total_std=0.02896285785675124 pred_total_residual_reference_minus_prediction=-0.07556958658614077 pred_ES_todmace=-1.6102082719326418 pred_ES_todmace_std=0.015298468503623574 pred_CORR_todmace=-0.9691916055453326 pred_CORR_todmace_std=0.017277643817771957 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023227
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412286
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464428
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655140
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990185
+H       -2.75063422       0.86921553       0.98679753        0       0.04882861
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928606
+H        2.92678761      -1.49744642      -0.49003304        1       0.17236352
+H        2.34330403      -1.59032452       1.15540343        1       0.17284661
+H        1.21171414      -1.10975703      -0.14836762        1       0.18510107
+H        3.67181827       0.53404024       0.80929244        1       0.00085858
+C        2.23293330      -1.03855335       0.21849957        1      -0.58513753
+C        2.63605594       0.38563656       0.44254537        1       0.52661542
+O        1.92828473       1.34402659       0.25612040        1      -0.47264767
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-1.5469734103 EX=-0.8150716996 REP=1.1981080815 EXREP=0.3830363819 POL=-0.2243698053 DISP=-0.8317703544 CORR=-0.8787953071 CORR-DISP=-0.0470249527 Total=-2.2671021407 charge="0 0" scan_type=dissociation scan_point=21 dissociation_point=21 dissociation_distance_angstrom=3.224138 pred_charge_A=-2.7755575615628914e-17 pred_charge_B=-1.1102230246251565e-16 pred_elst_qq_kcal_mol=-1.2230558116917165 pred_elst_qmu_kcal_mol=-0.08920063556489546 pred_elst_qQ_kcal_mol=-0.06308774701819755 pred_elst_mumu_kcal_mol=0.011667446133731772 pred_elst_muQ_kcal_mol=-0.002774767918729197 pred_elst_QQ_kcal_mol=-0.004129770430335108 pred_elst_charge_order_kcal_mol=-1.2230558116917165 pred_elst_dipole_order_kcal_mol=-0.07753318943116369 pred_elst_quadrupole_order_kcal_mol=-0.06999228536726186 pred_elst_total_kcal_mol=-1.370581286490142 pred_POL_todmace=-0.28393534819285077 pred_POL_todmace_std=0.011515488569305685 pred_EXREP_todmace=0.3858283956845601 pred_EXREP_todmace_std=0.010141909157740334 pred_deta_pred_elst_todmace=-0.07694962869087855 pred_deta_pred_elst_todmace_std=0.015433972052892085 pred_CORR_minus_DISP_todmace=-0.013754909237225851 pred_CORR_minus_DISP_todmace_std=0.016293169454218267 pred_total=-2.191163131326537 pred_total_std=0.027187123101700045 pred_total_residual_reference_minus_prediction=-0.07593900937346287 pred_ES_todmace=-1.4475309151810207 pred_ES_todmace_std=0.015433972052892085 pred_CORR_todmace=-0.8455252636372259 pred_CORR_todmace_std=0.016293169454218267 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023231
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412283
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464427
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655138
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990188
+H       -2.75063422       0.86921553       0.98679753        0       0.04882862
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928608
+H        3.00638750      -1.47764472      -0.46351176        1       0.17236341
+H        2.42290392      -1.57052281       1.18192470        1       0.17284661
+H        1.29131404      -1.08995532      -0.12184635        1       0.18510107
+H        3.75141817       0.55384194       0.83581371        1       0.00085856
+C        2.31253320      -1.01875165       0.24502085        1      -0.58513744
+C        2.71565584       0.40543827       0.46906664        1       0.52661546
+O        2.00788463       1.36382829       0.28264167        1      -0.47264767
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-1.4019466902 EX=-0.6399668557 REP=0.9291163217 EXREP=0.289149466 POL=-0.1973352751 DISP=-0.7571905203 CORR=-0.7648720752 CORR-DISP=-0.0076815549 Total=-2.0750045745 charge="0 0" scan_type=dissociation scan_point=22 dissociation_point=22 dissociation_distance_angstrom=3.310345 pred_charge_A=1.3877787807814457e-17 pred_charge_B=5.551115123125783e-17 pred_elst_qq_kcal_mol=-1.135808557362782 pred_elst_qmu_kcal_mol=-0.07871788070826227 pred_elst_qQ_kcal_mol=-0.055588908771224854 pred_elst_mumu_kcal_mol=0.011425142818421016 pred_elst_muQ_kcal_mol=-0.002182616143148134 pred_elst_QQ_kcal_mol=-0.0038850816975121937 pred_elst_charge_order_kcal_mol=-1.135808557362782 pred_elst_dipole_order_kcal_mol=-0.06729273788984126 pred_elst_quadrupole_order_kcal_mol=-0.06165660661188518 pred_elst_total_kcal_mol=-1.2647579018645085 pred_POL_todmace=-0.25707322855790454 pred_POL_todmace_std=0.010144818708517231 pred_EXREP_todmace=0.2995913525422414 pred_EXREP_todmace_std=0.008489413074674072 pred_deta_pred_elst_todmace=-0.041249548395474754 pred_deta_pred_elst_todmace_std=0.01583206148658405 pred_CORR_minus_DISP_todmace=0.02064448967576027 pred_CORR_minus_DISP_todmace_std=0.016234671059433936 pred_total=-2.000035356899886 pred_total_std=0.02625273692977797 pred_total_residual_reference_minus_prediction=-0.07496921760011377 pred_ES_todmace=-1.3060074502599832 pred_ES_todmace_std=0.01583206148658405 pred_CORR_todmace=-0.7365460306242397 pred_CORR_todmace_std=0.016234671059433936 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023229
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412281
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464429
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655133
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990185
+H       -2.75063422       0.86921553       0.98679753        0       0.04882861
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928606
+H        3.08598740      -1.45784301      -0.43699049        1       0.17236347
+H        2.50250382      -1.55072111       1.20844597        1       0.17284657
+H        1.37091394      -1.07015362      -0.09532508        1       0.18510105
+H        3.83101807       0.57364365       0.86233498        1       0.00085856
+C        2.39213309      -0.99894994       0.27154212        1      -0.58513748
+C        2.79525573       0.42523997       0.49558791        1       0.52661542
+O        2.08748453       1.38363000       0.30916294        1      -0.47264758
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-1.2752481542 EX=-0.5017615093 REP=0.725624102 EXREP=0.2238625927 POL=-0.1830036739 DISP=-0.6885550831 CORR=-0.665738401 CORR-DISP=0.0228166821 Total=-1.9001276364 charge="0 0" scan_type=dissociation scan_point=23 dissociation_point=23 dissociation_distance_angstrom=3.396552 pred_charge_A=1.3877787807814457e-17 pred_charge_B=0.0 pred_elst_qq_kcal_mol=-1.0562846044561809 pred_elst_qmu_kcal_mol=-0.0693805868758799 pred_elst_qQ_kcal_mol=-0.04914839764693625 pred_elst_mumu_kcal_mol=0.011158961610378474 pred_elst_muQ_kcal_mol=-0.0017111590267603024 pred_elst_QQ_kcal_mol=-0.0036519084517418537 pred_elst_charge_order_kcal_mol=-1.0562846044561809 pred_elst_dipole_order_kcal_mol=-0.05822162526550143 pred_elst_quadrupole_order_kcal_mol=-0.054511465125438405 pred_elst_total_kcal_mol=-1.1690176948471207 pred_POL_todmace=-0.23577022552490234 pred_POL_todmace_std=0.00889659748564994 pred_EXREP_todmace=0.23366573452949524 pred_EXREP_todmace_std=0.006895911090838224 pred_deta_pred_elst_todmace=-0.013323099973301092 pred_deta_pred_elst_todmace_std=0.016468618322352226 pred_CORR_minus_DISP_todmace=0.0478352519373099 pred_CORR_minus_DISP_todmace_std=0.016706740540885574 pred_total=-1.825165116978519 pred_total_std=0.026019869437454976 pred_total_residual_reference_minus_prediction=-0.07496251942148091 pred_ES_todmace=-1.1823407948204219 pred_ES_todmace_std=0.016468618322352226 pred_CORR_todmace=-0.6407198311626902 pred_CORR_todmace_std=0.016706740540885574 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023235
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412285
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464427
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655147
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990188
+H       -2.75063422       0.86921553       0.98679753        0       0.04882866
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928616
+H        3.16558730      -1.43804131      -0.41046922        1       0.17236355
+H        2.58210372      -1.53091940       1.23496724        1       0.17284661
+H        1.45051384      -1.05035191      -0.06880381        1       0.18510095
+H        3.91061796       0.59344535       0.88885625        1       0.00085856
+C        2.47173299      -0.97914824       0.29806339        1      -0.58513749
+C        2.87485563       0.44504168       0.52210919        1       0.52661551
+O        2.16708442       1.40343170       0.33568421        1      -0.47264768
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-1.164063579 EX=-0.3928462705 REP=0.5636877515 EXREP=0.170841481 POL=-0.1681356544 DISP=-0.625593544 CORR=-0.5784033133 CORR-DISP=0.0471902307 Total=-1.7397610657 charge="0 0" scan_type=dissociation scan_point=24 dissociation_point=24 dissociation_distance_angstrom=3.482759 pred_charge_A=-1.3877787807814457e-17 pred_charge_B=5.551115123125783e-17 pred_elst_qq_kcal_mol=-0.9837147694949021 pred_elst_qmu_kcal_mol=-0.061078628119109475 pred_elst_qQ_kcal_mol=-0.043601446528668215 pred_elst_mumu_kcal_mol=0.010872563795274104 pred_elst_muQ_kcal_mol=-0.0013374135795354162 pred_elst_QQ_kcal_mol=-0.003430212190793387 pred_elst_charge_order_kcal_mol=-0.9837147694949021 pred_elst_dipole_order_kcal_mol=-0.05020606432383537 pred_elst_quadrupole_order_kcal_mol=-0.04836907229899702 pred_elst_total_kcal_mol=-1.0822899061177347 pred_POL_todmace=-0.21878346800804138 pred_POL_todmace_std=0.007894063518971983 pred_EXREP_todmace=0.1831518510977427 pred_EXREP_todmace_std=0.005398737810826186 pred_deta_pred_elst_todmace=0.008166188995043436 pred_deta_pred_elst_todmace_std=0.017375808337825156 pred_CORR_minus_DISP_todmace=0.06874477863311768 pred_CORR_minus_DISP_todmace_std=0.017131908645296227 pred_total=-1.6666040993998723 pred_total_std=0.026208464625292693 pred_total_residual_reference_minus_prediction=-0.07315696630012769 pred_ES_todmace=-1.0741237171226912 pred_ES_todmace_std=0.017375808337825156 pred_CORR_todmace=-0.5568487653668823 pred_CORR_todmace_std=0.017131908645296227 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023229
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412289
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464425
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655142
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990188
+H       -2.75063422       0.86921553       0.98679753        0       0.04882861
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928608
+H        3.24518720      -1.41823960      -0.38394795        1       0.17236353
+H        2.66170361      -1.51111770       1.26148851        1       0.17284665
+H        1.53011373      -1.03055021      -0.04228253        1       0.18510103
+H        3.99021786       0.61324706       0.91537752        1       0.00085863
+C        2.55133289      -0.95934653       0.32458466        1      -0.58513748
+C        2.95445553       0.46484338       0.54863046        1       0.52661530
+O        2.24668432       1.42323341       0.36220548        1      -0.47264765
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-1.0660722186 EX=-0.3071200685 REP=0.4417511184 EXREP=0.1346310499 POL=-0.1602860229 DISP=-0.5680072377 CORR=-0.5023680033 CORR-DISP=0.0656392344 Total=-1.5940951949 charge="0 0" scan_type=dissociation scan_point=25 dissociation_point=25 dissociation_distance_angstrom=3.568966 pred_charge_A=1.3877787807814457e-17 pred_charge_B=-5.551115123125783e-17 pred_elst_qq_kcal_mol=-0.9174080670838304 pred_elst_qmu_kcal_mol=-0.05370867969759354 pred_elst_qQ_kcal_mol=-0.03881023870168552 pred_elst_mumu_kcal_mol=0.010569663414526611 pred_elst_muQ_kcal_mol=-0.0010425530871877612 pred_elst_QQ_kcal_mol=-0.0032199012506561237 pred_elst_charge_order_kcal_mol=-0.9174080670838304 pred_elst_dipole_order_kcal_mol=-0.04313901628306693 pred_elst_quadrupole_order_kcal_mol=-0.0430726930395294 pred_elst_total_kcal_mol=-1.0036197764064267 pred_POL_todmace=-0.20496655503908792 pred_POL_todmace_std=0.007190218619350214 pred_EXREP_todmace=0.14434485137462616 pred_EXREP_todmace_std=0.00402779468641903 pred_deta_pred_elst_todmace=0.024164116630951565 pred_deta_pred_elst_todmace_std=0.018528067652641343 pred_CORR_minus_DISP_todmace=0.08410294850667317 pred_CORR_minus_DISP_todmace_std=0.016963254571201698 pred_total=-1.5239816526332637 pred_total_std=0.026437921068386706 pred_total_residual_reference_minus_prediction=-0.07011354226673627 pred_ES_todmace=-0.9794556597754752 pred_ES_todmace_std=0.018528067652641343 pred_CORR_todmace=-0.4839042891933268 pred_CORR_todmace_std=0.016963254571201698 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023234
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412284
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464432
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655141
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990188
+H       -2.75063422       0.86921553       0.98679753        0       0.04882862
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928609
+H        3.32478709      -1.39843790      -0.35742668        1       0.17236343
+H        2.74130351      -1.49131599       1.28800979        1       0.17284659
+H        1.60971363      -1.01074850      -0.01576126        1       0.18510096
+H        4.06981776       0.63304876       0.94189879        1       0.00085879
+C        2.63093279      -0.93954483       0.35110593        1      -0.58513757
+C        3.03405542       0.48464509       0.57515173        1       0.52661542
+O        2.32628422       1.44303511       0.38872675        1      -0.47264763
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-0.9793467524 EX=-0.239748252 REP=0.3232643187 EXREP=0.0835160667 POL=-0.1300040249 DISP=-0.5154766943 CORR=-0.436025132 CORR-DISP=0.0794515623 Total=-1.4618598426 charge="0 0" scan_type=dissociation scan_point=26 dissociation_point=26 dissociation_distance_angstrom=3.655172 pred_charge_A=-4.163336342344337e-17 pred_charge_B=-5.551115123125783e-17 pred_elst_qq_kcal_mol=-0.8567512836445976 pred_elst_qmu_kcal_mol=-0.04717409335314692 pred_elst_qQ_kcal_mol=-0.03465984447374217 pred_elst_mumu_kcal_mol=0.010253976480900184 pred_elst_muQ_kcal_mol=-0.0008111142338366161 pred_elst_QQ_kcal_mol=-0.0030208275611694284 pred_elst_charge_order_kcal_mol=-0.8567512836445976 pred_elst_dipole_order_kcal_mol=-0.036920116872246736 pred_elst_quadrupole_order_kcal_mol=-0.03849178626874822 pred_elst_total_kcal_mol=-0.9321631867855926 pred_POL_todmace=-0.19325114786624908 pred_POL_todmace_std=0.006651885230235293 pred_EXREP_todmace=0.11445349703232448 pred_EXREP_todmace_std=0.0028014345185529295 pred_deta_pred_elst_todmace=0.03559396540125211 pred_deta_pred_elst_todmace_std=0.01981078773608501 pred_CORR_minus_DISP_todmace=0.09460003922382991 pred_CORR_minus_DISP_todmace_std=0.01587355087580902 pred_total=-1.3962435272944353 pred_total_std=0.02639190293648936 pred_total_residual_reference_minus_prediction=-0.06561631530556467 pred_ES_todmace=-0.8965692213843405 pred_ES_todmace_std=0.01981078773608501 pred_CORR_todmace=-0.42087665507617006 pred_CORR_todmace_std=0.01587355087580902 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023226
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412288
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464424
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655144
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990187
+H       -2.75063422       0.86921553       0.98679753        0       0.04882863
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928607
+H        3.40438699      -1.37863619      -0.33090540        1       0.17236344
+H        2.82090341      -1.47151429       1.31453106        1       0.17284665
+H        1.68931353      -0.99094680       0.01076001        1       0.18510109
+H        4.14941765       0.65285047       0.96842007        1       0.00085853
+C        2.71053268      -0.91974312       0.37762721        1      -0.58513740
+C        3.11365532       0.50444679       0.60167300        1       0.52661525
+O        2.40588412       1.46283681       0.41524803        1      -0.47264755
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-0.9022814271 EX=-0.1868744361 REP=0.2552829763 EXREP=0.0684085402 POL=-0.1299704152 DISP=-0.4676695791 CORR=-0.3783415938 CORR-DISP=0.0893279853 Total=-1.342184896 charge="0 0" scan_type=dissociation scan_point=27 dissociation_point=27 dissociation_distance_angstrom=3.741379 pred_charge_A=4.163336342344337e-17 pred_charge_B=0.0 pred_elst_qq_kcal_mol=-0.8011891853170157 pred_elst_qmu_kcal_mol=-0.04138681104599628 pred_elst_qQ_kcal_mol=-0.031053864236762877 pred_elst_mumu_kcal_mol=0.009928966329338543 pred_elst_muQ_kcal_mol=-0.0006305596259192652 pred_elst_QQ_kcal_mol=-0.0028327667109846084 pred_elst_charge_order_kcal_mol=-0.8011891853170157 pred_elst_dipole_order_kcal_mol=-0.03145784471665773 pred_elst_quadrupole_order_kcal_mol=-0.034517190573666756 pred_elst_total_kcal_mol=-0.8671642206073401 pred_POL_todmace=-0.18277917802333832 pred_POL_todmace_std=0.006042294012379368 pred_EXREP_todmace=0.09137418617804845 pred_EXREP_todmace_std=0.0017254366703098217 pred_deta_pred_elst_todmace=0.043483772625525795 pred_deta_pred_elst_todmace_std=0.021071910254911928 pred_CORR_minus_DISP_todmace=0.10097011178731918 pred_CORR_minus_DISP_todmace_std=0.013834967286720136 pred_total=-1.281784907139785 pred_total_std=0.025979187251547423 pred_total_residual_reference_minus_prediction=-0.060399988860214915 pred_ES_todmace=-0.8236804479818143 pred_ES_todmace_std=0.021071910254911928 pred_CORR_todmace=-0.3666994673126808 pred_CORR_todmace_std=0.013834967286720136 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023232
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412287
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464429
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655141
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990186
+H       -2.75063422       0.86921553       0.98679753        0       0.04882862
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928609
+H        3.48398689      -1.35883449      -0.30438413        1       0.17236347
+H        2.90050331      -1.45171258       1.34105233        1       0.17284663
+H        1.76891343      -0.97114509       0.03728128        1       0.18510109
+H        4.22901755       0.67265217       0.99494134        1       0.00085847
+C        2.79013258      -0.89994142       0.40414848        1      -0.58513748
+C        3.19325522       0.52424850       0.62819427        1       0.52661546
+O        2.48548401       1.48263852       0.44176930        1      -0.47264764
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-0.8335427489 EX=-0.1454407818 REP=0.2002656059 EXREP=0.0548248241 POL=-0.1270005699 DISP=-0.4242484154 CORR=-0.3283033557 CORR-DISP=0.0959450597 Total=-1.2340218504 charge="0 0" scan_type=dissociation scan_point=28 dissociation_point=28 dissociation_distance_angstrom=3.827586 pred_charge_A=0.0 pred_charge_B=0.0 pred_elst_qq_kcal_mol=-0.7502282768844183 pred_elst_qmu_kcal_mol=-0.036265873928712146 pred_elst_qQ_kcal_mol=-0.02791160687857169 pred_elst_mumu_kcal_mol=0.009597836358068983 pred_elst_muQ_kcal_mol=-0.0004906456174608247 pred_elst_QQ_kcal_mol=-0.002655451966996135 pred_elst_charge_order_kcal_mol=-0.7502282768844183 pred_elst_dipole_order_kcal_mol=-0.026668037570643163 pred_elst_quadrupole_order_kcal_mol=-0.03105770446302865 pred_elst_total_kcal_mol=-0.8079540189180902 pred_POL_todmace=-0.17310929795106253 pred_POL_todmace_std=0.005335552252302706 pred_EXREP_todmace=0.07351855436960857 pred_EXREP_todmace_std=0.0007981966325995507 pred_deta_pred_elst_todmace=0.04886318619052569 pred_deta_pred_elst_todmace_std=0.022189865476990773 pred_CORR_minus_DISP_todmace=0.103984534740448 pred_CORR_minus_DISP_todmace_std=0.011079136426396557 pred_total=-1.1789454569685704 pred_total_std=0.02538193510241092 pred_total_residual_reference_minus_prediction=-0.05507639343142956 pred_ES_todmace=-0.7590908327275645 pred_ES_todmace_std=0.022189865476990773 pred_CORR_todmace=-0.320263880659552 pred_CORR_todmace_std=0.011079136426396557 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023233
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412281
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464429
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655138
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990188
+H       -2.75063422       0.86921553       0.98679753        0       0.04882865
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928608
+H        3.56358679      -1.33903279      -0.27786286        1       0.17236341
+H        2.98010320      -1.43191088       1.36757360        1       0.17284661
+H        1.84851332      -0.95134339       0.06380255        1       0.18510106
+H        4.30861745       0.69245388       1.02146261        1       0.00085856
+C        2.86973248      -0.88013972       0.43066975        1      -0.58513745
+C        3.27285512       0.54405020       0.65471554        1       0.52661545
+O        2.56508391       1.50244022       0.46829057        1      -0.47264764
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-0.7720085499 EX=-0.1130241353 REP=0.1449601296 EXREP=0.0319359943 POL=-0.1113939876 DISP=-0.3848775029 CORR=-0.2852553352 CORR-DISP=0.0996221677 Total=-1.1367218784 charge="0 0" scan_type=dissociation scan_point=29 dissociation_point=29 dissociation_distance_angstrom=3.913793 pred_charge_A=0.0 pred_charge_B=0.0 pred_elst_qq_kcal_mol=-0.7034267914023221 pred_elst_qmu_kcal_mol=-0.03173769579249884 pred_elst_qQ_kcal_mol=-0.025165271819617346 pred_elst_mumu_kcal_mol=0.009263478082059419 pred_elst_muQ_kcal_mol=-0.00038309263203670436 pred_elst_QQ_kcal_mol=-0.002488551651922006 pred_elst_charge_order_kcal_mol=-0.7034267914023221 pred_elst_dipole_order_kcal_mol=-0.02247421771043942 pred_elst_quadrupole_order_kcal_mol=-0.028036916103576056 pred_elst_total_kcal_mol=-0.7539379252163376 pred_POL_todmace=-0.16434888044993082 pred_POL_todmace_std=0.004922077551283309 pred_EXREP_todmace=0.059682617584864296 pred_EXREP_todmace_std=0.00012287123002943762 pred_deta_pred_elst_todmace=0.05260977645715078 pred_deta_pred_elst_todmace_std=0.023106620401931052 pred_CORR_minus_DISP_todmace=0.1044029767314593 pred_CORR_minus_DISP_todmace_std=0.007989300640600985 pred_total=-1.086468937792794 pred_total_std=0.024939662705916046 pred_total_residual_reference_minus_prediction=-0.050252940607205865 pred_ES_todmace=-0.7013281487591868 pred_ES_todmace_std=0.023106620401931052 pred_CORR_todmace=-0.2804745261685407 pred_CORR_todmace_std=0.007989300640600985 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023230
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412289
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464430
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655148
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990186
+H       -2.75063422       0.86921553       0.98679753        0       0.04882862
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928611
+H        3.64318668      -1.31923108      -0.25134159        1       0.17236359
+H        3.05970310      -1.41210917       1.39409487        1       0.17284666
+H        1.92811322      -0.93154169       0.09032382        1       0.18510100
+H        4.38821735       0.71225558       1.04798388        1       0.00085839
+C        2.94933237      -0.86033801       0.45719102        1      -0.58513752
+C        3.35245501       0.56385191       0.68123682        1       0.52661545
+O        2.64468381       1.52224193       0.49481184        1      -0.47264757
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-0.7167395958 EX=-0.0876958759 REP=0.1227115589 EXREP=0.035015683 POL=-0.1189375885 DISP=-0.3492286959 CORR=-0.2475246923 CORR-DISP=0.1017040036 Total=-1.0481861935 charge="0 0" scan_type=dissociation scan_point=30 dissociation_point=30 dissociation_distance_angstrom=4.0 pred_charge_A=2.7755575615628914e-17 pred_charge_B=5.551115123125783e-17 pred_elst_qq_kcal_mol=-0.6603872576402425 pred_elst_qmu_kcal_mol=-0.027736159425039052 pred_elst_qQ_kcal_mol=-0.02275769492346886 pred_elst_mumu_kcal_mol=0.008928447279471088 pred_elst_muQ_kcal_mol=-0.00030115952912618927 pred_elst_QQ_kcal_mol=-0.002331690202899665 pred_elst_charge_order_kcal_mol=-0.6603872576402425 pred_elst_dipole_order_kcal_mol=-0.018807712145567965 pred_elst_quadrupole_order_kcal_mol=-0.025390544655494715 pred_elst_total_kcal_mol=-0.7045855144413052 pred_POL_todmace=-0.15703924496968588 pred_POL_todmace_std=0.005168758392656524 pred_EXREP_todmace=0.048949828992287316 pred_EXREP_todmace_std=0.0006936584083662481 pred_deta_pred_elst_todmace=0.05536454791824023 pred_deta_pred_elst_todmace_std=0.02382078139027953 pred_CORR_minus_DISP_todmace=0.10291856030623119 pred_CORR_minus_DISP_todmace_std=0.004979439281050491 pred_total=-1.0036205180942324 pred_total_std=0.024888183278542263 pred_total_residual_reference_minus_prediction=-0.044565675405767724 pred_ES_todmace=-0.649220966523065 pred_ES_todmace_std=0.02382078139027953 pred_CORR_todmace=-0.2463101355937688 pred_CORR_todmace_std=0.004979439281050491 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023225
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412281
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464427
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655140
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990187
+H       -2.75063422       0.86921553       0.98679753        0       0.04882863
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928608
+H        3.72278658      -1.29942938      -0.22482032        1       0.17236346
+H        3.13930300      -1.39230747       1.42061614        1       0.17284662
+H        2.00771312      -0.91173998       0.11684510        1       0.18510098
+H        4.46781724       0.73205729       1.07450515        1       0.00085860
+C        3.02893227      -0.84053631       0.48371229        1      -0.58513744
+C        3.43205491       0.58365361       0.70775809        1       0.52661542
+O        2.72428370       1.54204363       0.52133311        1      -0.47264763
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-1.483409494 EX=-3.8715915354 REP=6.1720834083 EXREP=2.3004918729 POL=-0.2811070085 DISP=-1.3623670051 CORR=-2.2583051199 CORR-DISP=-0.8959381148 Total=-1.7223297496 charge="0 0" scan_type=rotation scan_point=1 rotation_point=1 rotation_angle_deg=-180.0 pred_charge_A=2.7755575615628914e-17 pred_charge_B=5.551115123125783e-17 pred_elst_qq_kcal_mol=-0.010816766083940806 pred_elst_qmu_kcal_mol=-0.0934021628415718 pred_elst_qQ_kcal_mol=-0.3523324481014426 pred_elst_mumu_kcal_mol=0.02637908149061145 pred_elst_muQ_kcal_mol=-0.0198145756598831 pred_elst_QQ_kcal_mol=-0.008778253841561048 pred_elst_charge_order_kcal_mol=-0.010816766083940806 pred_elst_dipole_order_kcal_mol=-0.06702308135096034 pred_elst_quadrupole_order_kcal_mol=-0.38092527760288675 pred_elst_total_kcal_mol=-0.4587651250377879 pred_POL_todmace=-0.6968725323677063 pred_POL_todmace_std=0.063598228656787 pred_EXREP_todmace=2.095482508341471 pred_EXREP_todmace_std=0.019151976604701984 pred_deta_pred_elst_todmace=-0.7331936558087667 pred_deta_pred_elst_todmace_std=0.052680317744019406 pred_CORR_minus_DISP_todmace=-0.5050288140773773 pred_CORR_minus_DISP_todmace_std=0.046901756042387 pred_total=-1.660744624050167 pred_total_std=0.09688407244546673 pred_total_residual_reference_minus_prediction=-0.061585125549832975 pred_ES_todmace=-1.1919587808465546 pred_ES_todmace_std=0.052680317744019406 pred_CORR_todmace=-1.8673958191773774 pred_CORR_todmace_std=0.046901756042387 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023230
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412286
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464428
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655139
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990184
+H       -2.75063422       0.86921553       0.98679753        0       0.04882864
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928607
+H        0.39117370       4.05151249       0.82281916        1       0.17236337
+H        0.87514581       4.11963557      -0.85577276        1       0.17284658
+H       -0.45970005       3.02550407      -0.37377429        1       0.18510106
+H        2.51648869       2.73406868       0.47984187        1       0.00085861
+C        0.49908096       3.44685604      -0.08094060        1      -0.58513737
+C        1.51477282       2.37561816       0.16773739        1       0.52661536
+O        1.31628981       1.19178339       0.05221456        1      -0.47264761
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-1.5030595154 EX=-3.9421055654 REP=6.2755121928 EXREP=2.3334066274 POL=-0.2907152541 DISP=-1.4414470224 CORR=-2.3403768001 CORR-DISP=-0.8989297777 Total=-1.8007449423 charge="0 0" scan_type=rotation scan_point=2 rotation_point=2 rotation_angle_deg=-170.0 pred_charge_A=0.0 pred_charge_B=5.551115123125783e-17 pred_elst_qq_kcal_mol=-0.05992526572816072 pred_elst_qmu_kcal_mol=-0.07568588200672924 pred_elst_qQ_kcal_mol=-0.35359064988623057 pred_elst_mumu_kcal_mol=0.02752969147831106 pred_elst_muQ_kcal_mol=-0.020689263651410307 pred_elst_QQ_kcal_mol=-0.007143763008259993 pred_elst_charge_order_kcal_mol=-0.05992526572816072 pred_elst_dipole_order_kcal_mol=-0.04815619052841818 pred_elst_quadrupole_order_kcal_mol=-0.38142367654590087 pred_elst_total_kcal_mol=-0.48950513280247976 pred_POL_todmace=-0.7082298000653585 pred_POL_todmace_std=0.05794733087273106 pred_EXREP_todmace=2.1447569529215493 pred_EXREP_todmace_std=0.02306786258262686 pred_deta_pred_elst_todmace=-0.743961493174235 pred_deta_pred_elst_todmace_std=0.04964494092311569 pred_CORR_minus_DISP_todmace=-0.5152913530667623 pred_CORR_minus_DISP_todmace_std=0.05213409117527747 pred_total=-1.7536778485872864 pred_total_std=0.09525021292016368 pred_total_residual_reference_minus_prediction=-0.04706709371271356 pred_ES_todmace=-1.2334666259767149 pred_ES_todmace_std=0.04964494092311569 pred_CORR_todmace=-1.9567383754667622 pred_CORR_todmace_std=0.05213409117527747 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023228
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412284
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464426
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655134
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990181
+H       -2.75063422       0.86921553       0.98679753        0       0.04882861
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928609
+H        0.28374952       3.83522522       1.30672548        1       0.17236344
+H        0.68901990       4.19712492      -0.35499805        1       0.17284662
+H       -0.56660553       2.96636107      -0.00875416        1       0.18510097
+H        2.45528025       2.71175233       0.68021262        1       0.00085859
+C        0.38182041       3.38932072       0.31395844        1      -0.58513750
+C        1.46000612       2.35142609       0.35017465        1       0.52661549
+O        1.31628981       1.19178339       0.05221456        1      -0.47264761
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-1.5448043281 EX=-4.0765547095 REP=6.4667119925 EXREP=2.390157283 POL=-0.294878474 DISP=-1.5433124776 CORR=-2.4561756168 CORR-DISP=-0.9128631392 Total=-1.905701136 charge="0 0" scan_type=rotation scan_point=3 rotation_point=3 rotation_angle_deg=-160.0 pred_charge_A=1.3877787807814457e-17 pred_charge_B=-5.551115123125783e-17 pred_elst_qq_kcal_mol=-0.12818422625026055 pred_elst_qmu_kcal_mol=-0.05961323979860142 pred_elst_qQ_kcal_mol=-0.35296153315355555 pred_elst_mumu_kcal_mol=0.02868933952352288 pred_elst_muQ_kcal_mol=-0.020887395007177078 pred_elst_QQ_kcal_mol=-0.006298236718137331 pred_elst_charge_order_kcal_mol=-0.12818422625026055 pred_elst_dipole_order_kcal_mol=-0.03092390027507854 pred_elst_quadrupole_order_kcal_mol=-0.38014716487886996 pred_elst_total_kcal_mol=-0.539255291404209 pred_POL_todmace=-0.7260688145955404 pred_POL_todmace_std=0.05328934863287858 pred_EXREP_todmace=2.2370590368906655 pred_EXREP_todmace_std=0.025567760302646663 pred_deta_pred_elst_todmace=-0.7646370927492777 pred_deta_pred_elst_todmace_std=0.043090958286980174 pred_CORR_minus_DISP_todmace=-0.5465504924456278 pred_CORR_minus_DISP_todmace_std=0.05512931631425184 pred_total=-1.8827651319039895 pred_total_std=0.09159441712231796 pred_total_residual_reference_minus_prediction=-0.022936004096010487 pred_ES_todmace=-1.3038923841534866 pred_ES_todmace_std=0.043090958286980174 pred_CORR_todmace=-2.089862970045628 pred_CORR_todmace_std=0.05512931631425184 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023231
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412287
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464425
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655139
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990186
+H       -2.75063422       0.86921553       0.98679753        0       0.04882862
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928610
+H        0.20881345       3.53889565       1.75288559        1       0.17236341
+H        0.52155637       4.18319976       0.15801736        1       0.17284657
+H       -0.65416779       2.84387827       0.34550166        1       0.18510106
+H        2.40418608       2.65437777       0.87640251        1       0.00085860
+C        0.28516630       3.26307723       0.69831006        1      -0.58513746
+C        1.41464070       2.29542388       0.52814581        1       0.52661553
+O        1.31628981       1.19178339       0.05221456        1      -0.47264772
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-1.6244396341 EX=-4.358130446 REP=6.89517261 EXREP=2.537042164 POL=-0.3108493086 DISP=-1.6680033724 CORR=-2.629329341 CORR-DISP=-0.9613259686 Total=-2.0275761196 charge="0 0" scan_type=rotation scan_point=4 rotation_point=4 rotation_angle_deg=-150.0 pred_charge_A=5.551115123125783e-17 pred_charge_B=-5.551115123125783e-17 pred_elst_qq_kcal_mol=-0.21271008134992445 pred_elst_qmu_kcal_mol=-0.04701189749301713 pred_elst_qQ_kcal_mol=-0.34998848190880943 pred_elst_mumu_kcal_mol=0.029556089990463292 pred_elst_muQ_kcal_mol=-0.020208464589867314 pred_elst_QQ_kcal_mol=-0.006370850947013594 pred_elst_charge_order_kcal_mol=-0.21271008134992445 pred_elst_dipole_order_kcal_mol=-0.01745580750255384 pred_elst_quadrupole_order_kcal_mol=-0.37656779744569036 pred_elst_total_kcal_mol=-0.6067336862981687 pred_POL_todmace=-0.7577759424845377 pred_POL_todmace_std=0.05176843533562861 pred_EXREP_todmace=2.4290010134379068 pred_EXREP_todmace_std=0.027343690130121445 pred_deta_pred_elst_todmace=-0.8137200276056925 pred_deta_pred_elst_todmace_std=0.03303162198186295 pred_CORR_minus_DISP_todmace=-0.61612602074941 pred_CORR_minus_DISP_todmace_std=0.053429987825520775 pred_total=-2.0333580360999024 pred_total_std=0.08586908603693912 pred_total_residual_reference_minus_prediction=0.005781916499902451 pred_ES_todmace=-1.420453713903861 pred_ES_todmace_std=0.03303162198186295 pred_CORR_todmace=-2.28412939314941 pred_CORR_todmace_std=0.053429987825520775 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023228
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412286
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464432
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655149
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990188
+H       -2.75063422       0.86921553       0.98679753        0       0.04882864
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928607
+H        0.16864241       3.17152761       2.14774314        1       0.17236341
+H        0.37784352       4.07828319       0.66768578        1       0.17284662
+H       -0.71972629       2.66177726       0.67822930        1       0.18510106
+H        2.36475863       2.56368828       1.06245042        1       0.00085850
+C        0.21205541       3.07196139       1.06043592        1      -0.58513746
+C        1.38005498       2.20931312       0.69624331        1       0.52661549
+O        1.31628981       1.19178339       0.05221456        1      -0.47264763
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-1.7721931691 EX=-4.9247878632 REP=7.8024470376 EXREP=2.8776591744 POL=-0.3564963682 DISP=-1.8119680565 CORR=-2.8759560766 CORR-DISP=-1.0639880201 Total=-2.1269864394 charge="0 0" scan_type=rotation scan_point=5 rotation_point=5 rotation_angle_deg=-140.0 pred_charge_A=-1.3877787807814457e-17 pred_charge_B=-5.551115123125783e-17 pred_elst_qq_kcal_mol=-0.310590030476876 pred_elst_qmu_kcal_mol=-0.04118945010502644 pred_elst_qQ_kcal_mol=-0.344132831989278 pred_elst_mumu_kcal_mol=0.0293435145379312 pred_elst_muQ_kcal_mol=-0.018206637526454874 pred_elst_QQ_kcal_mol=-0.007436816749622368 pred_elst_charge_order_kcal_mol=-0.310590030476876 pred_elst_dipole_order_kcal_mol=-0.01184593556709524 pred_elst_quadrupole_order_kcal_mol=-0.36977628626535525 pred_elst_total_kcal_mol=-0.6922122523093265 pred_POL_todmace=-0.8157420754432678 pred_POL_todmace_std=0.05372791214305296 pred_EXREP_todmace=2.820587635040283 pred_EXREP_todmace_std=0.029873371109679348 pred_deta_pred_elst_todmace=-0.9199205636978149 pred_deta_pred_elst_todmace_std=0.018294856582231653 pred_CORR_minus_DISP_todmace=-0.7467347979545593 pred_CORR_minus_DISP_todmace_std=0.047089628517638864 pred_total=-2.1659901108646853 pred_total_std=0.07956910038452046 pred_total_residual_reference_minus_prediction=0.03900367146468531 pred_ES_todmace=-1.6121328160071413 pred_ES_todmace_std=0.018294856582231653 pred_CORR_todmace=-2.5587028544545594 pred_CORR_todmace_std=0.047089628517638864 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023232
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412288
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464424
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655136
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990187
+H       -2.75063422       0.86921553       0.98679753        0       0.04882862
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928607
+H        0.16445696       2.74428340       2.47930059        1       0.17236348
+H        0.26224800       3.88556306       1.15852118        1       0.17284660
+H       -0.76128906       2.42559108       0.97931898        1       0.18510103
+H        2.33819590       2.44243942       1.23270336        1       0.00085857
+C        0.16470918       2.82178018       1.38933302        1      -0.58513756
+C        1.35729983       2.09571025       0.84935959        1       0.52661556
+O        1.31628981       1.19178339       0.05221456        1      -0.47264768
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-2.0377509026 EX=-5.9754104732 REP=9.5332511325 EXREP=3.5578406593 POL=-0.4445623877 DISP=-1.9669830743 CORR=-3.2056715132 CORR-DISP=-1.2386884389 Total=-2.1301441442 charge="0 0" scan_type=rotation scan_point=6 rotation_point=6 rotation_angle_deg=-130.0 pred_charge_A=4.163336342344337e-17 pred_charge_B=0.0 pred_elst_qq_kcal_mol=-0.4189390023641832 pred_elst_qmu_kcal_mol=-0.046834749545308904 pred_elst_qQ_kcal_mol=-0.3346830662634469 pred_elst_mumu_kcal_mol=0.026584199367606854 pred_elst_muQ_kcal_mol=-0.014133218542590231 pred_elst_QQ_kcal_mol=-0.009523174949189599 pred_elst_charge_order_kcal_mol=-0.4189390023641832 pred_elst_dipole_order_kcal_mol=-0.02025055017770205 pred_elst_quadrupole_order_kcal_mol=-0.35833945975522674 pred_elst_total_kcal_mol=-0.7975290122971119 pred_POL_todmace=-0.920579175154368 pred_POL_todmace_std=0.061214316366047225 pred_EXREP_todmace=3.5495439370473227 pred_EXREP_todmace_std=0.03368106816453227 pred_deta_pred_elst_todmace=-1.1236260334650676 pred_deta_pred_elst_todmace_std=0.005731035596044368 pred_CORR_minus_DISP_todmace=-0.9605696201324463 pred_CORR_minus_DISP_todmace_std=0.041611734659762666 pred_total=-2.219742978301671 pred_total_std=0.08152292997227226 pred_total_residual_reference_minus_prediction=0.08959883410167091 pred_ES_todmace=-1.9211550457621795 pred_ES_todmace_std=0.005731035596044368 pred_CORR_todmace=-2.927552694432446 pred_CORR_todmace_std=0.041611734659762666 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023234
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412284
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464436
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655144
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990187
+H       -2.75063422       0.86921553       0.98679753        0       0.04882863
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928607
+H        0.19638427       2.27014462       2.73748372        1       0.17236343
+H        0.17828211       3.61089506       1.61560977        1       0.17284658
+H       -0.77759325       2.14249613       1.23962225        1       0.18510108
+H        2.32530498       2.29431527       1.38198830        1       0.00085860
+C        0.14456621       2.52013521       1.67500798        1      -0.58513748
+C        1.34706664       1.95806703       0.98284228        1       0.52661549
+O        1.31628981       1.19178339       0.05221456        1      -0.47264771
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-2.494141489 EX=-7.7818948947 REP=12.6133920266 EXREP=4.8314971319 POL=-0.6266634069 DISP=-2.1204751731 CORR=-3.6184566026 CORR-DISP=-1.4979814295 Total=-1.9077643666 charge="0 0" scan_type=rotation scan_point=7 rotation_point=7 rotation_angle_deg=-120.0 pred_charge_A=0.0 pred_charge_B=1.1102230246251565e-16 pred_elst_qq_kcal_mol=-0.5337273816438773 pred_elst_qmu_kcal_mol=-0.06673019464686877 pred_elst_qQ_kcal_mol=-0.32098051637805985 pred_elst_mumu_kcal_mol=0.019684585672112228 pred_elst_muQ_kcal_mol=-0.007265484321074791 pred_elst_QQ_kcal_mol=-0.012593328715531699 pred_elst_charge_order_kcal_mol=-0.5337273816438773 pred_elst_dipole_order_kcal_mol=-0.04704560897475654 pred_elst_quadrupole_order_kcal_mol=-0.3408393294146663 pred_elst_total_kcal_mol=-0.9216123200333002 pred_POL_todmace=-1.11104420820872 pred_POL_todmace_std=0.0780959436469147 pred_EXREP_todmace=4.818187395731608 pred_EXREP_todmace_std=0.044925567077185674 pred_deta_pred_elst_todmace=-1.4997559785842896 pred_deta_pred_elst_todmace_std=0.035347896418055795 pred_CORR_minus_DISP_todmace=-1.2838207880655925 pred_CORR_minus_DISP_todmace_std=0.04361547829859655 pred_total=-2.118521072260294 pred_total_std=0.10615586050570046 pred_total_residual_reference_minus_prediction=0.21075670566029414 pred_ES_todmace=-2.4213682986175895 pred_ES_todmace_std=0.035347896418055795 pred_CORR_todmace=-3.4042959611655927 pred_CORR_todmace_std=0.04361547829859655 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023226
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412282
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464428
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655144
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990187
+H       -2.75063422       0.86921553       0.98679753        0       0.04882861
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928611
+H        0.26345427       1.76351772       2.91444777        1       0.17236342
+H        0.12849712       3.26262484       2.02506316        1       0.17284654
+H       -0.76814344       1.82109410       1.45122994        1       0.18510103
+H        2.32647756       2.12381653       1.50576928        1       0.00085866
+C        0.15223852       2.17619183       1.90878071        1      -0.58513739
+C        1.34966636       1.80056568       1.09263558        1       0.52661538
+O        1.31628981       1.19178339       0.05221456        1      -0.47264765
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-3.2439222732 EX=-10.7505022342 REP=17.8278312805 EXREP=7.0773290463 POL=-0.9549428908 DISP=-2.2586563649 CORR=-4.135732702 CORR-DISP=-1.8770763371 Total=-1.2572688195 charge="0 0" scan_type=rotation scan_point=8 rotation_point=8 rotation_angle_deg=-110.0 pred_charge_A=2.7755575615628914e-17 pred_charge_B=0.0 pred_elst_qq_kcal_mol=-0.6458139182241455 pred_elst_qmu_kcal_mol=-0.0920948182498941 pred_elst_qQ_kcal_mol=-0.3038418473034524 pred_elst_mumu_kcal_mol=0.00933844130382741 pred_elst_muQ_kcal_mol=0.0017809128714369692 pred_elst_QQ_kcal_mol=-0.01643421842959058 pred_elst_charge_order_kcal_mol=-0.6458139182241455 pred_elst_dipole_order_kcal_mol=-0.08275637694606669 pred_elst_quadrupole_order_kcal_mol=-0.318495152861606 pred_elst_total_kcal_mol=-1.0470654480318182 pred_POL_todmace=-1.452830712000529 pred_POL_todmace_std=0.10158763191693822 pred_EXREP_todmace=7.02721643447876 pred_EXREP_todmace_std=0.057031140809553044 pred_deta_pred_elst_todmace=-2.172487258911133 pred_deta_pred_elst_todmace_std=0.06971358519001594 pred_CORR_minus_DISP_todmace=-1.7595049142837524 pred_CORR_minus_DISP_todmace_std=0.04201028169081973 pred_total=-1.6633282636484732 pred_total_std=0.14211771778465213 pred_total_residual_reference_minus_prediction=0.4060594441484733 pred_ES_todmace=-3.219552706942951 pred_ES_todmace_std=0.06971358519001594 pred_CORR_todmace=-4.018161279183753 pred_CORR_todmace_std=0.04201028169081973 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023231
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412279
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464427
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655139
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990187
+H       -2.75063422       0.86921553       0.98679753        0       0.04882867
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928610
+H        0.36362904       1.23979632       3.00481579        1       0.17236335
+H        0.11440571       2.85133442       2.37444029        1       0.17284665
+H       -0.73322679       1.47115064       1.60771244        1       0.18510100
+H        2.34167800       1.93612369       1.60028528        1       0.00085869
+C        0.18749300       1.80040057       2.08354814        1      -0.58513749
+C        1.36501998       1.62799181       1.17540349        1       0.52661537
+O        1.31628981       1.19178339       0.05221456        1      -0.47264757
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-4.3833942964 EX=-15.4266099459 REP=26.3331492386 EXREP=10.9065392927 POL=-1.5884067694 DISP=-2.3703852662 CORR=-4.8211593612 CORR-DISP=-2.450774095 Total=0.1135788657 charge="0 0" scan_type=rotation scan_point=9 rotation_point=9 rotation_angle_deg=-100.0 pred_charge_A=-1.3877787807814457e-17 pred_charge_B=-5.551115123125783e-17 pred_elst_qq_kcal_mol=-0.7363643683808327 pred_elst_qmu_kcal_mol=-0.08907347622582001 pred_elst_qQ_kcal_mol=-0.28808968044900635 pred_elst_mumu_kcal_mol=0.0025727197957888088 pred_elst_muQ_kcal_mol=0.008958073209874682 pred_elst_QQ_kcal_mol=-0.020406844820317148 pred_elst_charge_order_kcal_mol=-0.7363643683808327 pred_elst_dipole_order_kcal_mol=-0.0865007564300312 pred_elst_quadrupole_order_kcal_mol=-0.2995384520594488 pred_elst_total_kcal_mol=-1.1224035768703127 pred_POL_todmace=-2.0854425032933555 pred_POL_todmace_std=0.13362623442140062 pred_EXREP_todmace=10.835913022359213 pred_EXREP_todmace_std=0.07143669898661062 pred_deta_pred_elst_todmace=-3.2889041105906167 pred_deta_pred_elst_todmace_std=0.1018350484003278 pred_CORR_minus_DISP_todmace=-2.448899825414022 pred_CORR_minus_DISP_todmace_std=0.03173318118069246 pred_total=-0.48012226000909397 pred_total_std=0.185301226003204 pred_total_residual_reference_minus_prediction=0.593701125709094 pred_ES_todmace=-4.41130768746093 pred_ES_todmace_std=0.1018350484003278 pred_CORR_todmace=-4.819285091614022 pred_CORR_todmace_std=0.03173318118069246 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023232
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412288
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464424
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655139
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990186
+H       -2.75063422       0.86921553       0.98679753        0       0.04882862
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928611
+H        0.49386484       0.71489342       3.00584198        1       0.17236345
+H        0.13643605       2.38952064       2.65312554        1       0.17284660
+H       -0.67390420       1.10329860       1.70431511        1       0.18510110
+H        2.37044445       1.73693971       1.66266448        1       0.00085855
+C        0.24925845       1.40417967       2.19400006        1      -0.58513745
+C        1.39266100       1.44558897       1.22863113        1       0.52661536
+O        1.31628981       1.19178339       0.05221456        1      -0.47264762
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-5.7892363162 EX=-21.9246151569 REP=38.5584441453 EXREP=16.6338289884 POL=-2.7407872027 DISP=-2.4487865322 CORR=-5.7484961273 CORR-DISP=-3.2997095951 Total=2.3553093421 charge="0 0" scan_type=rotation scan_point=10 rotation_point=10 rotation_angle_deg=-90.0 pred_charge_A=-1.3877787807814457e-17 pred_charge_B=5.551115123125783e-17 pred_elst_qq_kcal_mol=-0.7857893962342543 pred_elst_qmu_kcal_mol=0.00194336844751587 pred_elst_qQ_kcal_mol=-0.2820654795557442 pred_elst_mumu_kcal_mol=0.015616662163562254 pred_elst_muQ_kcal_mol=0.006055108498412295 pred_elst_QQ_kcal_mol=-0.023387286237235 pred_elst_charge_order_kcal_mol=-0.7857893962342543 pred_elst_dipole_order_kcal_mol=0.017560030611078123 pred_elst_quadrupole_order_kcal_mol=-0.2993976572945669 pred_elst_total_kcal_mol=-1.0676270229177431 pred_POL_todmace=-3.308557907740275 pred_POL_todmace_std=0.15754113955396937 pred_EXREP_todmace=16.533535639444988 pred_EXREP_todmace_std=0.08037684773233715 pred_deta_pred_elst_todmace=-4.884562174479167 pred_deta_pred_elst_todmace_std=0.16757772090039041 pred_CORR_minus_DISP_todmace=-3.374293327331543 pred_CORR_minus_DISP_todmace_std=0.038749793803322136 pred_total=1.4497086747762613 pred_total_std=0.24670526416215705 pred_total_residual_reference_minus_prediction=0.9056006673237387 pred_ES_todmace=-5.95218919739691 pred_ES_todmace_std=0.16757772090039041 pred_CORR_todmace=-5.823079859531543 pred_CORR_todmace_std=0.038749793803322136 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023233
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412283
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464425
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655134
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990188
+H       -2.75063422       0.86921553       0.98679753        0       0.04882863
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928608
+H        0.65020452       0.20475793       2.91749516        1       0.17236340
+H        0.19391875       1.89121550       2.85265119        1       0.17284657
+H       -0.59197817       0.72871497       1.73810273        1       0.18510105
+H        2.41190286       1.53231670       1.69101152        1       0.00085863
+C        0.33565818       0.99956809       2.23678045        1      -0.58513754
+C        1.43174956       1.25889939       1.25070122        1       0.52661551
+O        1.31628981       1.19178339       0.05221456        1      -0.47264763
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-6.8442616534 EX=-28.4951422564 REP=51.2650896457 EXREP=22.7699473893 POL=-4.2730717765 DISP=-2.4898677197 CORR=-6.7698157038 CORR-DISP=-4.2799479841 Total=4.8827982557 charge="0 0" scan_type=rotation scan_point=11 rotation_point=11 rotation_angle_deg=-80.0 pred_charge_A=-4.163336342344337e-17 pred_charge_B=0.0 pred_elst_qq_kcal_mol=-0.8176720416433162 pred_elst_qmu_kcal_mol=0.21373295103124068 pred_elst_qQ_kcal_mol=-0.28470189404574203 pred_elst_mumu_kcal_mol=0.06579184927642708 pred_elst_muQ_kcal_mol=-0.01342291072289823 pred_elst_QQ_kcal_mol=-0.025108989915605874 pred_elst_charge_order_kcal_mol=-0.8176720416433162 pred_elst_dipole_order_kcal_mol=0.27952480030766774 pred_elst_quadrupole_order_kcal_mol=-0.3232337946842462 pred_elst_total_kcal_mol=-0.8613810360198947 pred_POL_todmace=-5.116602102915446 pred_POL_todmace_std=0.185110465921368 pred_EXREP_todmace=22.80799929300944 pred_EXREP_todmace_std=0.15840524659553523 pred_deta_pred_elst_todmace=-6.650667508443196 pred_deta_pred_elst_todmace_std=0.2862563652839199 pred_CORR_minus_DISP_todmace=-4.280198415120442 pred_CORR_minus_DISP_todmace_std=0.09506868053212109 pred_total=3.409282510810462 pred_total_std=0.38773556378838625 pred_total_residual_reference_minus_prediction=1.473515744889538 pred_ES_todmace=-7.512048544463091 pred_ES_todmace_std=0.2862563652839199 pred_CORR_todmace=-6.770066134820443 pred_CORR_todmace_std=0.09506868053212109 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023232
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412284
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464426
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655136
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990187
+H       -2.75063422       0.86921553       0.98679753        0       0.04882863
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928607
+H        0.82789777      -0.27510994       2.74245971        1       0.17236339
+H        0.28510724       1.37155973       2.96695474        1       0.17284665
+H       -0.48993798       0.35878129       1.70804869        1       0.18510105
+H        2.46479352       1.32847203       1.68446509        1       0.00085862
+C        0.44406695       0.59885975       2.21058943        1      -0.58513741
+C        1.48109797       1.07359554       1.24094316        1       0.52661541
+O        1.31628981       1.19178339       0.05221456        1      -0.47264770
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-6.986852008 EX=-31.1977630995 REP=56.5864800661 EXREP=25.3887169666 POL=-5.1109531421 DISP=-2.4916708756 CORR=-7.3024906776 CORR-DISP=-4.810819802 Total=5.988421139 charge="0 0" scan_type=rotation scan_point=12 rotation_point=12 rotation_angle_deg=-70.0 pred_charge_A=-1.3877787807814457e-17 pred_charge_B=-1.1102230246251565e-16 pred_elst_qq_kcal_mol=-0.9422110733469529 pred_elst_qmu_kcal_mol=0.42839275412899425 pred_elst_qQ_kcal_mol=-0.2644672549389398 pred_elst_mumu_kcal_mol=0.13009726237687577 pred_elst_muQ_kcal_mol=-0.03388607847482915 pred_elst_QQ_kcal_mol=-0.028648026863062965 pred_elst_charge_order_kcal_mol=-0.9422110733469529 pred_elst_dipole_order_kcal_mol=0.55849001650587 pred_elst_quadrupole_order_kcal_mol=-0.3270013602768319 pred_elst_total_kcal_mol=-0.7107224171179147 pred_POL_todmace=-6.237879594167073 pred_POL_todmace_std=0.27610151270710714 pred_EXREP_todmace=25.815248489379883 pred_EXREP_todmace_std=0.2659143587024006 pred_deta_pred_elst_todmace=-7.418973445892334 pred_deta_pred_elst_todmace_std=0.4170150149384823 pred_CORR_minus_DISP_todmace=-4.625181674957275 pred_CORR_minus_DISP_todmace_std=0.15457384785882075 pred_total=4.330820481645286 pred_total_std=0.5871431585305975 pred_total_residual_reference_minus_prediction=1.6576006573547133 pred_ES_todmace=-8.129695863010248 pred_ES_todmace_std=0.4170150149384823 pred_CORR_todmace=-7.116852550557276 pred_CORR_todmace_std=0.15457384785882075 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023234
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412290
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464426
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655141
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990189
+H       -2.75063422       0.86921553       0.98679753        0       0.04882861
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928609
+H        1.02154548      -0.71012965       2.48605399        1       0.17236344
+H        0.40723080       0.84634281       2.99256316        1       0.17284662
+H       -0.37088406       0.00473781       1.61506615        1       0.18510106
+H        2.52750940       1.13159941       1.64322410        1       0.00085862
+C        0.57119083       0.21422997       2.11622281        1      -0.58513741
+C        1.53920681       0.89530778       1.19965345        1       0.52661528
+O        1.31628981       1.19178339       0.05221456        1      -0.47264760
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-6.4760959759 EX=-27.6174647382 REP=49.6016384551 EXREP=21.9841737169 POL=-4.3270200074 DISP=-2.4552641544 CORR=-6.8342877338 CORR-DISP=-4.3790235794 Total=4.3467699998 charge="0 0" scan_type=rotation scan_point=13 rotation_point=13 rotation_angle_deg=-60.0 pred_charge_A=-5.551115123125783e-17 pred_charge_B=-5.551115123125783e-17 pred_elst_qq_kcal_mol=-1.253548891178309 pred_elst_qmu_kcal_mol=0.4368405762763498 pred_elst_qQ_kcal_mol=-0.20118189066678002 pred_elst_mumu_kcal_mol=0.14196762349473477 pred_elst_muQ_kcal_mol=-0.028917973312390488 pred_elst_QQ_kcal_mol=-0.03337125494296344 pred_elst_charge_order_kcal_mol=-1.253548891178309 pred_elst_dipole_order_kcal_mol=0.5788081997710846 pred_elst_quadrupole_order_kcal_mol=-0.26347111892213393 pred_elst_total_kcal_mol=-0.9382118103293584 pred_POL_todmace=-5.2953565915425616 pred_POL_todmace_std=0.18621033753221933 pred_EXREP_todmace=22.407965342203777 pred_EXREP_todmace_std=0.19637621613898792 pred_deta_pred_elst_todmace=-6.405566215515137 pred_deta_pred_elst_todmace_std=0.3252777383068024 pred_CORR_minus_DISP_todmace=-4.2780717213948565 pred_CORR_minus_DISP_todmace_std=0.11970800261179086 pred_total=3.035494849021865 pred_total_std=0.4397425621840837 pred_total_residual_reference_minus_prediction=1.311275150778135 pred_ES_todmace=-7.343778025844495 pred_ES_todmace_std=0.3252777383068024 pred_CORR_todmace=-6.7333358757948565 pred_CORR_todmace_std=0.11970800261179086 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023232
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412280
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464430
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655141
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990189
+H       -2.75063422       0.86921553       0.98679753        0       0.04882867
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928607
+H        1.22526375      -1.08708334       2.15606876        1       0.17236349
+H        0.55657876       0.33152320       2.92869833        1       0.17284655
+H       -0.23843381      -0.32265804       1.46198035        1       0.18510106
+H        2.59814489       0.94768071       1.56854164        1       0.00085862
+C        0.71316723      -0.14263446       1.95654788        1      -0.58513742
+C        1.60431046       0.72945329       1.12808665        1       0.52661527
+O        1.31628981       1.19178339       0.05221456        1      -0.47264758
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-5.6226382173 EX=-20.3037765194 REP=35.515579162 EXREP=15.2118026426 POL=-2.7541810013 DISP=-2.3844077988 CORR=-5.6779272104 CORR-DISP=-3.2935194116 Total=1.1570562136 charge="0 0" scan_type=rotation scan_point=14 rotation_point=14 rotation_angle_deg=-50.0 pred_charge_A=4.163336342344337e-17 pred_charge_B=1.1102230246251565e-16 pred_elst_qq_kcal_mol=-1.670709000100469 pred_elst_qmu_kcal_mol=0.26588128072093614 pred_elst_qQ_kcal_mol=-0.14260198239170885 pred_elst_mumu_kcal_mol=0.10668364821529457 pred_elst_muQ_kcal_mol=-0.016243996506658132 pred_elst_QQ_kcal_mol=-0.0328693440505785 pred_elst_charge_order_kcal_mol=-1.670709000100469 pred_elst_dipole_order_kcal_mol=0.3725649289362307 pred_elst_quadrupole_order_kcal_mol=-0.1917153229489455 pred_elst_total_kcal_mol=-1.4898593941131837 pred_POL_todmace=-3.2646803855895996 pred_POL_todmace_std=0.12004949478904295 pred_EXREP_todmace=15.496144612630209 pred_EXREP_todmace_std=0.04392886960963913 pred_deta_pred_elst_todmace=-4.442921320597331 pred_deta_pred_elst_todmace_std=0.18075051979494686 pred_CORR_minus_DISP_todmace=-3.3666290442148843 pred_CORR_minus_DISP_todmace_std=0.06703421000899386 pred_total=0.5476466693152098 pred_total_std=0.2313135588372599 pred_total_residual_reference_minus_prediction=0.6094095442847902 pred_ES_todmace=-5.932780714710515 pred_ES_todmace_std=0.18075051979494686 pred_CORR_todmace=-5.751036843014884 pred_CORR_todmace_std=0.06703421000899386 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023231
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412286
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464431
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655140
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990185
+H       -2.75063422       0.86921553       0.98679753        0       0.04882861
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928608
+H        1.43286272      -1.39451746       1.76253045        1       0.17236345
+H        0.72861327      -0.15725658       2.77730076        1       0.17284657
+H       -0.09661167      -0.61345851       1.25344272        1       0.18510106
+H        2.67455377       0.78230422       1.46268689        1       0.00085854
+C        0.86568225      -0.46089041       1.73641627        1      -0.58513734
+C        1.67443078       0.58107148       1.02841730        1       0.52661534
+O        1.31628981       1.19178339       0.05221456        1      -0.47264762
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-4.797512629 EX=-13.6104611756 REP=22.958204212 EXREP=9.3477430364 POL=-1.6239247954 DISP=-2.2852145153 CORR=-4.5360427202 CORR-DISP=-2.2508282049 Total=-1.6097371082 charge="0 0" scan_type=rotation scan_point=15 rotation_point=15 rotation_angle_deg=-40.0 pred_charge_A=0.0 pred_charge_B=-5.551115123125783e-17 pred_elst_qq_kcal_mol=-2.0449429043010356 pred_elst_qmu_kcal_mol=0.08354104496160827 pred_elst_qQ_kcal_mol=-0.1224843869843867 pred_elst_mumu_kcal_mol=0.07216178233264353 pred_elst_muQ_kcal_mol=-0.013297120602570432 pred_elst_QQ_kcal_mol=-0.028337445495562764 pred_elst_charge_order_kcal_mol=-2.0449429043010356 pred_elst_dipole_order_kcal_mol=0.1557028272942518 pred_elst_quadrupole_order_kcal_mol=-0.1641189530825199 pred_elst_total_kcal_mol=-2.053359030089304 pred_POL_todmace=-1.8997527758280437 pred_POL_todmace_std=0.09298298601789388 pred_EXREP_todmace=9.558134396870932 pred_EXREP_todmace_std=0.06097248908566418 pred_deta_pred_elst_todmace=-2.8265955448150635 pred_deta_pred_elst_todmace_std=0.0850050480866295 pred_CORR_minus_DISP_todmace=-2.3443326155344644 pred_CORR_minus_DISP_todmace_std=0.05385261661005957 pred_total=-1.851120084695944 pred_total_std=0.1499648046378401 pred_total_residual_reference_minus_prediction=0.24138297649594387 pred_ES_todmace=-4.879954574904367 pred_ES_todmace_std=0.0850050480866295 pred_CORR_todmace=-4.629547130834464 pred_CORR_todmace_std=0.05385261661005957 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023230
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412276
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464428
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655136
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990187
+H       -2.75063422       0.86921553       0.98679753        0       0.04882865
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928609
+H        1.63803458      -1.62309080       1.31739653        1       0.17236351
+H        0.91810713      -0.60514519       2.54297059        1       0.17284658
+H        0.05027318      -0.85882776       0.99578957        1       0.18510102
+H        2.75441439       0.64049481       1.32887620        1       0.00085871
+C        1.02410182      -0.73086782       1.46251657        1      -0.58513749
+C        1.74743722       0.45467085       0.90367378        1       0.52661530
+O        1.31628981       1.19178339       0.05221456        1      -0.47264763
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-4.3610170472 EX=-9.4667816509 REP=15.4294084001 EXREP=5.9626267492 POL=-1.1276757745 DISP=-2.1642688556 CORR=-3.7370504104 CORR-DISP=-1.5727815548 Total=-3.2631164829 charge="0 0" scan_type=rotation scan_point=16 rotation_point=16 rotation_angle_deg=-30.0 pred_charge_A=-1.3877787807814457e-17 pred_charge_B=0.0 pred_elst_qq_kcal_mol=-2.307587610920204 pred_elst_qmu_kcal_mol=-0.04697225312362635 pred_elst_qQ_kcal_mol=-0.1325533588961813 pred_elst_mumu_kcal_mol=0.049869199146085445 pred_elst_muQ_kcal_mol=-0.016093721459757588 pred_elst_QQ_kcal_mol=-0.02237689205400715 pred_elst_charge_order_kcal_mol=-2.307587610920204 pred_elst_dipole_order_kcal_mol=0.0028969460224590945 pred_elst_quadrupole_order_kcal_mol=-0.17102397240994605 pred_elst_total_kcal_mol=-2.475714637307691 pred_POL_todmace=-1.3673489888509114 pred_POL_todmace_std=0.05335636597464764 pred_EXREP_todmace=6.031160036722819 pred_EXREP_todmace_std=0.09463377815039582 pred_deta_pred_elst_todmace=-1.9016165733337402 pred_deta_pred_elst_todmace_std=0.028505413854770352 pred_CORR_minus_DISP_todmace=-1.6191568771998088 pred_CORR_minus_DISP_todmace_std=0.03713116817860771 pred_total=-3.4969458955693318 pred_total_std=0.11829512258068231 pred_total_residual_reference_minus_prediction=0.23382941266933166 pred_ES_todmace=-4.377331210641431 pred_ES_todmace_std=0.028505413854770352 pred_CORR_todmace=-3.7834257327998086 pred_CORR_todmace_std=0.03713116817860771 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023229
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412287
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464433
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655146
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990188
+H       -2.75063422       0.86921553       0.98679753        0       0.04882859
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928608
+H        1.83454531      -1.76585825       0.83419216        1       0.17236348
+H        1.11930268      -0.99853377       2.23282782        1       0.17284658
+H        0.19775771      -1.05131037       0.69684956        1       0.18510093
+H        2.83530024       0.52656129       1.17117534        1       0.00085859
+C        1.18361243      -0.94436356       1.14317109        1      -0.58513738
+C        1.82111150       0.35409203       0.75764637        1       0.52661541
+O        1.31628981       1.19178339       0.05221456        1      -0.47264761
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-4.287950643 EX=-7.4926213875 REP=11.9966210687 EXREP=4.5039996812 POL=-1.0062750324 DISP=-2.0284307264 CORR=-3.2475063043 CORR-DISP=-1.2190755779 Total=-4.0377322986 charge="0 0" scan_type=rotation scan_point=17 rotation_point=17 rotation_angle_deg=-20.0 pred_charge_A=0.0 pred_charge_B=5.551115123125783e-17 pred_elst_qq_kcal_mol=-2.455238270210407 pred_elst_qmu_kcal_mol=-0.135799560387794 pred_elst_qQ_kcal_mol=-0.15810818165807694 pred_elst_mumu_kcal_mol=0.03447580912607314 pred_elst_muQ_kcal_mol=-0.019490814240629904 pred_elst_QQ_kcal_mol=-0.016177729163760823 pred_elst_charge_order_kcal_mol=-2.455238270210407 pred_elst_dipole_order_kcal_mol=-0.10132375126172086 pred_elst_quadrupole_order_kcal_mol=-0.19377672506246765 pred_elst_total_kcal_mol=-2.750338746534595 pred_POL_todmace=-1.2067559162775676 pred_POL_todmace_std=0.03880258954251415 pred_EXREP_todmace=4.505407174428304 pred_EXREP_todmace_std=0.08028520633234981 pred_deta_pred_elst_todmace=-1.4877976576487224 pred_deta_pred_elst_todmace_std=0.01583062581869129 pred_CORR_minus_DISP_todmace=-1.2204465468724568 pred_CORR_minus_DISP_todmace_std=0.032328094680327775 pred_total=-4.188362419305038 pred_total_std=0.0961616853559902 pred_total_residual_reference_minus_prediction=0.15063012070503845 pred_ES_todmace=-4.238136404183318 pred_ES_todmace_std=0.01583062581869129 pred_CORR_todmace=-3.2488772732724565 pred_CORR_todmace_std=0.032328094680327775 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023225
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412287
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464423
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655141
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990187
+H       -2.75063422       0.86921553       0.98679753        0       0.04882861
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928608
+H        2.01642401      -1.81848191       0.32759926        1       0.17236345
+H        1.32608670      -1.32546940       1.85629598        1       0.17284660
+H        0.34136067      -1.18505787       0.36570583        1       0.18510102
+H        2.91475364       0.44396547       0.99437597        1       0.00085860
+C        1.33936743      -1.09489069       0.78808297        1      -0.58513743
+C        1.89321506       0.28239105       0.59477203        1       0.52661540
+O        1.31628981       1.19178339       0.05221456        1      -0.47264764
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-4.362623636 EX=-6.6895065428 REP=10.6740088792 EXREP=3.9845023364 POL=-1.0027862586 DISP=-1.8873548204 CORR=-2.9436281374 CORR-DISP=-1.056273317 Total=-4.3245356956 charge="0 0" scan_type=rotation scan_point=18 rotation_point=18 rotation_angle_deg=-10.0 pred_charge_A=-1.3877787807814457e-17 pred_charge_B=-5.551115123125783e-17 pred_elst_qq_kcal_mol=-2.5033835803776636 pred_elst_qmu_kcal_mol=-0.19922755693510558 pred_elst_qQ_kcal_mol=-0.18881809371777683 pred_elst_mumu_kcal_mol=0.022365396021992265 pred_elst_muQ_kcal_mol=-0.02092011789525254 pred_elst_QQ_kcal_mol=-0.010727363506212485 pred_elst_charge_order_kcal_mol=-2.5033835803776636 pred_elst_dipole_order_kcal_mol=-0.1768621609131133 pred_elst_quadrupole_order_kcal_mol=-0.22046557511924184 pred_elst_total_kcal_mol=-2.900711316410019 pred_POL_todmace=-1.165994127591451 pred_POL_todmace_std=0.029088249324236794 pred_EXREP_todmace=3.9822396437327066 pred_EXREP_todmace_std=0.05645821948020743 pred_deta_pred_elst_todmace=-1.345586101214091 pred_deta_pred_elst_todmace_std=0.01983993587677238 pred_CORR_minus_DISP_todmace=-1.0249878764152527 pred_CORR_minus_DISP_todmace_std=0.03330005102012931 pred_total=-4.342394598298107 pred_total_std=0.07440546518342515 pred_total_residual_reference_minus_prediction=0.01785890269810686 pred_ES_todmace=-4.24629741762411 pred_ES_todmace_std=0.01983993587677238 pred_CORR_todmace=-2.9123426968152524 pred_CORR_todmace_std=0.03330005102012931 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023232
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412286
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464426
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655146
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990187
+H       -2.75063422       0.86921553       0.98679753        0       0.04882868
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928611
+H        2.17814440      -1.77936283      -0.18698959        1       0.17236350
+H        1.53217614      -1.57601832       1.42481580        1       0.17284660
+H        0.47671877      -1.25600640       0.01242002        1       0.18510107
+H        2.99036043       0.39521699       0.80385004        1       0.00085845
+C        1.48663429      -1.17787550       0.40804140        1      -0.58513748
+C        1.96155707       0.24174651       0.41999963        1       0.52661548
+O        1.31628981       1.19178339       0.05221456        1      -0.47264762
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-4.4113737701 EX=-6.3146644046 REP=10.0908996898 EXREP=3.7762352852 POL=-1.0060003648 DISP=-1.7532409909 CORR=-2.7312335282 CORR-DISP=-0.9779925373 Total=-4.3723723779 charge="0 0" scan_type=rotation scan_point=19 rotation_point=19 rotation_angle_deg=0.0 pred_charge_A=-1.3877787807814457e-17 pred_charge_B=5.551115123125783e-17 pred_elst_qq_kcal_mol=-2.4689897935978404 pred_elst_qmu_kcal_mol=-0.24534101813409476 pred_elst_qQ_kcal_mol=-0.21791732096635005 pred_elst_mumu_kcal_mol=0.012702173287626788 pred_elst_muQ_kcal_mol=-0.01941280376407052 pred_elst_QQ_kcal_mol=-0.006812666296000515 pred_elst_charge_order_kcal_mol=-2.4689897935978404 pred_elst_dipole_order_kcal_mol=-0.23263884484646796 pred_elst_quadrupole_order_kcal_mol=-0.2441427910264211 pred_elst_total_kcal_mol=-2.94577142947073 pred_POL_todmace=-1.1368108193079631 pred_POL_todmace_std=0.02223867971065596 pred_EXREP_todmace=3.7536555926005044 pred_EXREP_todmace_std=0.05143368766329756 pred_deta_pred_elst_todmace=-1.2925053437550862 pred_deta_pred_elst_todmace_std=0.026912456359174854 pred_CORR_minus_DISP_todmace=-0.9191415111223856 pred_CORR_minus_DISP_todmace_std=0.03702176173208672 pred_total=-4.29381450195566 pred_total_std=0.07235243085723299 pred_total_residual_reference_minus_prediction=-0.07855787594433927 pred_ES_todmace=-4.238276773225816 pred_ES_todmace_std=0.026912456359174854 pred_CORR_todmace=-2.6723825020223857 pred_CORR_todmace_std=0.03702176173208672 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023228
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412282
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464424
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655141
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990188
+H       -2.75063422       0.86921553       0.98679753        0       0.04882866
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928609
+H        2.31479268      -1.64968962      -0.69393887        1       0.17236347
+H        1.73130910      -1.74256771       0.95149759        1       0.17284665
+H        0.59971922      -1.26200022      -0.35227346        1       0.18510098
+H        3.05982335       0.38179704       0.60538660        1       0.00085850
+C        1.62093837      -1.19079655       0.01459374        1      -0.58513748
+C        2.02406101       0.23339337       0.23863953        1       0.52661559
+O        1.31628981       1.19178339       0.05221456        1      -0.47264771
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-4.357954423 EX=-6.0050174705 REP=9.6056183505 EXREP=3.60060088 POL=-0.9766417383 DISP=-1.6361452997 CORR=-2.5581602834 CORR-DISP=-0.9220149837 Total=-4.2921555647 charge="0 0" scan_type=rotation scan_point=20 rotation_point=20 rotation_angle_deg=10.0 pred_charge_A=0.0 pred_charge_B=0.0 pred_elst_qq_kcal_mol=-2.367963675347336 pred_elst_qmu_kcal_mol=-0.2774634150531258 pred_elst_qQ_kcal_mol=-0.24167799934553175 pred_elst_mumu_kcal_mol=0.005574114370456061 pred_elst_muQ_kcal_mol=-0.015129763597652768 pred_elst_QQ_kcal_mol=-0.0048208658482694474 pred_elst_charge_order_kcal_mol=-2.367963675347336 pred_elst_dipole_order_kcal_mol=-0.2718893006826697 pred_elst_quadrupole_order_kcal_mol=-0.261628628791454 pred_elst_total_kcal_mol=-2.9014816048214596 pred_POL_todmace=-1.0884238481521606 pred_POL_todmace_std=0.017922560753566467 pred_EXREP_todmace=3.5310022036234536 pred_EXREP_todmace_std=0.04904730214342225 pred_deta_pred_elst_todmace=-1.2349933783213298 pred_deta_pred_elst_todmace_std=0.030063405292168263 pred_CORR_minus_DISP_todmace=-0.8428109288215637 pred_CORR_minus_DISP_todmace_std=0.041776968784278695 pred_total=-4.17285285619306 pred_total_std=0.07332107125565747 pred_total_residual_reference_minus_prediction=-0.11930270850693958 pred_ES_todmace=-4.136474983142789 pred_ES_todmace_std=0.030063405292168263 pred_CORR_todmace=-2.4789562285215636 pred_CORR_todmace_std=0.041776968784278695 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023227
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412279
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464425
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655141
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990188
+H       -2.75063422       0.86921553       0.98679753        0       0.04882868
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928608
+H        2.42221687      -1.43340234      -1.17784520        1       0.17236346
+H        1.91743501      -1.82005707       0.45072288        1       0.17284662
+H        0.70662471      -1.20285722      -0.71729359        1       0.18510101
+H        3.12103179       0.40411339       0.40501585        1       0.00085851
+C        1.73819892      -1.13326123      -0.38030531        1      -0.58513749
+C        2.07882772       0.25758543       0.05620227        1       0.52661548
+O        1.31628981       1.19178339       0.05221456        1      -0.47264760
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-4.19449287 EX=-5.6481198988 REP=9.0188973934 EXREP=3.3707774946 POL=-0.9048216879 DISP=-1.539860969 CORR=-2.406604893 CORR-DISP=-0.866743924 Total=-4.1351419563 charge="0 0" scan_type=rotation scan_point=21 rotation_point=21 rotation_angle_deg=20.0 pred_charge_A=0.0 pred_charge_B=0.0 pred_elst_qq_kcal_mol=-2.2153157362266507 pred_elst_qmu_kcal_mol=-0.2975621050066968 pred_elst_qQ_kcal_mol=-0.25908663495630513 pred_elst_mumu_kcal_mol=0.0010373401101753462 pred_elst_muQ_kcal_mol=-0.00899595178164336 pred_elst_QQ_kcal_mol=-0.004723065521150875 pred_elst_charge_order_kcal_mol=-2.2153157362266507 pred_elst_dipole_order_kcal_mol=-0.2965247648965214 pred_elst_quadrupole_order_kcal_mol=-0.27280565225909936 pred_elst_total_kcal_mol=-2.7846461533822717 pred_POL_todmace=-1.022823452949524 pred_POL_todmace_std=0.017516456677630264 pred_EXREP_todmace=3.2702227433522544 pred_EXREP_todmace_std=0.044154016671273624 pred_deta_pred_elst_todmace=-1.1541279951731365 pred_deta_pred_elst_todmace_std=0.03261718198298991 pred_CORR_minus_DISP_todmace=-0.7757102251052856 pred_CORR_minus_DISP_todmace_std=0.04610386593458208 pred_total=-4.006946052257963 pred_total_std=0.07379600570065975 pred_total_residual_reference_minus_prediction=-0.12819590404203662 pred_ES_todmace=-3.9387741485554084 pred_ES_todmace_std=0.03261718198298991 pred_CORR_todmace=-2.315571194105286 pred_CORR_todmace_std=0.04610386593458208 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023229
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412285
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464425
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655138
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990186
+H       -2.75063422       0.86921553       0.98679753        0       0.04882861
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928610
+H        2.49715293      -1.13707278      -1.62400531        1       0.17236341
+H        2.08489854      -1.80613190      -0.06229254        1       0.17284663
+H        0.79418697      -1.08037443      -1.07154941        1       0.18510104
+H        3.17212596       0.46148795       0.20882596        1       0.00085862
+C        1.83485303      -1.00701774      -0.76465693        1      -0.58513747
+C        2.12419313       0.31358765      -0.12176889        1       0.52661542
+O        1.31628981       1.19178339       0.05221456        1      -0.47264766
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-3.9459976881 EX=-5.251247936 REP=8.3827907244 EXREP=3.1315427884 POL=-0.8360497181 DISP=-1.4626676538 CORR=-2.2721794099 CORR-DISP=-0.8095117561 Total=-3.9226840277 charge="0 0" scan_type=rotation scan_point=22 rotation_point=22 rotation_angle_deg=30.0 pred_charge_A=4.163336342344337e-17 pred_charge_B=5.551115123125783e-17 pred_elst_qq_kcal_mol=-2.0250936626825773 pred_elst_qmu_kcal_mol=-0.30753707080690795 pred_elst_qQ_kcal_mol=-0.2710158727954919 pred_elst_mumu_kcal_mol=-0.001113231882151086 pred_elst_muQ_kcal_mol=-0.0022561593236414407 pred_elst_QQ_kcal_mol=-0.0061915420955224515 pred_elst_charge_order_kcal_mol=-2.0250936626825773 pred_elst_dipole_order_kcal_mol=-0.308650302689059 pred_elst_quadrupole_order_kcal_mol=-0.2794635742146558 pred_elst_total_kcal_mol=-2.6132075395862917 pred_POL_todmace=-0.9533381859461466 pred_POL_todmace_std=0.02316774772527511 pred_EXREP_todmace=3.0046229362487793 pred_EXREP_todmace_std=0.038150685310497486 pred_deta_pred_elst_todmace=-1.0585063695907593 pred_deta_pred_elst_todmace_std=0.03333875730473187 pred_CORR_minus_DISP_todmace=-0.7122294704119364 pred_CORR_minus_DISP_todmace_std=0.048912926763812856 pred_total=-3.7953262830863546 pred_total_std=0.07413613469522491 pred_total_residual_reference_minus_prediction=-0.12735774461364535 pred_ES_todmace=-3.671713909177051 pred_ES_todmace_std=0.03333875730473187 pred_CORR_todmace=-2.1748971242119364 pred_CORR_todmace_std=0.048912926763812856 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023221
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412285
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464427
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655146
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990187
+H       -2.75063422       0.86921553       0.98679753        0       0.04882861
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928608
+H        2.53732398      -0.76970474      -2.01886286        1       0.17236333
+H        2.22861138      -1.70121534      -0.57196096        1       0.17284655
+H        0.85974546      -0.89827342      -1.40427705        1       0.18510101
+H        3.21155341       0.55217744       0.02277805        1       0.00085875
+C        1.90796392      -0.81590190      -1.12678279        1      -0.58513745
+C        2.15877885       0.39969840      -0.28986639        1       0.52661551
+O        1.31628981       1.19178339       0.05221456        1      -0.47264769
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-3.646801477 EX=-4.8558312928 REP=7.7455402861 EXREP=2.8897089933 POL=-0.7581184295 DISP=-1.4007878127 CORR=-2.1546984052 CORR-DISP=-0.7539105925 Total=-3.6699093184 charge="0 0" scan_type=rotation scan_point=23 rotation_point=23 rotation_angle_deg=40.0 pred_charge_A=2.7755575615628914e-17 pred_charge_B=-5.551115123125783e-17 pred_elst_qq_kcal_mol=-1.8100864936978147 pred_elst_qmu_kcal_mol=-0.30939626320108804 pred_elst_qQ_kcal_mol=-0.2791666415517819 pred_elst_mumu_kcal_mol=-0.001289179073783801 pred_elst_muQ_kcal_mol=0.003926759038954997 pred_elst_QQ_kcal_mol=-0.008752910809456666 pred_elst_charge_order_kcal_mol=-1.8100864936978147 pred_elst_dipole_order_kcal_mol=-0.3106854422748718 pred_elst_quadrupole_order_kcal_mol=-0.28399279332228355 pred_elst_total_kcal_mol=-2.40476472929497 pred_POL_todmace=-0.8903977076212565 pred_POL_todmace_std=0.03187820919307886 pred_EXREP_todmace=2.7628885904947915 pred_EXREP_todmace_std=0.0327928075220213 pred_deta_pred_elst_todmace=-0.9628762602806091 pred_deta_pred_elst_todmace_std=0.03145550911296465 pred_CORR_minus_DISP_todmace=-0.6546116471290588 pred_CORR_minus_DISP_todmace_std=0.050464400613391025 pred_total=-3.5505495665311027 pred_total_std=0.07501795271372484 pred_total_residual_reference_minus_prediction=-0.11935975186889713 pred_ES_todmace=-3.367640989575579 pred_ES_todmace_std=0.03145550911296465 pred_CORR_todmace=-2.055399459829059 pred_CORR_todmace_std=0.050464400613391025 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023233
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412287
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464431
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655140
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990188
+H       -2.75063422       0.86921553       0.98679753        0       0.04882861
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928606
+H        2.54150943      -0.34246053      -2.35042030        1       0.17236346
+H        2.34420691      -1.50849520      -1.06279636        1       0.17284656
+H        0.90130823      -0.66208724      -1.70536673        1       0.18510100
+H        3.23811614       0.67342630      -0.14747489        1       0.00085871
+C        1.95531015      -0.56572069      -1.45567989        1      -0.58513754
+C        2.18153400       0.51330127      -0.44298266        1       0.52661548
+O        1.31628981       1.19178339       0.05221456        1      -0.47264767
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-3.3287601101 EX=-4.4999107857 REP=7.1739269129 EXREP=2.6740161272 POL=-0.6830247953 DISP=-1.3507243669 CORR=-2.059180685 CORR-DISP=-0.7084563181 Total=-3.3969494632 charge="0 0" scan_type=rotation scan_point=24 rotation_point=24 rotation_angle_deg=50.0 pred_charge_A=-6.938893903907228e-17 pred_charge_B=-5.551115123125783e-17 pred_elst_qq_kcal_mol=-1.581563794650543 pred_elst_qmu_kcal_mol=-0.3050814005919792 pred_elst_qQ_kcal_mol=-0.28523106448197055 pred_elst_mumu_kcal_mol=8.108295769527794e-06 pred_elst_muQ_kcal_mol=0.008713169398063719 pred_elst_QQ_kcal_mol=-0.011909748815194153 pred_elst_charge_order_kcal_mol=-1.581563794650543 pred_elst_dipole_order_kcal_mol=-0.30507329229620966 pred_elst_quadrupole_order_kcal_mol=-0.28842764389910097 pred_elst_total_kcal_mol=-2.1750647308458535 pred_POL_todmace=-0.8370063106218973 pred_POL_todmace_std=0.041291623519594804 pred_EXREP_todmace=2.559189240137736 pred_EXREP_todmace_std=0.02880916011768918 pred_deta_pred_elst_todmace=-0.878447155157725 pred_deta_pred_elst_todmace_std=0.02872396490309391 pred_CORR_minus_DISP_todmace=-0.6066699028015137 pred_CORR_minus_DISP_todmace_std=0.050475470664339765 pred_total=-3.288723226189253 pred_total_std=0.07686224806829034 pred_total_residual_reference_minus_prediction=-0.10822623701074674 pred_ES_todmace=-3.0535118860035784 pred_ES_todmace_std=0.02872396490309391 pred_CORR_todmace=-1.9573942697015136 pred_CORR_todmace_std=0.050475470664339765 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023229
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412287
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464429
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655146
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990188
+H       -2.75063422       0.86921553       0.98679753        0       0.04882861
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928610
+H        2.50958211       0.13167826      -2.60860344        1       0.17236338
+H        2.42817280      -1.23382720      -1.51988495        1       0.17284662
+H        0.91761242      -0.37899228      -1.96567001        1       0.18510102
+H        3.25100706       0.82155044      -0.29675983        1       0.00085864
+C        1.97545312      -0.26407573      -1.74135485        1      -0.58513744
+C        2.19176719       0.65094449      -0.57646536        1       0.52661544
+O        1.31628981       1.19178339       0.05221456        1      -0.47264765
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-3.0152836727 EX=-4.2059901593 REP=6.7032241341 EXREP=2.4972339748 POL=-0.6165599634 DISP=-1.3099378879 CORR=-1.9850558059 CORR-DISP=-0.675117918 Total=-3.1196654673 charge="0 0" scan_type=rotation scan_point=25 rotation_point=25 rotation_angle_deg=60.0 pred_charge_A=2.7755575615628914e-17 pred_charge_B=1.1102230246251565e-16 pred_elst_qq_kcal_mol=-1.3491825193152827 pred_elst_qmu_kcal_mol=-0.29628711493584736 pred_elst_qQ_kcal_mol=-0.29046704182309047 pred_elst_mumu_kcal_mol=0.0022846702011023283 pred_elst_muQ_kcal_mol=0.011655935876043078 pred_elst_QQ_kcal_mol=-0.01521115124484034 pred_elst_charge_order_kcal_mol=-1.3491825193152827 pred_elst_dipole_order_kcal_mol=-0.294002444734745 pred_elst_quadrupole_order_kcal_mol=-0.29402225719188774 pred_elst_total_kcal_mol=-1.9372072212419154 pred_POL_todmace=-0.793256938457489 pred_POL_todmace_std=0.050622942158651124 pred_EXREP_todmace=2.3969789346059165 pred_EXREP_todmace_std=0.02586001431462467 pred_deta_pred_elst_todmace=-0.8100611964861552 pred_deta_pred_elst_todmace_std=0.02680037532554684 pred_CORR_minus_DISP_todmace=-0.5695133010546366 pred_CORR_minus_DISP_todmace_std=0.04875363990327521 pred_total=-3.0229976105342797 pred_total_std=0.07953992792653976 pred_total_residual_reference_minus_prediction=-0.0966678567657202 pred_ES_todmace=-2.7472684177280704 pred_ES_todmace_std=0.02680037532554684 pred_CORR_todmace=-1.8794511889546368 pred_CORR_todmace_std=0.04875363990327521 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023231
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412283
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464429
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655135
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990187
+H       -2.75063422       0.86921553       0.98679753        0       0.04882861
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928606
+H        2.44251212       0.63830515      -2.78556749        1       0.17236349
+H        2.47795779      -0.88555698      -1.92933833        1       0.17284656
+H        0.90816262      -0.05759026      -2.17727769        1       0.18510096
+H        3.24983448       0.99204919      -0.42054081        1       0.00085859
+C        1.96778081       0.07986766      -1.97512758        1      -0.58513748
+C        2.18916747       0.80844584      -0.68625866        1       0.52661551
+O        1.31628981       1.19178339       0.05221456        1      -0.47264762
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-2.7221579128 EX=-3.9821091833 REP=6.3464499049 EXREP=2.3643407216 POL=-0.5582006462 DISP=-1.2767653513 CORR=-1.9341556094 CORR-DISP=-0.6573902581 Total=-2.8501734468 charge="0 0" scan_type=rotation scan_point=26 rotation_point=26 rotation_angle_deg=70.0 pred_charge_A=-1.3877787807814457e-17 pred_charge_B=-1.1102230246251565e-16 pred_elst_qq_kcal_mol=-1.1210341504365686 pred_elst_qmu_kcal_mol=-0.2843678609547503 pred_elst_qQ_kcal_mol=-0.29561388961954393 pred_elst_mumu_kcal_mol=0.00511144412487615 pred_elst_muQ_kcal_mol=0.012655042420047814 pred_elst_QQ_kcal_mol=-0.0182821080847088 pred_elst_charge_order_kcal_mol=-1.1210341504365686 pred_elst_dipole_order_kcal_mol=-0.2792564168298742 pred_elst_quadrupole_order_kcal_mol=-0.3012409552842049 pred_elst_total_kcal_mol=-1.7015315225506478 pred_POL_todmace=-0.7585435310999552 pred_POL_todmace_std=0.05900341524337006 pred_EXREP_todmace=2.273475170135498 pred_EXREP_todmace_std=0.023231343834713918 pred_deta_pred_elst_todmace=-0.7583949168523153 pred_deta_pred_elst_todmace_std=0.026392521381589235 pred_CORR_minus_DISP_todmace=-0.5424520572026571 pred_CORR_minus_DISP_todmace_std=0.04595082256107843 pred_total=-2.7642122088700773 pred_total_std=0.08263862066652379 pred_total_residual_reference_minus_prediction=-0.08596123792992261 pred_ES_todmace=-2.459926439402963 pred_ES_todmace_std=0.026392521381589235 pred_CORR_todmace=-1.8192174085026571 pred_CORR_todmace_std=0.04595082256107843 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023230
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412284
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464426
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655138
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990191
+H       -2.75063422       0.86921553       0.98679753        0       0.04882859
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928607
+H        2.34233734       1.16202656      -2.87593551        1       0.17236344
+H        2.49204920      -0.47426656      -2.27871547        1       0.17284656
+H        0.87324596       0.29235321      -2.33376019        1       0.18510100
+H        3.23463404       1.17974203      -0.51505681        1       0.00085855
+C        1.93252633       0.45565892      -2.14989501        1      -0.58513750
+C        2.17381385       0.98101972      -0.76902657        1       0.52661560
+O        1.31628981       1.19178339       0.05221456        1      -0.47264764
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-2.4586259812 EX=-3.8242357113 REP=6.1078099631 EXREP=2.2835742518 POL=-0.5197242418 DISP=-1.2501740697 CORR=-1.9050287538 CORR-DISP=-0.6548546841 Total=-2.599804725 charge="0 0" scan_type=rotation scan_point=27 rotation_point=27 rotation_angle_deg=80.0 pred_charge_A=2.7755575615628914e-17 pred_charge_B=5.551115123125783e-17 pred_elst_qq_kcal_mol=-0.9037555827634794 pred_elst_qmu_kcal_mol=-0.2703306723375297 pred_elst_qQ_kcal_mol=-0.30099369205072013 pred_elst_mumu_kcal_mol=0.008148182221526237 pred_elst_muQ_kcal_mol=0.011865098155472561 pred_elst_QQ_kcal_mol=-0.020830750604748316 pred_elst_charge_order_kcal_mol=-0.9037555827634794 pred_elst_dipole_order_kcal_mol=-0.2621824901160035 pred_elst_quadrupole_order_kcal_mol=-0.3099593444999959 pred_elst_total_kcal_mol=-1.475897417379479 pred_POL_todmace=-0.7317371169726054 pred_POL_todmace_std=0.06600329883152478 pred_EXREP_todmace=2.1829853852589927 pred_EXREP_todmace_std=0.020501053015853313 pred_deta_pred_elst_todmace=-0.722010095914205 pred_deta_pred_elst_todmace_std=0.027414111036940112 pred_CORR_minus_DISP_todmace=-0.5238292018572489 pred_CORR_minus_DISP_todmace_std=0.04293028315892395 pred_total=-2.5206625165645455 pred_total_std=0.08585610827106863 pred_total_residual_reference_minus_prediction=-0.07914220843545428 pred_ES_todmace=-2.197907513293684 pred_ES_todmace_std=0.027414111036940112 pred_CORR_todmace=-1.7740032715572487 pred_CORR_todmace_std=0.04293028315892395 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023229
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412283
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464427
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655140
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990188
+H       -2.75063422       0.86921553       0.98679753        0       0.04882861
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928610
+H        2.21210154       1.68692946      -2.87696169        1       0.17236344
+H        2.47001886      -0.01245279      -2.55740072        1       0.17284655
+H        0.81392337       0.66020525      -2.43036286        1       0.18510101
+H        3.20586759       1.37892601      -0.57743601        1       0.00085849
+C        1.87076088       0.85187982      -2.26034693        1      -0.58513748
+C        2.14617283       1.16342255      -0.82225421        1       0.52661561
+O        1.31628981       1.19178339       0.05221456        1      -0.47264763
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-2.2289583641 EX=-3.7230745113 REP=5.9453510182 EXREP=2.2222765069 POL=-0.4731715635 DISP=-1.2295562627 CORR=-1.8953090945 CORR-DISP=-0.6657528318 Total=-2.3751625151 charge="0 0" scan_type=rotation scan_point=28 rotation_point=28 rotation_angle_deg=90.0 pred_charge_A=0.0 pred_charge_B=-5.551115123125783e-17 pred_elst_qq_kcal_mol=-0.7026771808083484 pred_elst_qmu_kcal_mol=-0.2548786454248763 pred_elst_qQ_kcal_mol=-0.3066656500929174 pred_elst_mumu_kcal_mol=0.011145624038547278 pred_elst_muQ_kcal_mol=0.009600489091221015 pred_elst_QQ_kcal_mol=-0.022647599650098653 pred_elst_charge_order_kcal_mol=-0.7026771808083484 pred_elst_dipole_order_kcal_mol=-0.24373302138632905 pred_elst_quadrupole_order_kcal_mol=-0.31971276065179505 pred_elst_total_kcal_mol=-1.2661229628464725 pred_POL_todmace=-0.7116559942563375 pred_POL_todmace_std=0.07152540633182562 pred_EXREP_todmace=2.1190551122029624 pred_EXREP_todmace_std=0.017715586334791995 pred_deta_pred_elst_todmace=-0.6985852917035421 pred_deta_pred_elst_todmace_std=0.029451161130745824 pred_CORR_minus_DISP_todmace=-0.511746883392334 pred_CORR_minus_DISP_todmace_std=0.040181391885302106 pred_total=-2.298612282695724 pred_total_std=0.08894740522301708 pred_total_residual_reference_minus_prediction=-0.07655023240427594 pred_ES_todmace=-1.9647082545500147 pred_ES_todmace_std=0.029451161130745824 pred_CORR_todmace=-1.741303146092334 pred_CORR_todmace_std=0.040181391885302106 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023233
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412287
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464427
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655140
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990186
+H       -2.75063422       0.86921553       0.98679753        0       0.04882862
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928610
+H        2.05576187       2.19706495      -2.78861488        1       0.17236347
+H        2.41253615       0.48585236      -2.75692636        1       0.17284655
+H        0.73199734       1.03478888      -2.46415049        1       0.18510102
+H        3.16440918       1.58354902      -0.60578305        1       0.00085850
+C        1.78436116       1.25649140      -2.30312731        1      -0.58513752
+C        2.10708427       1.35011213      -0.84432430        1       0.52661558
+O        1.31628981       1.19178339       0.05221456        1      -0.47264760
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-2.0340414967 EX=-3.6670547686 REP=5.8677505659 EXREP=2.2006957973 POL=-0.4445996248 DISP=-1.2146044242 CORR=-1.9020603691 CORR-DISP=-0.6874559449 Total=-2.1800056934 charge="0 0" scan_type=rotation scan_point=29 rotation_point=29 rotation_angle_deg=100.0 pred_charge_A=0.0 pred_charge_B=-5.551115123125783e-17 pred_elst_qq_kcal_mol=-0.5219606047105779 pred_elst_qmu_kcal_mol=-0.2384758336516035 pred_elst_qQ_kcal_mol=-0.3125570880582941 pred_elst_mumu_kcal_mol=0.013936539625309682 pred_elst_muQ_kcal_mol=0.0062564678597738 pred_elst_QQ_kcal_mol=-0.023604022819715843 pred_elst_charge_order_kcal_mol=-0.5219606047105779 pred_elst_dipole_order_kcal_mol=-0.2245392940262938 pred_elst_quadrupole_order_kcal_mol=-0.32990464301823613 pred_elst_total_kcal_mol=-1.0764045417551078 pred_POL_todmace=-0.69724440574646 pred_POL_todmace_std=0.07557050590183224 pred_EXREP_todmace=2.075697898864746 pred_EXREP_todmace_std=0.01522251681060562 pred_deta_pred_elst_todmace=-0.6855928103129069 pred_deta_pred_elst_todmace_std=0.03212112512698586 pred_CORR_minus_DISP_todmace=-0.504492998123169 pred_CORR_minus_DISP_todmace_std=0.03790847871190478 pred_total=-2.1026412812728976 pred_total_std=0.0917139346990546 pred_total_residual_reference_minus_prediction=-0.07736441212710243 pred_ES_todmace=-1.7619973520680148 pred_ES_todmace_std=0.03212112512698586 pred_CORR_todmace=-1.719097422323169 pred_CORR_todmace_std=0.03790847871190478 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023228
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412283
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464424
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655141
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990188
+H       -2.75063422       0.86921553       0.98679753        0       0.04882866
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928609
+H        1.87806861       2.67693282      -2.61357943        1       0.17236347
+H        2.32134766       1.00550813      -2.87122992        1       0.17284653
+H        0.62995715       1.40472256      -2.43409644        1       0.18510102
+H        3.11151852       1.78739369      -0.59923662        1       0.00085861
+C        1.67595238       1.65719974      -2.27693630        1      -0.58513747
+C        2.05773586       1.53541598      -0.83456624        1       0.52661538
+O        1.31628981       1.19178339       0.05221456        1      -0.47264755
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-1.8729921637 EX=-3.6452019844 REP=5.835233983 EXREP=2.1900319986 POL=-0.4103942065 DISP=-1.2052582733 CORR=-1.9233185729 CORR-DISP=-0.7180602996 Total=-2.0166729446 charge="0 0" scan_type=rotation scan_point=30 rotation_point=30 rotation_angle_deg=110.0 pred_charge_A=-2.7755575615628914e-17 pred_charge_B=-1.1102230246251565e-16 pred_elst_qq_kcal_mol=-0.3647274114205868 pred_elst_qmu_kcal_mol=-0.22141199047921217 pred_elst_qQ_kcal_mol=-0.3185498643216887 pred_elst_mumu_kcal_mol=0.01642311407024229 pred_elst_muQ_kcal_mol=0.0022497376302971833 pred_elst_QQ_kcal_mol=-0.023651344132985665 pred_elst_charge_order_kcal_mol=-0.3647274114205868 pred_elst_dipole_order_kcal_mol=-0.20498887640896987 pred_elst_quadrupole_order_kcal_mol=-0.33995147082437716 pred_elst_total_kcal_mol=-0.9096677586539338 pred_POL_todmace=-0.6876164078712463 pred_POL_todmace_std=0.07814579034033496 pred_EXREP_todmace=2.047952890396118 pred_EXREP_todmace_std=0.013390777188099421 pred_deta_pred_elst_todmace=-0.6806323925654093 pred_deta_pred_elst_todmace_std=0.03517101347699476 pred_CORR_minus_DISP_todmace=-0.5006541808446249 pred_CORR_minus_DISP_todmace_std=0.03621954482608115 pred_total=-1.9358761228390962 pred_total_std=0.09399432471178439 pred_total_residual_reference_minus_prediction=-0.08079682176090364 pred_ES_todmace=-1.590300151219343 pred_ES_todmace_std=0.03517101347699476 pred_CORR_todmace=-1.7059124541446247 pred_CORR_todmace_std=0.03621954482608115 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023226
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412282
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464428
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655139
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990189
+H       -2.75063422       0.86921553       0.98679753        0       0.04882859
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928607
+H        1.68442091       3.11195252      -2.35717371        1       0.17236356
+H        2.19922411       1.53072505      -2.89683833        1       0.17284664
+H        0.51090323       1.75876604      -2.34111391        1       0.18510099
+H        3.04880264       1.98426631      -0.55799564        1       0.00085853
+C        1.54882850       2.04182952      -2.18256968        1      -0.58513749
+C        1.99962703       1.71370375      -0.79327653        1       0.52661542
+O        1.31628981       1.19178339       0.05221456        1      -0.47264766
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-1.7437826202 EX=-3.6480548489 REP=5.8372000125 EXREP=2.1891451636 POL=-0.374289521 DISP=-1.2017063815 CORR=-1.956165554 CORR-DISP=-0.7544591725 Total=-1.8850925315 charge="0 0" scan_type=rotation scan_point=31 rotation_point=31 rotation_angle_deg=120.0 pred_charge_A=-2.7755575615628914e-17 pred_charge_B=5.551115123125783e-17 pred_elst_qq_kcal_mol=-0.233168425206454 pred_elst_qmu_kcal_mol=-0.20385965641005221 pred_elst_qQ_kcal_mol=-0.3245220537496707 pred_elst_mumu_kcal_mol=0.018564309702888252 pred_elst_muQ_kcal_mol=-0.002025627127715749 pred_elst_QQ_kcal_mol=-0.02281908314764126 pred_elst_charge_order_kcal_mol=-0.233168425206454 pred_elst_dipole_order_kcal_mol=-0.18529534670716397 pred_elst_quadrupole_order_kcal_mol=-0.3493667640250277 pred_elst_total_kcal_mol=-0.7678305359386457 pred_POL_todmace=-0.6820022265116373 pred_POL_todmace_std=0.07925893025760355 pred_EXREP_todmace=2.0320258935292563 pred_EXREP_todmace_std=0.012318517693659157 pred_deta_pred_elst_todmace=-0.681582490603129 pred_deta_pred_elst_todmace_std=0.03843290128558256 pred_CORR_minus_DISP_todmace=-0.49912407994270325 pred_CORR_minus_DISP_todmace_std=0.035215521831291875 pred_total=-1.8002198209668587 pred_total_std=0.09566057068001521 pred_total_residual_reference_minus_prediction=-0.08487271053314127 pred_ES_todmace=-1.4494130265417748 pred_ES_todmace_std=0.03843290128558256 pred_CORR_todmace=-1.7008304614427032 pred_CORR_todmace_std=0.035215521831291875 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023231
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412285
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464431
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655142
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990186
+H       -2.75063422       0.86921553       0.98679753        0       0.04882861
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928610
+H        1.48070263       3.48890621      -2.02718847        1       0.17236354
+H        2.04987615       2.04554466      -2.83297351        1       0.17284658
+H        0.37845298       2.08616189      -2.18802810        1       0.18510101
+H        2.97816715       2.16818501      -0.48331317        1       0.00085855
+C        1.40685210       2.39869395      -2.02289475        1      -0.58513753
+C        1.93452337       1.87955824      -0.72170973        1       0.52661547
+O        1.31628981       1.19178339       0.05221456        1      -0.47264762
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-1.6440812175 EX=-3.6684601743 REP=5.8748167185 EXREP=2.2063565442 POL=-0.3496848399 DISP=-1.2044306048 CORR=-1.9983146887 CORR-DISP=-0.7938840839 Total=-1.7857242018 charge="0 0" scan_type=rotation scan_point=32 rotation_point=32 rotation_angle_deg=130.0 pred_charge_A=-4.163336342344337e-17 pred_charge_B=-5.551115123125783e-17 pred_elst_qq_kcal_mol=-0.12864269762399275 pred_elst_qmu_kcal_mol=-0.18592152789591376 pred_elst_qQ_kcal_mol=-0.3303585459780553 pred_elst_mumu_kcal_mol=0.02036435193795099 pred_elst_muQ_kcal_mol=-0.006230041671604046 pred_elst_QQ_kcal_mol=-0.021210378512703302 pred_elst_charge_order_kcal_mol=-0.12864269762399275 pred_elst_dipole_order_kcal_mol=-0.16555717595796277 pred_elst_quadrupole_order_kcal_mol=-0.3577989661623627 pred_elst_total_kcal_mol=-0.6519988397443182 pred_POL_todmace=-0.6796260476112366 pred_POL_todmace_std=0.07894631907015791 pred_EXREP_todmace=2.0251954396565757 pred_EXREP_todmace_std=0.011762351835764307 pred_deta_pred_elst_todmace=-0.6866511503855387 pred_deta_pred_elst_todmace_std=0.04176088642877412 pred_CORR_minus_DISP_todmace=-0.49908451239267987 pred_CORR_minus_DISP_todmace_std=0.03500872272859818 pred_total=-1.6965957152771975 pred_total_std=0.09664603725885673 pred_total_residual_reference_minus_prediction=-0.08912848652280236 pred_ES_todmace=-1.338649990129857 pred_ES_todmace_std=0.04176088642877412 pred_CORR_todmace=-1.70351511719268 pred_CORR_todmace_std=0.03500872272859818 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023230
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412286
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464426
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655148
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990193
+H       -2.75063422       0.86921553       0.98679753        0       0.04882864
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928609
+H        1.27310367       3.79634034      -1.63365017        1       0.17236348
+H        1.87784164       2.53432443      -2.68157594        1       0.17284655
+H        0.23663084       2.37696235      -1.97949047        1       0.18510101
+H        2.90175827       2.33356150      -0.37745842        1       0.00085856
+C        1.25433708       2.71694989      -1.80276314        1      -0.58513749
+C        1.86440305       2.02794005      -0.62204037        1       0.52661558
+O        1.31628981       1.19178339       0.05221456        1      -0.47264768
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-1.5710440186 EX=-3.700497803 REP=5.9284239612 EXREP=2.2279261582 POL=-0.3276834587 DISP=-1.2142892217 CORR=-2.0455549192 CORR-DISP=-0.8312656975 Total=-1.7163562383 charge="0 0" scan_type=rotation scan_point=33 rotation_point=33 rotation_angle_deg=140.0 pred_charge_A=8.326672684688674e-17 pred_charge_B=5.551115123125783e-17 pred_elst_qq_kcal_mol=-0.05176418588328951 pred_elst_qmu_kcal_mol=-0.1676679294793709 pred_elst_qQ_kcal_mol=-0.33594320650519355 pred_elst_mumu_kcal_mol=0.02186309971402644 pred_elst_muQ_kcal_mol=-0.010099600118132908 pred_elst_QQ_kcal_mol=-0.018993071757064748 pred_elst_charge_order_kcal_mol=-0.05176418588328951 pred_elst_dipole_order_kcal_mol=-0.14580482976534445 pred_elst_quadrupole_order_kcal_mol=-0.36503587838039125 pred_elst_total_kcal_mol=-0.5626048940290252 pred_POL_todmace=-0.6796708106994629 pred_POL_todmace_std=0.07733624910958821 pred_EXREP_todmace=2.0256613890329995 pred_EXREP_todmace_std=0.011441478762619256 pred_deta_pred_elst_todmace=-0.6943914294242859 pred_deta_pred_elst_todmace_std=0.04500288263519318 pred_CORR_minus_DISP_todmace=-0.4999222954114278 pred_CORR_minus_DISP_todmace_std=0.03562729156204626 pred_total=-1.6252172622312024 pred_total_std=0.09698642282371164 pred_total_residual_reference_minus_prediction=-0.0911389760687975 pred_ES_todmace=-1.2569963234533112 pred_ES_todmace_std=0.04500288263519318 pred_CORR_todmace=-1.7142115171114278 pred_CORR_todmace_std=0.03562729156204626 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023229
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412286
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464427
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655140
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990187
+H       -2.75063422       0.86921553       0.98679753        0       0.04882861
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928608
+H        1.06793180       4.02491367      -1.18851624        1       0.17236333
+H        1.68834777       2.98221304      -2.44724576        1       0.17284658
+H        0.08974599       2.62233160      -1.72183732        1       0.18510112
+H        2.82189765       2.47537091      -0.24364773        1       0.00085866
+C        1.09591751       2.98692730      -1.52886344        1      -0.58513745
+C        1.79139661       2.15434067      -0.49729686        1       0.52661546
+O        1.31628981       1.19178339       0.05221456        1      -0.47264768
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-1.5213786462 EX=-3.7389999609 REP=5.9866996237 EXREP=2.2476996628 POL=-0.3069783907 DISP=-1.2326377808 CORR=-2.0943714712 CORR-DISP=-0.8617336904 Total=-1.6750288454 charge="0 0" scan_type=rotation scan_point=34 rotation_point=34 rotation_angle_deg=150.0 pred_charge_A=-2.7755575615628914e-17 pred_charge_B=-5.551115123125783e-17 pred_elst_qq_kcal_mol=-0.0024774809775691365 pred_elst_qmu_kcal_mol=-0.14916573051651558 pred_elst_qQ_kcal_mol=-0.3411397533677193 pred_elst_mumu_kcal_mol=0.023127155130897695 pred_elst_muQ_kcal_mol=-0.013456434637070214 pred_elst_QQ_kcal_mol=-0.016385778912595652 pred_elst_charge_order_kcal_mol=-0.0024774809775691365 pred_elst_dipole_order_kcal_mol=-0.12603857538561788 pred_elst_quadrupole_order_kcal_mol=-0.3709819669173851 pred_elst_total_kcal_mol=-0.49949802328057213 pred_POL_todmace=-0.6815543373425802 pred_POL_todmace_std=0.07481172948575592 pred_EXREP_todmace=2.032428503036499 pred_EXREP_todmace_std=0.01147312089783508 pred_deta_pred_elst_todmace=-0.7036817272504171 pred_deta_pred_elst_todmace_std=0.04800069792832365 pred_CORR_minus_DISP_todmace=-0.5010329981644949 pred_CORR_minus_DISP_todmace_std=0.03694406121949944 pred_total=-1.5859763638015654 pred_total_std=0.09693997128523693 pred_total_residual_reference_minus_prediction=-0.0890524815984346 pred_ES_todmace=-1.2031797505309894 pred_ES_todmace_std=0.04800069792832365 pred_CORR_todmace=-1.7336707789644947 pred_CORR_todmace_std=0.03694406121949944 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023230
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412286
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464428
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655145
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990189
+H       -2.75063422       0.86921553       0.98679753        0       0.04882863
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928609
+H        0.87142108       4.16768112      -0.70531188        1       0.17236336
+H        1.48715222       3.37560162      -2.13710299        1       0.17284656
+H       -0.05773853       2.81481422      -1.42289731        1       0.18510109
+H        2.74101180       2.58930443      -0.08594687        1       0.00085854
+C        0.93640690       3.20042305      -1.20951796        1      -0.58513744
+C        1.71772234       2.25491949      -0.35126945        1       0.52661557
+O        1.31628981       1.19178339       0.05221456        1      -0.47264768
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-1.4920919428 EX=-3.7807372998 REP=6.041236028 EXREP=2.2604987282 POL=-0.2861429181 DISP=-1.2614767248 CORR=-2.1443562484 CORR-DISP=-0.8828795236 Total=-1.6620923811 charge="0 0" scan_type=rotation scan_point=35 rotation_point=35 rotation_angle_deg=160.0 pred_charge_A=4.163336342344337e-17 pred_charge_B=5.551115123125783e-17 pred_elst_qq_kcal_mol=0.019877939567931716 pred_elst_qmu_kcal_mol=-0.13050569805005816 pred_elst_qQ_kcal_mol=-0.3457716570064453 pred_elst_mumu_kcal_mol=0.024241315327865304 pred_elst_muQ_kcal_mol=-0.016206071850895603 pred_elst_QQ_kcal_mol=-0.013639919461402101 pred_elst_charge_order_kcal_mol=0.019877939567931716 pred_elst_dipole_order_kcal_mol=-0.10626438272219285 pred_elst_quadrupole_order_kcal_mol=-0.375617648318743 pred_elst_total_kcal_mol=-0.46200409147300414 pred_POL_todmace=-0.6850407520929972 pred_POL_todmace_std=0.07190907328258224 pred_EXREP_todmace=2.0453208287556968 pred_EXREP_todmace_std=0.012515697543194553 pred_deta_pred_elst_todmace=-0.7136736114819845 pred_deta_pred_elst_todmace_std=0.05058171739347568 pred_CORR_minus_DISP_todmace=-0.5018985668818156 pred_CORR_minus_DISP_todmace_std=0.03903514125592158 pred_total=-1.5787729179741046 pred_total_std=0.09700417461478501 pred_total_residual_reference_minus_prediction=-0.08331946312589533 pred_ES_todmace=-1.1756777029549887 pred_ES_todmace_std=0.05058171739347568 pred_CORR_todmace=-1.7633752916818155 pred_CORR_todmace_std=0.03903514125592158 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023227
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412285
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464429
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655138
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990183
+H       -2.75063422       0.86921553       0.98679753        0       0.04882861
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928608
+H        0.68954238       4.22030478      -0.19871898        1       0.17236339
+H        1.28036821       3.70253726      -1.76057115        1       0.17284659
+H       -0.20134150       2.94856172      -1.09175359        1       0.18510105
+H        2.66155840       2.67190025       0.09085250        1       0.00085869
+C        0.78065190       3.35095018      -0.85442984        1      -0.58513754
+C        1.64561877       2.32662047      -0.18839511        1       0.52661543
+O        1.31628981       1.19178339       0.05221456        1      -0.47264760
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-1.4800503656 EX=-3.8236404285 REP=6.1160330693 EXREP=2.2923926408 POL=-0.2927474614 DISP=-1.3035694289 CORR=-2.1975903969 CORR-DISP=-0.894020968 Total=-1.6779955832 charge="0 0" scan_type=rotation scan_point=36 rotation_point=36 rotation_angle_deg=170.0 pred_charge_A=1.3877787807814457e-17 pred_charge_B=1.1102230246251565e-16 pred_elst_qq_kcal_mol=0.01652106002964712 pred_elst_qmu_kcal_mol=-0.11183326412768094 pred_elst_qQ_kcal_mol=-0.3496035192092073 pred_elst_mumu_kcal_mol=0.025297558237970356 pred_elst_muQ_kcal_mol=-0.018321866637872088 pred_elst_QQ_kcal_mol=-0.0110191486426916 pred_elst_charge_order_kcal_mol=0.01652106002964712 pred_elst_dipole_order_kcal_mol=-0.08653570588971057 pred_elst_quadrupole_order_kcal_mol=-0.378944534489771 pred_elst_total_kcal_mol=-0.44895918034983445 pred_POL_todmace=-0.6898526350657145 pred_POL_todmace_std=0.06839698685282285 pred_EXREP_todmace=2.0652814706166587 pred_EXREP_todmace_std=0.015188631909008777 pred_deta_pred_elst_todmace=-0.7236649990081787 pred_deta_pred_elst_todmace_std=0.05243771894335144 pred_CORR_minus_DISP_todmace=-0.5026731093724569 pred_CORR_minus_DISP_todmace_std=0.042272206454336575 pred_total=-1.6034378820795256 pred_total_std=0.09718794244304463 pred_total_residual_reference_minus_prediction=-0.07455770112047433 pred_ES_todmace=-1.1726241793580132 pred_ES_todmace_std=0.05243771894335144 pred_CORR_todmace=-1.806242538272457 pred_CORR_todmace_std=0.042272206454336575 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023229
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412282
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464432
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655143
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990187
+H       -2.75063422       0.86921553       0.98679753        0       0.04882863
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928608
+H        0.52782199       4.18118570       0.31586987        1       0.17236339
+H        1.07427876       3.95308617      -1.32909097        1       0.17284661
+H       -0.33669960       3.01951025      -0.73846778        1       0.18510102
+H        2.58595161       2.72064873       0.28137843        1       0.00085858
+C        0.63338504       3.43393499      -0.47438827        1      -0.58513745
+C        1.57727676       2.36726502      -0.01362271        1       0.52661546
+O        1.31628981       1.19178339       0.05221456        1      -0.47264761
+14
+Properties=species:S:1:pos:R:3:mol_ids:I:1:pred_mbis_charge:R:1 ES=-1.483409494 EX=-3.8715915354 REP=6.1710497235 EXREP=2.2994581881 POL=-0.2800733238 DISP=-1.3623670051 CORR=-2.2583051199 CORR-DISP=-0.8959381148 Total=-1.7223297496 charge="0 0" scan_type=rotation scan_point=37 rotation_point=37 rotation_angle_deg=180.0 pred_charge_A=-2.7755575615628914e-17 pred_charge_B=0.0 pred_elst_qq_kcal_mol=-0.01081677357557675 pred_elst_qmu_kcal_mol=-0.09340230056097505 pred_elst_qQ_kcal_mol=-0.35233243451399576 pred_elst_mumu_kcal_mol=0.026379084002831378 pred_elst_muQ_kcal_mol=-0.019814589679242586 pred_elst_QQ_kcal_mol=-0.008778258550079935 pred_elst_charge_order_kcal_mol=-0.01081677357557675 pred_elst_dipole_order_kcal_mol=-0.06702321655814367 pred_elst_quadrupole_order_kcal_mol=-0.38092528274331827 pred_elst_total_kcal_mol=-0.4587652728770387 pred_POL_todmace=-0.6968724330266317 pred_POL_todmace_std=0.06359841621409464 pred_EXREP_todmace=2.095482667287191 pred_EXREP_todmace_std=0.019152140513805788 pred_deta_pred_elst_todmace=-0.733193834622701 pred_deta_pred_elst_todmace_std=0.052680298800482736 pred_CORR_minus_DISP_todmace=-0.5050288240114847 pred_CORR_minus_DISP_todmace_std=0.04690164193928041 pred_total=-1.6607447023506654 pred_total_std=0.09688416242869825 pred_total_residual_reference_minus_prediction=-0.06158504724933467 pred_ES_todmace=-1.1919591074997398 pred_ES_todmace_std=0.052680298800482736 pred_CORR_todmace=-1.867395829111485 pred_CORR_todmace_std=0.04690164193928041 pbc="F F F"
+N       -1.73825759      -0.03634227      -0.69966315        0      -0.82023229
+H       -0.96915153       0.62324453      -0.70925390        0       0.33412285
+H       -2.41212386       0.26666128      -1.38964882        0       0.33464425
+C       -2.34332166      -0.08402955       0.63026299        0      -0.07655142
+H       -3.14780140      -0.81922182       0.64131559        0       0.08990190
+H       -2.75063422       0.86921553       0.98679753        0       0.04882862
+H       -1.59467365      -0.41128708       1.35177009        0       0.08928608
+H        0.39117370       4.05151249       0.82281916        1       0.17236336
+H        0.87514581       4.11963557      -0.85577276        1       0.17284659
+H       -0.45970005       3.02550407      -0.37377429        1       0.18510103
+H        2.51648869       2.73406868       0.47984187        1       0.00085854
+C        0.49908096       3.44685604      -0.08094060        1      -0.58513733
+C        1.51477282       2.37561816       0.16773739        1       0.52661542
+O        1.31628981       1.19178339       0.05221456        1      -0.47264762

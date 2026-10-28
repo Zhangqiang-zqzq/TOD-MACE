@@ -1,0 +1,16 @@
+[
+  "tests/test_atomic_charge_multipole_cli.py::test_arbitrary_external_multipole_key_names_are_mapped_to_internal_fields",
+  "tests/test_atomic_charge_multipole_cli.py::test_atomic_multipole_cli_names_and_keys",
+  "tests/test_atomic_charge_multipole_cli.py::test_cosine_scheduler_with_warmup_and_explicit_t_max",
+  "tests/test_atomic_charge_multipole_cli.py::test_reserved_extxyz_charge_and_dipole_fields_are_loaded_as_atomic_labels",
+  "tests/test_ensemble_multipoles.py::test_charge_projection_enforces_requested_total",
+  "tests/test_ensemble_multipoles.py::test_equal_and_custom_weights_are_normalized",
+  "tests/test_ensemble_multipoles.py::test_model_glob_is_sorted_and_deduplicated",
+  "tests/test_ensemble_multipoles.py::test_quadrupole_projection_is_traceless_and_preserves_off_diagonals",
+  "tests/test_multipole_utils.py::test_enforce_charge_conservation_for_batched_molecules",
+  "tests/test_multipole_utils.py::test_make_traceless_quadrupole_preserves_off_diagonal_components",
+  "tests/test_predict_dimer_multipole_electrostatics.py::test_atomic_pair_energy_is_symmetric_on_monomer_swap",
+  "tests/test_predict_dimer_multipole_electrostatics.py::test_charge_charge_energy_in_atomic_units",
+  "tests/test_predict_dimer_multipole_electrostatics.py::test_parse_two_monomer_charges",
+  "tests/test_predict_dimer_multipole_electrostatics.py::test_quadrupole_component_order"
+]

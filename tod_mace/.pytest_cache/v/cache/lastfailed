@@ -1,0 +1,5 @@
+{
+  "tests/test_run_train.py::test_run_train_multihead": true,
+  "tests/test_run_train.py::test_run_train_foundation_multihead": true,
+  "tests/test_run_train.py::test_run_train_foundation_multihead_json": true
+}
