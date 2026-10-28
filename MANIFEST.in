@@ -1,1 +1,1 @@
-include mace/py.typed
+include mace_charge/mace/py.typed

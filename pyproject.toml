@@ -43,8 +43,8 @@ disable = [
 
 [tool.pylint.MASTER]
 ignore-paths = [
-    "^mace/tools/torch_geometric/.*$",
-    "^mace/tools/scatter.py$",
+    "^mace_charge/mace/tools/torch_geometric/.*$",
+    "^mace_charge/mace/tools/scatter.py$",
 ]
 
 [tool.pylint.FORMAT]

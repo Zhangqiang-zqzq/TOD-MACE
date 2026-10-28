@@ -20,29 +20,26 @@ $$
 
 ## Model overview
 
-When topology decoupling is enabled, per-atom molecule identifiers (`mol_ids`) distinguish intramolecular from intermolecular edges. The model can predict an energy label from extended XYZ or HDF5 datasets, including individual energy-decomposition terms. Supported intermolecular radial-basis options include `PIEB` and `Bessel`; atomic charges can also be supplied as node features.
+When topology decoupling is enabled, the per-atom molecule identifier field mol_ids distinguishes intramolecular from intermolecular edges. The model can predict an energy label from extended XYZ or HDF5 datasets, including individual energy-decomposition terms. Supported intermolecular radial-basis options include PIEB and Bessel; atomic charges can also be supplied as node features.
 
-Setting `--topology_decoupling=NO` reduces TOD-MACE to a flexible MACE variant in which the cutoff radius and radial-basis type can be specified independently for each interaction layer.
+Setting --topology_decoupling=NO reduces TOD-MACE to a flexible MACE variant in which the cutoff radius and radial-basis type can be specified independently for each interaction layer.
 
 ## Installation
 
-Python 3.10 or 3.11 is recommended; the MACE package supports Python 3.9 or later. Install a PyTorch build that matches your operating system and CUDA setup using the [official PyTorch selector](https://pytorch.org/get-started/locally/).
+Python 3.10 or 3.11 is recommended; the bundled MACE package supports Python 3.9 or later. Both MACE and TOD-MACE can run in the same environment. Choose a PyTorch build that matches your operating system and CUDA setup with the [official PyTorch selector](https://pytorch.org/get-started/locally/).
+
+From the repository root, create the environment and install TOD-MACE and the D3 Python interface:
 
 ```bash
 conda create -n todmace python=3.10 -y
 conda activate todmace
 python -m pip install --upgrade pip
-# Install the compatible PyTorch build selected for your system.
-```
-
-From the repository root, install the local TOD-MACE distribution (including its bundled MACE source) and the D3 Python interface:
-
-```bash
+# Run the PyTorch installation command from the selector here.
 python -m pip install -e .
 conda install -c conda-forge dftd3-python
 ```
 
-The project distribution is named `todmace`. The bundled MACE library is installed from `mace/` and remains importable as `mace`. The root-level `todmace.py` facade loads the TOD-MACE implementation from `tod_mace/`. When running commands from the repository root, no additional `PYTHONPATH` setting is needed. Check the imports with:
+The project distribution is named todmace. The bundled MACE library is installed from mace_charge/ and remains importable as mace. The root-level todmace.py facade loads the TOD-MACE implementation from tod_mace/. When running commands from the repository root, no additional PYTHONPATH setting is needed. Check the imports with:
 
 ```bash
 python -c "import torch, e3nn, mace, todmace; from dftd3.interface import DispersionModel; print('Imports OK; CUDA:', torch.cuda.is_available())"
@@ -52,13 +49,13 @@ python -c "import torch, e3nn, mace, todmace; from dftd3.interface import Disper
 
 For details on how to train the atomic multipole model, see [mace_charge/README.md](mace_charge/README.md).
 
-All atomic datasets and energy decomposition analysis (EDA) datasets used in this project can be obtained from [XMU data repository](https://xacsdrive.xmu.edu.cn/f/e11791a0d52a4435ba5/).
+All atomic datasets and energy decomposition analysis (EDA) datasets used in this project can be obtained from [XMU data repository](https://xacsdrive.xmu.edu.cn/f/2d134d108e474f47b561/).
 
 ## Data format
 
-Training, validation, and test inputs can be extended XYZ (`.xyz`) or HDF5 (`.h5`) files supported by the data loader. Set `--energy_key` to the reference energy field used as the target.
+Training, validation, and test data can be provided as extended XYZ files with the .xyz extension or as HDF5 files with the .h5 extension. Set the --energy_key option to the reference energy field used as the target.
 
-For topology-decoupled training (`--topology_decoupling=YES`), each configuration must contain a per-atom `mol_ids` array (or the field specified by `--mol_ids_key`). If atomic-charge features are enabled, provide the per-atom array named by `--atomic_charge_key`, for example `pred_mbis_charge`. Evaluation inputs must include all model-specific features used during training. Ensure that target values and units are consistent across splits.
+For topology-decoupled training (--topology_decoupling=YES), each configuration must contain a per-atom mol_ids array (or the field specified by --mol_ids_key). If atomic-charge features are enabled, provide the per-atom array named by --atomic_charge_key, for example pred_mbis_charge. Evaluation inputs must include all model-specific features used during training. Ensure that target values and units are consistent across splits.
 
 ## Training
 
@@ -82,29 +79,13 @@ python -m todmace.cli.run_train \
 ```
 
 For atomic-charge features, add:
-```bas
+```bash
 --use_atomic_charge="YES" --atomic_charge_key="pred_mbis_charge"
 ```
 
-For the matched no-topology ablation, set `--topology_decoupling="NO"`. Use `python -m todmace.cli.run_train --help` to review all options; example hyperparameters are not universal recommendations.
+For the matched no-topology ablation, set --topology_decoupling="NO". Use python -m todmace.cli.run_train --help to review all options; example hyperparameters are not universal recommendations.
 
-## Evaluation
-
-The `todmace.cli.eval_configs` utility is available for evaluating a single trained MACE or TOD-MACE model on extended XYZ configurations. It writes the predicted energy and forces to a new extended XYZ file. Run it from the repository root:
-
-```bash
-python -m todmace.cli.eval_configs \
-  --configs="/path/to/configurations.xyz" \
-  --model="/path/to/model.model" \
-  --output="predictions.xyz" \
-  --device="cuda"
-```
-
-For topology-decoupled models, each configuration must include a per-atom `mol_ids` array. If the model uses atomic-charge features, also provide the per-atom charge array (by default `pred_mbis_charge`; change its name with `--atomic_charge_key`). Models using a monomer-charge feature instead require the configuration-level `charge` field. Supply the features used when the model was trained. Run `python -m todmace.cli.eval_configs --help` from the repository root to see all options.
-
-This command evaluates one model checkpoint. Use `todmace.TODMACEInteractionPredictor` for the combined DM-EDA or SAPT0 interaction-energy decomposition.
-
-## Multipole-corrected EDA example
+## Testing EDA example
 
 After installing the dependencies and placing the required model files in their configured directories, run this example from the repository root:
 
@@ -181,4 +162,4 @@ If you use TOD-MACE, please cite the relevant MACE publications and cite a TOD-M
 
 ## License and acknowledgements
 
-The upstream MACE MIT License and its copyright notice are retained in [`LICENSE.md`](LICENSE.md). [`MIT.md`](MIT.md) provides the license link used by source comments. These notices do not replace the terms that may apply to third-party code, datasets, or model weights. TOD-MACE is an independent research project and is not an official ACEsuit release.
+The upstream MACE MIT License and its copyright notice are retained in [LICENSE.md](LICENSE.md). [MIT.md](MIT.md) provides the license link used by source comments. These notices do not replace the terms that may apply to third-party code, datasets, or model weights. TOD-MACE is an independent research project and is not an official ACEsuit release.
