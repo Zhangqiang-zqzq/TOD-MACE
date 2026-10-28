@@ -18,9 +18,10 @@ import math
 import re
 import sys
 import warnings
-from contextlib import redirect_stdout
+from contextlib import contextmanager, redirect_stdout
 from dataclasses import dataclass
 from pathlib import Path
+from threading import RLock
 from types import SimpleNamespace
 from typing import Dict, Iterable, List, Mapping, Optional, Sequence, Tuple, Union
 
@@ -47,6 +48,33 @@ with redirect_stdout(io.StringIO()):
 
     # Import TOD-MACE classes before torch.load deserializes full model objects.
     import todmace  # noqa: F401
+_TORCHSCRIPT_LOAD_LOCK = RLock()
+
+
+@contextmanager
+def _map_nested_torchscript_loads(device: Union[str, torch.device]):
+    """Map TorchScript modules embedded in checkpoints to the target device.
+
+    e3nn checkpoints can contain serialized TorchScript modules. Their
+    __setstate__ loader calls torch.jit.load without forwarding the outer
+    torch.load(map_location=...) setting, so CUDA-tagged checkpoints fail on
+    CPU-only hosts unless this nested load is mapped explicitly.
+    """
+    target_device = torch.device(device)
+    with _TORCHSCRIPT_LOAD_LOCK:
+        original_jit_load = torch.jit.load
+
+        def mapped_jit_load(file, map_location=None, *args, **kwargs):
+            if map_location is None:
+                map_location = target_device
+            return original_jit_load(file, map_location, *args, **kwargs)
+
+        torch.jit.load = mapped_jit_load
+        try:
+            yield
+        finally:
+            torch.jit.load = original_jit_load
+
 
 def as_float(value: object) -> float:
     if isinstance(value, torch.Tensor):
@@ -282,7 +310,7 @@ def validate_model_set(components: Sequence[ComponentModel]) -> dict:
         for model_path in component.paths:
             if not model_path.is_file():
                 raise FileNotFoundError(f"Model not found: {model_path}")
-            with redirect_stdout(io.StringIO()):
+            with redirect_stdout(io.StringIO()), _map_nested_torchscript_loads("cpu"):
                 model = torch.load(
                     model_path, map_location="cpu", weights_only=False
                 )
@@ -915,7 +943,7 @@ class _TODMACEInteractionPredictor:
         member_terms = []
 
         for path in self.paths.multipole:
-            with redirect_stdout(io.StringIO()):
+            with redirect_stdout(io.StringIO()), _map_nested_torchscript_loads(self.device):
                 calculator = self.mp.load_calculator(path, str(self.device))
             charges = np.empty(len(dimer), dtype=float)
             dipoles = np.empty((len(dimer), 3), dtype=float)
@@ -993,7 +1021,7 @@ class _TODMACEInteractionPredictor:
             mol_ids_key=self.mol_ids_key,
         )
         for path in paths:
-            with redirect_stdout(io.StringIO()):
+            with redirect_stdout(io.StringIO()), _map_nested_torchscript_loads(self.device):
                 model = torch.load(path, map_location=self.device, weights_only=False)
             if not isinstance(model, torch.nn.Module):
                 raise TypeError(f"TOD-MACE file does not contain a torch module: {path}")
