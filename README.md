@@ -38,12 +38,8 @@ python -m pip install --upgrade pip
 python -m pip install --only-binary=:all: --no-cache-dir "numpy==2.0.2" "dftd3==1.3.0"
 python -m pip install -e .
 ```
-
-These pinned binary packages also support Linux systems with glibc 2.17 and avoid local Fortran compilation.
-
 The project distribution is named todmace. The bundled MACE library is installed from mace_charge/ and remains importable as mace. The root-level todmace.py facade loads the TOD-MACE implementation from tod_mace/. When running commands from the repository root, no additional PYTHONPATH setting is needed. Check the imports with:
-
-```bash
+```ba
 python -m pip check
 python -c "import numpy, torch, e3nn, mace, todmace; from dftd3.interface import DispersionModel, RationalDampingParam; print('Imports OK; NumPy:', numpy.__version__, 'CUDA:', torch.cuda.is_available())"
 ```
