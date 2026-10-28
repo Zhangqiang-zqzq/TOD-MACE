@@ -35,18 +35,24 @@ python -m pip install --upgrade pip
 # Install the compatible PyTorch build selected for your system.
 ```
 
-From the repository root, install the local MACE source and the D3 Python interface:
+From the repository root, install the local TOD-MACE distribution (including its bundled MACE source) and the D3 Python interface:
 
 ```bash
 python -m pip install -e .
 conda install -c conda-forge dftd3-python
 ```
 
-The root-level `setup.cfg` installs MACE from `mace_charge/`. The root-level `todmace.py` facade loads the TOD-MACE implementation from `tod_mace/`. When running commands from the repository root, no additional `PYTHONPATH` setting is needed. Check the imports with:
+The project distribution is named `todmace`. The bundled MACE library is installed from `mace/` and remains importable as `mace`. The root-level `todmace.py` facade loads the TOD-MACE implementation from `tod_mace/`. When running commands from the repository root, no additional `PYTHONPATH` setting is needed. Check the imports with:
 
 ```bash
 python -c "import torch, e3nn, mace, todmace; from dftd3.interface import DispersionModel; print('Imports OK; CUDA:', torch.cuda.is_available())"
 ```
+
+## Atomic multipole training and datasets
+
+For details on how to train the atomic multipole model, see [mace_charge/README.md](mace_charge/README.md).
+
+All atomic datasets and energy decomposition analysis (EDA) datasets used in this project can be obtained from [XMU data repository](https://xacsdrive.xmu.edu.cn/f/e11791a0d52a4435ba5/).
 
 ## Data format
 
@@ -76,8 +82,7 @@ python -m todmace.cli.run_train \
 ```
 
 For atomic-charge features, add:
-
-```bash
+```bas
 --use_atomic_charge="YES" --atomic_charge_key="pred_mbis_charge"
 ```
 

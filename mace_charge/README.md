@@ -26,10 +26,10 @@ Run the example from the `mace_charge` directory. If MACE is not installed in th
 
 ~~~bash
 python -W ignore -u -m mace.cli.run_train \
-    --name="b3_seed_42_charge_32chanel" \
-    --train_file="batch_b3lyp_train.xyz" \
-    --valid_file="batch_b3lyp_validation.xyz" \
-    --test_file="batch_b3lyp_test.xyz" \
+    --name="atomic_charge_multipole" \
+    --train_file="train.xyz" \
+    --valid_file="valid.xyz" \
+    --test_file="test.xyz" \
     --model="Atomic_Charge_Multipoles_MACE" \
     --loss="multipole" \
     --charge_key="mbis_charge" \
@@ -68,7 +68,7 @@ python -u scripts/predict_dimer_charge_electrostatics_ensemble.py \
     --models \
         ./train1.model \
         ./train2.model \
-        ./train.model \
+        ./train3.model \
     --input ./EDA.xyz \
     --index ":" \
     --device cuda \

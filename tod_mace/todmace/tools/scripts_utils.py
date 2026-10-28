@@ -933,7 +933,7 @@ def get_optimizer(
             from schedulefree import adamw_schedulefree
         except ImportError as exc:
             raise ImportError(
-                "`schedulefree` is not installed. Please install it via `pip install schedulefree` or `pip install mace-torch[schedulefree]`"
+                "`schedulefree` is not installed. Install it with `pip install schedulefree` or run `pip install .[schedulefree]` from the TOD-MACE repository root."
             ) from exc
         _param_options = {k: v for k, v in param_options.items() if k != "amsgrad"}
         _param_options.pop("betas", None)
