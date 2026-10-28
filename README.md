@@ -28,7 +28,7 @@ Setting --topology_decoupling=NO reduces TOD-MACE to a flexible MACE variant in 
 
 Python 3.10 or 3.11 is recommended; the bundled MACE package supports Python 3.9 or later. Both MACE and TOD-MACE can run in the same environment. Choose a PyTorch build that matches your operating system and CUDA setup with the [official PyTorch selector](https://pytorch.org/get-started/locally/).
 
-From the repository root, create the environment and install TOD-MACE and the D3 Python interface. The pinned NumPy and DFT-D3 wheels below support Python 3.9 or later and Linux systems with glibc 2.17 or later:
+From the repository root, create the environment and install TOD-MACE and the D3 Python interface:
 
 ```bash
 conda create -n todmace python=3.10 -y
@@ -39,7 +39,7 @@ python -m pip install --only-binary=:all: --no-cache-dir "numpy==2.0.2" "dftd3==
 python -m pip install -e .
 ```
 
-The binary-only option prevents pip from falling back to a local Fortran build. This is especially useful on CentOS 7 and other glibc 2.17 systems. DFT-D3 1.4.0 wheels require a newer glibc, whereas DFT-D3 1.3.0 provides Python 3.9 and Python 3.10 wheels compatible with glibc 2.17. NumPy 2.0.2 also satisfies the NumPy 2 requirement of current matscipy releases while retaining Python 3.9 and glibc 2.17 support.
+These pinned binary packages also support Linux systems with glibc 2.17 and avoid local Fortran compilation.
 
 The project distribution is named todmace. The bundled MACE library is installed from mace_charge/ and remains importable as mace. The root-level todmace.py facade loads the TOD-MACE implementation from tod_mace/. When running commands from the repository root, no additional PYTHONPATH setting is needed. Check the imports with:
 
