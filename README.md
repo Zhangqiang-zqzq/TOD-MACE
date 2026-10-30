@@ -35,7 +35,7 @@ conda create -n todmace python=3.10 -y
 conda activate todmace
 python -m pip install --upgrade pip
 # Run the PyTorch installation command from the selector here.
-python -m pip install --only-binary=:all: --no-cache-dir "numpy==2.0.2" "dftd3==1.3.0"
+python -m pip install dftd3==1.3.0
 python -m pip install -e .
 ```
 The project distribution is named todmace. The bundled MACE library is installed from mace_charge/ and remains importable as mace. The root-level todmace.py facade loads the TOD-MACE implementation from tod_mace/. When running commands from the repository root, no additional PYTHONPATH setting is needed. Check the imports with:
