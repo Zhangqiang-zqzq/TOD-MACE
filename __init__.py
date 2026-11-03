@@ -23,6 +23,9 @@ def TODMACEInteractionPredictor(
     *,
     print_atomic_multipoles=False,
     print_multipole_terms=False,
+    device="auto",
+    cpu_threads=None,
+    cache_models=True,
 ):
     """Predict DM-EDA or SAPT0 interaction energies for a dimer."""
     global _API_NAMESPACE
@@ -33,4 +36,7 @@ def TODMACEInteractionPredictor(
         method=method,
         print_atomic_multipoles=print_atomic_multipoles,
         print_multipole_terms=print_multipole_terms,
+        device=device,
+        cpu_threads=cpu_threads,
+        cache_models=cache_models,
     )
