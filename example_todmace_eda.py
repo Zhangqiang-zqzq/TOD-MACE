@@ -16,9 +16,6 @@ units angstrom
 results = todmace.TODMACEInteractionPredictor(
     dimer,
     method="DM-EDA",  # or "SAPT0"
-    device="auto",  # set to "cpu" to force CPU inference
-    cpu_threads=4,  # used only when the resolved device is CPU
-    cache_models=True,  # reuse loaded models across predictions in this process
 )
 prediction, uncertainty, atomic_multipoles, multipolar_electrostatic = results
 print(prediction)
