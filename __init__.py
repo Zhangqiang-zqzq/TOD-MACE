@@ -4,14 +4,16 @@ from pathlib import Path
 from runpy import run_path
 import os
 
-# Reuse the vendored TOD-MACE package modules while exposing the project API.
-_MACE_PACKAGE_DIR = Path(__file__).resolve().parent / "tod_mace" / "todmace"
-__path__ = [str(_MACE_PACKAGE_DIR)]
-__version__ = run_path(str(_MACE_PACKAGE_DIR / "__version__.py"))["__version__"]
+# Reuse the TOD-MACE and bundled MACE packages under the public ``todmace`` name.
+_PROJECT_DIR = Path(__file__).resolve().parent
+_TODMACE_PACKAGE_DIR = _PROJECT_DIR / "tod_mace" / "todmace"
+_MACE_PACKAGE_DIR = _PROJECT_DIR / "mace_charge" / "mace"
+__path__ = [str(_TODMACE_PACKAGE_DIR), str(_MACE_PACKAGE_DIR)]
+__version__ = run_path(str(_TODMACE_PACKAGE_DIR / "__version__.py"))["__version__"]
 
 os.environ["TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD"] = "1"
 
-_API_FILE = Path(__file__).resolve().parent / "tod_mace" / "todmace_eda.py"
+_API_FILE = _TODMACE_PACKAGE_DIR / "todmace_eda.py"
 _API_NAMESPACE = None
 
 

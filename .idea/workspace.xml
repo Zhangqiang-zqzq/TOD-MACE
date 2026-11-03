@@ -5,142 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="af3476dd-e065-48d8-b928-a62f1bdffa16" name="更改" comment="">
-      <change beforePath="$PROJECT_DIR$/mace-main/.github/ISSUE_TEMPLATE/bug_report.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/.github/ISSUE_TEMPLATE/feature_request.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/.github/workflows/pre-commit.yaml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/.github/workflows/release.yaml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/.github/workflows/unittest.yaml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/LICENSE.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/MANIFEST.in" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/__init__.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/__version__.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/calculators/__init__.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/calculators/foundations_models.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/calculators/lammps_mace.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/calculators/lammps_mliap_mace.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/calculators/mace.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/calculators/mace_torchsim.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/cli/__init__.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/cli/active_learning_md.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/cli/convert_cueq_e3nn.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/cli/convert_device.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/cli/convert_e3nn_cueq.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/cli/convert_e3nn_hybrid.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/cli/convert_e3nn_oeq.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/cli/convert_oeq_e3nn.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/cli/create_lammps_model.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/cli/eval_configs.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/cli/fine_tuning_select.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/cli/plot_train.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/cli/preprocess_data.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/cli/run_train.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/cli/select_head.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/cli/visualise_train.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/data/__init__.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/data/atomic_data.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/data/hdf5_dataset.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/data/lmdb_dataset.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/data/neighborhood.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/data/padding_tools.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/data/utils.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/modules/__init__.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/modules/blocks.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/modules/embeddings.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/modules/extensions.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/modules/field_blocks.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/modules/gate.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/modules/irreps_tools.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/modules/lora.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/modules/loss.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/modules/models.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/modules/radial.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/modules/symmetric_contraction.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/modules/utils.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/modules/wrapper_ops.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/py.typed" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/__init__.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/arg_parser.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/arg_parser_tools.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/cg.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/cg_cueq_tools.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/checkpoint.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/compile.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/default_keys.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/distributed_tools.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/fairchem_dataset/__init__.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/fairchem_dataset/fairchem_readme.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/fairchem_dataset/lmdb_dataset_tools.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/finetuning_utils.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/model_script_utils.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/multihead_tools.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/multipole_utils.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/run_train_utils.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/scatter.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/scripts_utils.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/slurm_distributed.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/tables_utils.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/torch_geometric/README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/torch_geometric/__init__.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/torch_geometric/batch.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/torch_geometric/data.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/torch_geometric/dataloader.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/torch_geometric/dataset.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/torch_geometric/seed.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/torch_geometric/utils.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/torch_tools.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/train.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mace/tools/utils.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/mbis.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/pyproject.toml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/ruff.toml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/scripts/__init__.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/scripts/predict_dimer_charge_electrostatics_ensemble.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/scripts/predict_dimer_multipole_electrostatics.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/scripts/predict_dimer_multipole_electrostatics_ensemble.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/scripts/predict_multipoles.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/setup.cfg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/__init__.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/conftest.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/modules/test_radial.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_atomic_charge_multipole_cli.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_benchmark.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_calculator.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_cg.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_compile.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_cueq_oeq.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_data.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_embedding_train.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_ensemble_multipoles.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_finetuning_pseudolabels.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_finetuning_select.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_foundations.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_freeze.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_gate.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_hessian.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_lmdb_database.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_lora.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_maceles.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_mliap_exchange.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_models.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_modules.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_multifiles.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_multipole_utils.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_padding.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_polar_cueq.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_polar_models.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_predict_dimer_multipole_electrostatics.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_preprocess.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_run_train.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_run_train_allkeys.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_run_train_dipole_polar.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_schedulefree.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_tools.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/tests/test_torchsim.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mace-main/timer.dat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pretrained_models/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pretrained_models/.gitkeep" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pretrained_models/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/example_todmace_eda.py" beforeDir="false" afterPath="$PROJECT_DIR$/example_todmace_eda.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tod_mace/todmace_eda.py" beforeDir="false" afterPath="$PROJECT_DIR$/tod_mace/todmace_eda.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -166,23 +32,23 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
-    "last_opened_file_path": "C:/Users/张强/Desktop/mace_zz",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/张强/Desktop/mace_zz&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager">
     <configuration name="mbis_calculation_example" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="mace_zz" />

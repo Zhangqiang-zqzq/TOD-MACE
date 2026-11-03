@@ -38,7 +38,7 @@ python -m pip install --upgrade pip
 python -m pip install dftd3==1.3.0
 python -m pip install -e .
 ```
-The project distribution is named todmace. The bundled MACE library is installed from mace_charge/ and remains importable as mace. The root-level todmace.py facade loads the TOD-MACE implementation from tod_mace/. When running commands from the repository root, no additional PYTHONPATH setting is needed. Check the imports with:
+The distribution installs TOD-MACE from `tod_mace/todmace/` as `todmace` and the bundled MACE library from `mace_charge/mace/` as `mace`. The `todmace.calculators` compatibility package reuses the bundled MACE calculators. The root-level `todmace.py` facade also exposes the EDA predictor when working from the repository checkout. Check the imports with:
 ```ba
 python -m pip check
 python -c "import numpy, torch, e3nn, mace, todmace; from dftd3.interface import DispersionModel, RationalDampingParam; print('Imports OK; NumPy:', numpy.__version__, 'CUDA:', torch.cuda.is_available())"

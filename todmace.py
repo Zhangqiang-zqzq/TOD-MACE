@@ -1,4 +1,4 @@
-"""Public import entry point for the TOD-MACE project API."""
+"""Source-tree facade for the TOD-MACE package API."""
 from pathlib import Path
 from runpy import run_path
 

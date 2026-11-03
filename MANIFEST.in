@@ -1,1 +1,2 @@
 include mace_charge/mace/py.typed
+include tod_mace/todmace/py.typed
