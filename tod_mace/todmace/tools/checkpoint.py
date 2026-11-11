@@ -15,6 +15,16 @@ import torch
 Checkpoint = Dict[str, Any]
 
 
+def _normalize_inter_types(value: Any) -> Any:
+    """Treat old checkpoint metadata as the current BAEB label."""
+    normalized = str(value).strip()
+    if normalized.upper() in {"BAEB", "PIEB"}:
+        return "BAEB"
+    if normalized.lower() == "bessel":
+        return "Bessel"
+    return value
+
+
 @dataclasses.dataclass
 class CheckpointState:
     model: torch.nn.Module
@@ -37,8 +47,8 @@ class CheckpointBuilder:
             checkpoint["todmace_architecture_version"] = int(
                 architecture_version.item()
             )
-            checkpoint["todmace_inter_types"] = getattr(
-                state.model, "inter_types", "PIEB"
+            checkpoint["todmace_inter_types"] = _normalize_inter_types(
+                getattr(state.model, "inter_types", "BAEB")
             )
             checkpoint["todmace_topology_decoupling"] = getattr(
                 state.model, "topology_decoupling", True
@@ -65,9 +75,11 @@ class CheckpointBuilder:
                     "--restart_latest so the corrected radial basis and bypass "
                     "are trained from scratch."
                 )
-            expected_inter_types = getattr(state.model, "inter_types", "PIEB")
-            checkpoint_inter_types = checkpoint.get(
-                "todmace_inter_types", "PIEB"
+            expected_inter_types = _normalize_inter_types(
+                getattr(state.model, "inter_types", "BAEB")
+            )
+            checkpoint_inter_types = _normalize_inter_types(
+                checkpoint.get("todmace_inter_types", "BAEB")
             )
             if checkpoint_inter_types != expected_inter_types:
                 raise RuntimeError(

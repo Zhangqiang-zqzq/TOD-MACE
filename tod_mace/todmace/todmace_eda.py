@@ -45,6 +45,7 @@ with redirect_stdout(io.StringIO()):
     from todmace.data import AtomicData, KeySpecification, config_from_atoms
     from todmace.tools import torch_geometric
     from todmace.tools.utils import AtomicNumberTable
+    from todmace.modules.models import normalize_inter_types
 
     # Import TOD-MACE classes before torch.load deserializes full model objects.
     import todmace  # noqa: F401
@@ -323,8 +324,11 @@ def validate_model_set(
                 )
             actual_interaction_type = getattr(model, "interaction_type", None)
             radial_family = getattr(model, "inter_types", None)
+            if radial_family is not None:
+                radial_family = normalize_inter_types(radial_family)
+                model.inter_types = radial_family
             untyped_shared_basis = (
-                str(radial_family).strip().lower() in {"bessel", "pieb"}
+                str(radial_family).strip().lower() in {"baeb", "bessel"}
                 and actual_interaction_type is None
             )
             if (

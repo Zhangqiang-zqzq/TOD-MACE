@@ -413,7 +413,8 @@ class PhysicsInformedExponentialBasis(torch.nn.Module):
         self.r0_params = torch.nn.Parameter(torch.linspace(3.5, 5.0, num_basis))
 
         # These attributes are retained for state-dict compatibility with
-        # previously constructed PIEB models, but are unused in forward().
+        # previously constructed physics-informed basis models, but are unused
+        # in forward().
         self.mode = 0
         self.register_buffer(
             "r0",

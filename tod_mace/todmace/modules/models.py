@@ -35,6 +35,16 @@ from .utils import (
 from .radial import BesselBasis, PhysicsInformedExponentialBasis, PolynomialCutoff
 
 
+def normalize_inter_types(value: object) -> str:
+    """Canonicalize current and legacy intermolecular basis labels."""
+    normalized = str(value).strip()
+    if normalized.upper() in {"BAEB", "PIEB"}:
+        return "BAEB"
+    if normalized.lower() == "bessel":
+        return "Bessel"
+    return normalized
+
+
 @compile_mode("script")
 class TODMACE(torch.nn.Module):
     def __init__(
@@ -75,7 +85,7 @@ class TODMACE(torch.nn.Module):
             keep_last_layer_irreps: bool = False,
             r_max_intra: float = 5.0,
             r_max_inter: float = 8.0,
-            inter_types: str = "PIEB",
+            inter_types: str = "BAEB",
             interaction_type: Optional[str] = None,
             use_monomer_charge: bool = False,
             use_atomic_charge: bool = False,
@@ -88,9 +98,10 @@ class TODMACE(torch.nn.Module):
         # buffer, so enabling the ablation does not alter the state_dict.  In
         # forward(), missing values from older pickled models default to True.
         self.topology_decoupling = topology_decoupling
-        if inter_types not in ("PIEB", "Bessel"):
+        inter_types = normalize_inter_types(inter_types)
+        if inter_types not in ("BAEB", "Bessel"):
             raise ValueError(
-                "inter_types must be either 'PIEB' or 'Bessel', "
+                "inter_types must be either 'BAEB' or 'Bessel', "
                 f"got {inter_types!r}."
             )
         self.inter_types = inter_types
@@ -268,7 +279,7 @@ class TODMACE(torch.nn.Module):
                 hidden_irreps_out = hidden_irreps
 
             if i == 0:
-                if self.inter_types == "PIEB":
+                if self.inter_types == "BAEB":
                     radial_basis_fn = PhysicsInformedExponentialBasis(
                         r_max=self.r_max_inter,
                         num_basis=num_bessel,
@@ -466,7 +477,8 @@ class TODMACE(torch.nn.Module):
                         self.atomic_numbers,
                     )
             else:
-                if getattr(self, "inter_types", "PIEB") == "PIEB":
+                inter_types = getattr(self, "inter_types", "BAEB")
+                if inter_types == "BAEB" or inter_types == "PIEB":
                     curr_sender = curr_edge_index[0]
                     curr_receiver = curr_edge_index[1]
                     species_j = data["node_attrs"][curr_sender].argmax(dim=-1)

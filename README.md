@@ -20,7 +20,7 @@ $$
 
 ## Model overview
 
-When topology decoupling is enabled, the per-atom molecule identifier field mol_ids distinguishes intramolecular from intermolecular edges. The model can predict an energy label from extended XYZ or HDF5 datasets, including individual energy-decomposition terms. Supported intermolecular radial-basis options include PIEB and Bessel; atomic charges can also be supplied as node features.
+When topology decoupling is enabled, the per-atom molecule identifier field mol_ids distinguishes intramolecular from intermolecular edges. The model can predict an energy label from extended XYZ or HDF5 datasets, including individual energy-decomposition terms. Supported intermolecular radial-basis options include BAEB and Bessel; atomic charges can also be supplied as node features.
 
 Setting --topology_decoupling=NO reduces TOD-MACE to a flexible MACE variant in which the cutoff radius and radial-basis type can be specified independently for each interaction layer.
 
@@ -69,7 +69,7 @@ python -m todmace.cli.run_train \
   --energy_key="YOUR_ENERGY_KEY" \
   --model="TODMACE" \
   --topology_decoupling="YES" \
-  --inter_types="PIEB" \
+  --inter_types="BAEB" \
   --r_max_intra=5.0 \
   --r_max_inter=8.0 \
   --batch_size=16 \

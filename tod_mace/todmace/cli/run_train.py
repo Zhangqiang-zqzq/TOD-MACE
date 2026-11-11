@@ -37,6 +37,7 @@ from todmace.cli.convert_oeq_e3nn import run as run_oeq_to_e3nn
 from todmace.cli.visualise_train import TrainingPlotter
 from todmace.data import KeySpecification, update_keyspec_from_kwargs
 from todmace.modules.lora import inject_LoRAs, merge_lora_weights
+from todmace.modules.models import normalize_inter_types
 from todmace.tools import torch_geometric
 from todmace.tools.distributed_tools import init_distributed
 from todmace.tools.model_script_utils import configure_model
@@ -127,6 +128,10 @@ def _load_initial_model_weights(model, init_model_path: str) -> None:
             "--init_model must point to a complete .model object, not a "
             "training checkpoint or state_dict."
         )
+    if hasattr(initial_model, "inter_types"):
+        initial_model.inter_types = normalize_inter_types(
+            initial_model.inter_types
+        )
     if initial_model.__class__.__name__ != model.__class__.__name__:
         raise ValueError(
             "Initial-model class mismatch: file contains "
@@ -141,6 +146,9 @@ def _load_initial_model_weights(model, init_model_path: str) -> None:
         new_value = getattr(model, attribute, None)
         old_value = _as_scalar(old_value)
         new_value = _as_scalar(new_value)
+        if attribute == "inter_types":
+            old_value = normalize_inter_types(old_value)
+            new_value = normalize_inter_types(new_value)
         if old_value != new_value:
             mismatches.append(
                 f"{label}: file={old_value!r}, requested={new_value!r}"
@@ -257,10 +265,10 @@ def main() -> None:
     parser.add_argument(
         "--inter_types",
         type=str,
-        default="PIEB",
-        choices=["PIEB", "Bessel"],
+        default="BAEB",
+        choices=["BAEB", "Bessel"],
         help=(
-            "Intermolecular radial basis: PIEB uses the physics-informed "
+            "Intermolecular radial basis: BAEB uses the physics-informed "
             "basis; Bessel uses BesselBasis with the intermolecular cutoff."
         ),
     )
@@ -286,7 +294,7 @@ def main() -> None:
         ],
         help=(
             "Optional legacy component label stored in model metadata. "
-            "The unified exponential PIEB does not require this argument."
+            "The unified exponential BAEB does not require this argument."
         )
     )
     parser.add_argument(
@@ -1065,7 +1073,7 @@ def run(args) -> None:
     )
 
     # Reset the second layer using the selected intermolecular radial basis.
-    if args.inter_types == "PIEB":
+    if args.inter_types == "BAEB":
         model.interactions[1].radial_basis = PhysicsInformedExponentialBasis(
             r_max=args.r_max_inter,
             num_basis=num_basis_count,
