@@ -14,7 +14,7 @@ The example combines the contributions as follows:
 
 $$
 \begin{aligned}
-\Delta E^{\mathrm{int}} &= \Delta E^{\mathrm{es}} + \Delta E^{\mathrm{exrep}} + \Delta E^{\mathrm{pol}} + \Delta E^{\mathrm{corr}}.
+\Delta E^{\mathrm{int}} &= \Delta E^{\mathrm{ele}} + \Delta E^{\mathrm{exrep}} + \Delta E^{\mathrm{pol}} + \Delta E^{\mathrm{corr}}.
 \end{aligned}
 $$
 
@@ -113,10 +113,12 @@ print(prediction)
 ```
 The output should look like this:
 
+For DM-EDA, the electrostatic component is returned with the key `ELE`.
+
 ```python
 # DM-EDA
 dm_eda_prediction = {
-    "ES": -4.652841353208618,
+    "ELE": -4.652841353208618,
     "EXREP": 2.0946417649586992,
     "POL": -0.7375388344128926,
     "CORR": -1.1282487427879466,

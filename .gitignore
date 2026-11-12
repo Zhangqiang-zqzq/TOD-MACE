@@ -41,6 +41,9 @@ dist/
 /scripts
 *.cube
 
+# The bundled DM-EDA models are tracked; keep the renamed ELE ensemble trackable.
+!tod_mace/tod_DMEDA_models/ELE_*.model
+
 # Shared-workspace outputs and the preserved pre-migration Git metadata
 .git-migration-backup/
 **/__pycache__/

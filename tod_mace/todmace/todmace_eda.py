@@ -906,13 +906,15 @@ class _TODMACEInteractionPredictor:
         if self.batch_size < 1 or self.num_workers < 0:
             raise ValueError("batch_size must be positive and num_workers non-negative")
 
-        es_label = "ES-residual" if self.method == "DM-EDA" else "ELST-residual"
+        electrostatic_label = (
+            "ELE-residual" if self.method == "DM-EDA" else "ELST-residual"
+        )
         exrep_label = "EXREP" if self.method == "DM-EDA" else "EXCH"
         pol_label = "POL" if self.method == "DM-EDA" else "IND"
         corr_label = "CORR-DISP" if self.method == "DM-EDA" else "DISP-residual"
         self.paths = ModelPaths(
             multipole=_expand_model_paths(models.multipole, "multipole"),
-            es_residual=_expand_model_paths(models.es_residual, es_label),
+            es_residual=_expand_model_paths(models.es_residual, electrostatic_label),
             exrep=_expand_model_paths(models.exrep, exrep_label),
             pol=_expand_model_paths(models.pol, pol_label),
             corr_minus_disp=_expand_model_paths(models.corr_minus_disp, corr_label),
@@ -1116,7 +1118,7 @@ class _TODMACEInteractionPredictor:
     ]:
         """Return method-specific component energies and their total.
 
-        DM-EDA returns ES, EXREP, POL, CORR, and Total. SAPT0 returns ELST,
+        DM-EDA returns ELE, EXREP, POL, CORR, and Total. SAPT0 returns ELST,
         EXCH, IND, DISP, and Total, with DISP assembled from D3(BJ) and its
         learned residual. ``multipole_terms`` may select any subset of qq,
         qmu, qQ, mumu, muQ, and QQ. ``return_uncertainty=True`` additionally
@@ -1177,14 +1179,14 @@ class _TODMACEInteractionPredictor:
         )
 
         prediction: Dict[str, object] = {
-            "ES": elst,
+            "ELE": elst,
             "EXREP": exrep,
             "POL": pol,
             "CORR": corr,
             "Total": total,
         }
         uncertainty: Dict[str, object] = {
-            "ES": elst_std,
+            "ELE": elst_std,
             "EXREP": exrep_std,
             "POL": pol_std,
             "CORR": corr_minus_disp_std,
@@ -1193,8 +1195,8 @@ class _TODMACEInteractionPredictor:
         if return_details:
             prediction.update(
                 {
-                    "ES_MTP": float(mtp["total"]),
-                    "ES_residual": es_residual,
+                    "ELE_MTP": float(mtp["total"]),
+                    "ELE_residual": es_residual,
                     "DISP": disp,
                     "CORR-DISP": corr_minus_disp,
                     "multipole_terms": {
@@ -1205,8 +1207,8 @@ class _TODMACEInteractionPredictor:
             )
             uncertainty.update(
                 {
-                    "ES_MTP": float(mtp_std["total"]),
-                    "ES_residual": es_residual_std,
+                    "ELE_MTP": float(mtp_std["total"]),
+                    "ELE_residual": es_residual_std,
                     "DISP": 0.0,
                     "CORR-DISP": corr_minus_disp_std,
                     "multipole_terms": {
@@ -1392,7 +1394,7 @@ def _ensemble(directory: Path, prefix: str) -> Tuple[Path, ...]:
 
 MODELS = ModelPaths(
     multipole=_ensemble(MACE_MULTIPOLE_MODEL_DIR, "tzvp"),
-    es_residual=_ensemble(TODMACE_MODEL_DIR, "ES"),
+    es_residual=_ensemble(TODMACE_MODEL_DIR, "ELE"),
     exrep=_ensemble(TODMACE_MODEL_DIR, "EXREP"),
     pol=_ensemble(TODMACE_MODEL_DIR, "POL"),
     corr_minus_disp=_ensemble(TODMACE_MODEL_DIR, "CORR"),
@@ -1468,7 +1470,7 @@ def TODMACEInteractionPredictor(
         return_details=True,
     )
     component_keys = (
-        ("ES", "EXREP", "POL", "CORR", "Total")
+        ("ELE", "EXREP", "POL", "CORR", "Total")
         if method_key == "DM-EDA"
         else ("ELST", "EXCH", "IND", "DISP", "Total")
     )
@@ -1479,7 +1481,7 @@ def TODMACEInteractionPredictor(
         key: atomic_data[key] for key in ("charge", "dipole", "quadrupole")
     }
     atomic_multipoles = AtomicMultipoleResult(atomic_values, atomic_data["symbols"])
-    mtp_total_key = "ES_MTP" if method_key == "DM-EDA" else "ELST_MTP"
+    mtp_total_key = "ELE_MTP" if method_key == "DM-EDA" else "ELST_MTP"
     mtp_values = dict(full_prediction["multipole_terms"])
     mtp_values["MTP"] = float(full_prediction[mtp_total_key])
     multipolar_electrostatic = MultipolarElectrostaticResult(mtp_values)
