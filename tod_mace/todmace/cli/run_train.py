@@ -1191,7 +1191,7 @@ def run(args) -> None:
             base_params.append(param)
     if captured_names:
         params_str = ", ".join(captured_names)
-        logging.info(f"Captured physics-sensitive parameters (0.5x LR group): [{params_str}]")
+        logging.info(f"Captured physics-sensitive parameters: [{params_str}]")
     # =====================================================================
     param_options = {
         "params": [
