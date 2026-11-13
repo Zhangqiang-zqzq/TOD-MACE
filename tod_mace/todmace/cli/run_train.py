@@ -1195,8 +1195,8 @@ def run(args) -> None:
     # =====================================================================
     param_options = {
         "params": [
-            {"params": base_params},  # Baseline parameter set: Use the default baseline learning rate (1.0x LR)
-            {"params": phys_params, "lr": args.lr, "weight_decay": args.weight_decay}  # Physical parameter group: strictly set to 0.5× learning rate and zero weight decay.
+            {"params": base_params},  
+            {"params": phys_params, "lr": args.lr, "weight_decay": args.weight_decay}  
             ],
         "lr": args.lr,
         "weight_decay": args.weight_decay
@@ -1561,7 +1561,7 @@ def run(args) -> None:
             all_eval_loaders = {**train_valid_data_loader}
             if test_data_loader:
                 all_eval_loaders.update(test_data_loader)
-                # 修改 1：去掉了所有的 /atom，单位统一为总能量 kcal/mol
+  
             col_rmse = f"RMSE {itype} (kcal/mol)"
             col_mae = f"MAE {itype} (kcal/mol)"
             col_range = f"Range {itype} (kcal/mol)"
