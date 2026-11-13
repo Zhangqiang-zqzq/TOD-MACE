@@ -1,4 +1,5 @@
-# TOD-MACE: A Physically Informed Component-Resolved Equivariant Neural Network for Non-Covalent Interactions
+# TOD-MACE: A Physics-Aware Component-Resolved Equivariant Neural Network for Non-Covalent Interactions
+
 
 **TOD-MACE (Topologically Decoupled MACE)** is a research implementation for predicting intermolecular interaction energies and energy-decomposition components with an E(3)-equivariant message-passing model. It extends the MACE framework with topology-aware separation of intramolecular and intermolecular environments, optional atomic-charge features, and alternative intermolecular radial bases.
 
