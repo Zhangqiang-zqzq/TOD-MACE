@@ -141,6 +141,16 @@ sapt0_prediction = {
 If you use TOD-MACE, please cite the relevant MACE publications and cite a TOD-MACE manuscript or publication when its bibliographic record is available. See the [ACEsuit/MACE repository](https://github.com/ACEsuit/mace) for the upstream implementation and project information.
 
 ```bibtex
+@misc{Zhang2026TODMACE,
+  title={TOD-MACE: A Physics-Aware Component-Resolved Equivariant Neural Network for Non-Covalent Interactions},
+  author={Zhang, Qiang and Jiang, Weihao and Jiang, Jian and Wu, Wei and Su, Peifeng},
+  year={2026},
+  number={arXiv:2612.03400},
+  eprint={2612.03400},
+  eprinttype={arxiv},
+  doi={10.48550/arXiv.2612.03400},
+  archiveprefix={arXiv}
+}
 @inproceedings{Batatia2022mace,
   title={{MACE}: Higher Order Equivariant Message Passing Neural Networks for Fast and Accurate Force Fields},
   author={Ilyes Batatia and David Peter Kovacs and Gregor N. C. Simm and Christoph Ortner and Gabor Csanyi},
