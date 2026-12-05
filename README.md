@@ -114,7 +114,6 @@ print(prediction)
 ```
 The output should look like this:
 
-For DM-EDA, the electrostatic component is returned with the key `ELE`.
 
 ```python
 # DM-EDA
