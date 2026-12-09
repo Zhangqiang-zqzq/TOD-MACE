@@ -141,14 +141,13 @@ If you use TOD-MACE, please cite the relevant MACE publications and cite a TOD-M
 
 ```bibtex
 @misc{Zhang2026TODMACE,
-  title={TOD-MACE: A Physics-Aware Component-Resolved Equivariant Neural Network for Non-Covalent Interactions},
-  author={Zhang, Qiang and Jiang, Weihao and Jiang, Jian and Wu, Wei and Su, Peifeng},
-  year={2026},
-  number={arXiv:2612.03400},
-  eprint={2612.03400},
-  eprinttype={arxiv},
-  doi={10.48550/arXiv.2612.03400},
-  archiveprefix={arXiv}
+      title={Topologically Decoupled Equivariant Learning of Component-Resolved Non-Covalent Interaction Energies}, 
+      author={Qiang Zhang and Weihao Jiang and Jian Jiang and Wei Wu and Peifeng Su},
+      year={2026},
+      eprint={2612.03400},
+      archivePrefix={arXiv},
+      primaryClass={physics.chem-ph},
+      url={https://arxiv.org/abs/2612.03400}, 
 }
 @inproceedings{Batatia2022mace,
   title={{MACE}: Higher Order Equivariant Message Passing Neural Networks for Fast and Accurate Force Fields},
